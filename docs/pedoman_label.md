@@ -70,4 +70,12 @@ Ditemukan saat memeriksa data terhadap pedoman ini. Kategori di bawah adalah pen
 
 Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 
-- (belum ada)
+**Usulan dari percobaan 50 kalimat (κ = 0,67; lihat `docs/hasil_percobaan_50.md`). Belum disepakati: coret yang ditolak, lalu naikkan versi ke 0.2.**
+
+- Semua kalimat berawalan **latihan** (soal, menghitung, menulis kueri, ngoding) → BEL, kecuali latihan bersama orang lain (lihat pertanyaan terbuka 1). Hitungan yang dikerjakan untuk dikumpulkan atau dipakai ("hitung harga pokok produksi bulan ini") → PRA.
+- **Mencatat atau menandai materi** untuk dipahami sendiri ("tandai poin penting di slide", "catat poin penting dari webinar") → BEL. Menulis catatan untuk orang lain (notulen) → TUL.
+- **Bertanya atau berdiskusi langsung** ("ajukan pertanyaan di sesi q and a", "tanya penjelasan produk di stand", "bimbing adik asuh") → KOM, walaupun berlangsung di acara belajar. Hanya hadir dan menyimak → BEL.
+- **Membandingkan atau menganalisis konsep** ("bandingkan metode sorting") → BEL bila tidak disebut hasil kerja; PRA bila ada uji/eksperimen ("uji kecepatan merge sort dan quick sort di kode"); TUL bila hasilnya dokumen ("tulis perbandingan ...").
+- **Mengisi lembar data/hasil praktikum** → PRA (bagian dari kerja praktik). Mengisi formulir administratif → ADM.
+- **Memperbaiki barang pribadi** (resleting, sepatu, charger) → ADM (merawat barang). Memperbaiki kode atau karya → PRA.
+- **"Form" dalam kalimat coding** ("tambah validasi di form pendaftaran") adalah formulir aplikasi → PRA, bukan dokumen.
