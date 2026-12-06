@@ -1,0 +1,73 @@
+# Pedoman Pelabelan TaskFlow AI
+
+Versi 0.1.1 (draf; 0.1.1 hanya menghapus contoh ganda dan menambah daftar pertanyaan terbuka, aturan belum diubah). Belum final: perbaiki setelah pelabelan percobaan 50 kalimat dan tinjauan dosen pendamping.
+
+## Prinsip
+
+1. Label satu kalimat dengan **satu** kategori saja.
+2. Tentukan berdasarkan **kata kerja utama**: apa yang sebenarnya dilakukan mahasiswa, bukan topiknya. "Baca modul praktikum" itu membaca, bukan praktik.
+3. Kalau ragu, pilih yang paling mungkin dan tulis alasannya di kolom `catatan`. Jangan dikosongkan.
+4. Pelabel bekerja **sendiri**, tidak berdiskusi sebelum pelabelan selesai.
+
+## Kategori
+
+### BEL: Membaca dan belajar
+
+Memahami materi atau menyiapkan diri (membaca, menonton, menghafal, latihan untuk persiapan, ikut seminar). Tidak menghasilkan produk yang dikumpulkan.
+
+Contoh: tonton pembahasan latihan soal olimpiade | baca bab tentang teori produksi mikroekonomi | pelajari konsep normalisasi basis data | pelajari teori warna untuk poster | ulang materi hukum Newton sebelum kuis | pelajari model OSI layer per layer | latihan menulis kueri mongodb | baca panduan APA untuk sitasi
+
+### TUL: Menulis dan menyusun dokumen
+
+Menghasilkan tulisan atau dokumen: laporan, makalah, proposal, esai, slide presentasi, notulen, surat.
+
+Contoh: susun ringkasan dokumen hukum untuk tugas kewarganegaraan | tulis user story untuk fitur login | bikin diagram alir proses bisnis | tulis surat lamaran magang untuk perusahaan teknologi | susun proposal penelitian dosen pembimbing | bikin laporan kegiatan magang mingguan | buat laporan pertanggungjawaban kegiatan
+
+### PRA: Praktik dan pengerjaan teknis
+
+Mengerjakan sesuatu yang hasilnya berupa karya, hitungan, atau kerja praktik, bukan tulisan: soal hitungan yang dikumpulkan, olah data, coding, desain, praktikum, eksperimen.
+
+Contoh: jalankan eksperimen pendulum di laboratorium | atur kabel LAN di laboratorium | bangun anggaran kas untuk simulasi bisnis | coba tiga variasi palet warna untuk poster | beri anotasi pada gambar dataset | retouch foto potret di lightroom | merge cabang fitur ke main | rancang topologi jaringan kantor kecil
+
+### KOM: Komunikasi dan kolaborasi
+
+Berinteraksi dengan orang lain: menghubungi, membalas pesan atau email, rapat, diskusi, konsultasi, presentasi lisan.
+
+Contoh: bagi tugas dan tenggat di papan kanban | cek kesiapan pembicara tiga hari sebelum acara | buat janji temu dengan dosen penguji | simulasi wawancara bersama teman dekat | latihan menjawab pertanyaan tentang kelemahan diri | ikut kumpul perdana divisi acara | buat grup chat baru untuk proyek akhir | berlatih bicara di depan cermin sebelum presentasi
+
+### ADM: Administrasi dan urusan rutin
+
+Urusan prosedural akademik atau pribadi: KRS, pembayaran, pendaftaran, berkas, perpanjangan, belanja, membersihkan, merawat barang.
+
+Contoh: isi saldo kartu transportasi | daftar sidang skripsi lewat sistem | klaim diskon mahasiswa pada platform belajar | cek nilai semester di portal kampus | verifikasi data nilai di portal akademik | cairkan uang beasiswa di bank | mengisi survei evaluasi dosen di portal | perpanjang stnk sepeda motor
+
+## Aturan kasus abu-abu
+
+| Situasi | Label | Alasan |
+|---|---|---|
+| "latihan soal buat UTS", "latihan ngoding" | BEL | Tujuannya persiapan atau memahami |
+| "kerjakan soal PR kalkulus", "hitung proyeksi penjualan" | PRA | Hasilnya jawaban atau hitungan yang dikumpulkan |
+| "baca jurnal untuk makalah", "riset target pasar" | BEL | Aktivitas utamanya membaca atau mencari informasi |
+| "tulis latar belakang makalah", "analisis SWOT kompetitor" (dalam bentuk dokumen) | TUL | Hasilnya tulisan |
+| "bikin storyboard animasi", "cetak dummy kemasan", "rapikan tabel arus kas" | PRA | Hasilnya karya atau hitungan, bukan tulisan |
+| "baca email dosen", "balas chat kelompok" | KOM | Ada interaksi dengan orang |
+| "tulis email lamaran magang" | TUL | Kata kerja utamanya menulis dokumen |
+| "kirim proposal", "download template laporan keuangan" | ADM | Pengumpulan atau pengurusan berkas |
+| "kirim proposal ke dosen", "minta tanda tangan dosen" | KOM | Ada tujuan interaksi dengan orang tertentu |
+| "zoom kelas online", "ikut seminar" | BEL | Menghadiri kuliah atau acara belajar |
+| "ikut rapat panitia" | KOM | Berinteraksi dengan orang |
+| Tugas pribadi tanpa kategori jelas ("beli bensin", "minum vitamin") | ADM | Urusan rutin |
+
+Sepuluh kalimat yang pernah ditaruh di kategori berbeda oleh anggota tim dipakai sebagai dasar aturan di atas. (Berkas `catatan_pembersihan.md` yang dirujuk versi sebelumnya belum ada di repositori; tambahkan bila masih disimpan.)
+
+## Pertanyaan terbuka (putuskan sebelum atau sesudah percobaan 50 kalimat)
+
+Ditemukan saat memeriksa data terhadap pedoman ini. Kategori di bawah adalah pengelompokan berkas sumber (`kategori_asal`), bukan label resmi.
+
+1. **Latihan bicara sendirian.** 16 kalimat di kelompok Komunikasi berbentuk latihan, misalnya "berlatih bicara di depan cermin sebelum presentasi", "latihan menjawab pertanyaan tentang kelemahan diri", "rekam video perkenalan diri untuk seleksi". Contoh KOM di atas memuat dua kalimat seperti ini, padahal aturan abu-abu menyebut "latihan ... → BEL" dan definisi KOM mensyaratkan interaksi dengan orang. Usulan: latihan sendirian → BEL; latihan bersama orang lain ("latihan debat dengan tim", "simulasi wawancara bersama teman") → KOM.
+2. **Diagram, flowchart, wireframe.** 11 kalimat di kelompok Menulis ("susun diagram erd untuk tugas basis data", "buat flowchart proses bisnis di draw io", "bikin rancangan wireframe low fidelity di kertas"), sedangkan aturan abu-abu menaruh "bikin storyboard animasi" di PRA. Usulan: diagram/rancangan yang menjadi bagian dokumen atau laporan → TUL; rancangan yang langsung dipakai untuk membangun karya (desain antarmuka, skema yang lalu dikodekan) → PRA. Apa pun keputusannya, tulis contohnya di tabel abu-abu.
+3. **Kirim/kumpulkan.** Aturan sekarang sudah membedakan "kumpulkan tugas / unggah berkas" (ADM) dan "kirim ... ke orang tertentu" (KOM). Pastikan kedua pelabel memahaminya: ada 12 kalimat ADM dan 11 kalimat KOM yang diawali kirim/kumpul/unggah.
+
+Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
+
+- (belum ada)

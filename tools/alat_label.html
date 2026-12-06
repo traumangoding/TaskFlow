@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alat Pelabelan TaskFlow AI</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --muted:#667085; --line:#d9dee7; --accent:#1f3a8a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:var(--accent); color:#fff; padding:12px 20px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; flex:1; }
+  header label, header button { font-size:13px; }
+  main { max-width:1100px; margin:0 auto; padding:20px; display:grid; grid-template-columns: 1fr 340px; gap:20px; }
+  @media (max-width:860px){ main { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
+  #kosong { text-align:center; color:var(--muted); padding:60px 20px; }
+  .meta { color:var(--muted); font-size:13px; display:flex; justify-content:space-between; }
+  .kalimat { font-size:24px; font-weight:600; margin:18px 0 22px; min-height:72px; }
+  .tombol { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+  .tombol button { padding:12px 6px; border:2px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; font-size:14px; }
+  .tombol button b { display:block; font-size:16px; }
+  .tombol button small { color:var(--muted); }
+  .tombol button.aktif { border-color:var(--accent); background:#e8edfb; }
+  textarea { width:100%; margin-top:14px; border:1px solid var(--line); border-radius:8px; padding:8px; font:inherit; resize:vertical; }
+  .nav { display:flex; gap:8px; margin-top:12px; align-items:center; flex-wrap:wrap; }
+  .nav button { padding:7px 12px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  .bar { height:8px; background:#e5e8ee; border-radius:4px; overflow:hidden; margin:8px 0 4px; }
+  .bar div { height:100%; background:var(--accent); width:0; }
+  aside h2 { font-size:14px; margin:0 0 8px; }
+  aside dl { margin:0; font-size:13px; }
+  aside dt { font-weight:700; margin-top:8px; }
+  aside dd { margin:0; color:#3b4252; }
+  .kunci { font-size:12px; color:var(--muted); margin-top:10px; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 4px; font-size:12px; background:#fff; }
+  .peringatan { background:#fff7e6; border:1px solid #f5c66b; border-radius:8px; padding:8px 10px; font-size:13px; margin-top:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Alat Pelabelan TaskFlow AI</h1>
+  <label>Buka lembar: <input type="file" id="berkas" accept=".csv"></label>
+  <button id="ekspor" disabled>Simpan CSV</button>
+</header>
+<main>
+  <section class="card">
+    <div id="kosong">Buka <b>lembar_pelabel1.csv</b> atau <b>lembar_pelabel2.csv</b> (lembarmu sendiri).<br>
+      Pekerjaan tersimpan otomatis di peramban ini; tetap tekan <b>Simpan CSV</b> secara berkala.</div>
+    <div id="kerja" hidden>
+      <div class="meta"><span id="posisi"></span><span id="idkal"></span></div>
+      <div class="bar"><div id="isi"></div></div>
+      <div class="meta"><span id="progres"></span><span id="sebaran"></span></div>
+      <div class="kalimat" id="kalimat"></div>
+      <div class="tombol" id="tombol"></div>
+      <textarea id="catatan" rows="2" placeholder="Catatan (wajib bila ragu: tulis alasan pilihanmu)"></textarea>
+      <div class="nav">
+        <button id="mundur">&larr; Sebelumnya</button>
+        <button id="maju">Berikutnya &rarr;</button>
+        <button id="lompat">Ke yang belum dilabeli</button>
+        <label>Ke nomor <input id="nomor" type="number" min="1" style="width:80px"></label>
+      </div>
+      <div class="kunci">Tombol: <kbd>1</kbd>–<kbd>5</kbd> pilih label lalu lanjut, <kbd>&larr;</kbd>/<kbd>&rarr;</kbd> pindah,
+        <kbd>C</kbd> ke kolom catatan, <kbd>Esc</kbd> keluar dari catatan.</div>
+      <div class="peringatan">Bekerjalah sendiri: jangan melihat lembar pelabel lain atau kunci sementara sampai pelabelan selesai.</div>
+    </div>
+  </section>
+  <aside class="card">
+    <h2>Ringkasan pedoman (docs/pedoman_label.md)</h2>
+    <p style="font-size:13px;margin:0">Pilih satu label berdasarkan <b>kata kerja utama</b>: apa yang sebenarnya dilakukan, bukan topiknya.</p>
+    <dl>
+      <dt>1 · BEL Membaca dan belajar</dt><dd>Memahami materi atau persiapan: baca, tonton, hafal, latihan untuk persiapan, ikut kelas/seminar.</dd>
+      <dt>2 · TUL Menulis dan menyusun dokumen</dt><dd>Menghasilkan tulisan: laporan, makalah, proposal, esai, slide, notulen, surat, email lamaran.</dd>
+      <dt>3 · PRA Praktik dan pengerjaan teknis</dt><dd>Hasilnya karya atau hitungan: soal yang dikumpulkan, coding, desain, olah data, praktikum.</dd>
+      <dt>4 · KOM Komunikasi dan kolaborasi</dt><dd>Berinteraksi dengan orang: hubungi, balas pesan, rapat, diskusi, konsultasi, presentasi lisan.</dd>
+      <dt>5 · ADM Administrasi dan urusan rutin</dt><dd>Urusan prosedural/pribadi: KRS, bayar, daftar, berkas, belanja, bersih-bersih, merawat barang.</dd>
+    </dl>
+    <p style="font-size:12px;color:var(--muted)">Kasus abu-abu: lihat tabel di pedoman lengkap.</p>
+  </aside>
+</main>
+<script>
+const LABEL = [["BEL","Belajar"],["TUL","Menulis"],["PRA","Praktik"],["KOM","Komunikasi"],["ADM","Administrasi"]];
+let rows = [], header = [], namaBerkas = "", i = 0;
+const $ = id => document.getElementById(id);
+
+function parseCSV(text) {
+  text = text.replace(/^﻿/, "");
+  const out = []; let row = [], f = "", q = false;
+  for (let k = 0; k < text.length; k++) {
+    const c = text[k];
+    if (q) {
+      if (c === '"' && text[k+1] === '"') { f += '"'; k++; }
+      else if (c === '"') q = false;
+      else f += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[k+1] === "\n") k++;
+      row.push(f); f = ""; if (row.length > 1 || row[0] !== "") out.push(row); row = [];
+    } else f += c;
+  }
+  if (f !== "" || row.length) { row.push(f); out.push(row); }
+  return out;
+}
+const sel = v => /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+
+function kunciSimpan() { return "taskflow-label:" + namaBerkas; }
+function simpanLokal() { localStorage.setItem(kunciSimpan(), JSON.stringify({ rows, i })); }
+
+$("berkas").addEventListener("change", async e => {
+  const file = e.target.files[0]; if (!file) return;
+  namaBerkas = file.name;
+  if (/kunci/i.test(namaBerkas)) { alert("Ini berkas kunci sementara. Buka lembar pelabelmu sendiri."); return; }
+  const data = parseCSV(await file.text());
+  header = data[0];
+  const ci = n => header.indexOf(n);
+  if (ci("id") < 0 || ci("kalimat") < 0 || ci("label") < 0 || ci("catatan") < 0) { alert("Kolom harus: id,kalimat,label,catatan"); return; }
+  rows = data.slice(1).map(r => ({ id: r[ci("id")], kalimat: r[ci("kalimat")], label: (r[ci("label")]||"").trim().toUpperCase(), catatan: r[ci("catatan")]||"" }));
+  const lama = localStorage.getItem(kunciSimpan());
+  if (lama) {
+    const s = JSON.parse(lama);
+    const nLama = s.rows.filter(r => r.label).length, nBaru = rows.filter(r => r.label).length;
+    if (nLama > nBaru && s.rows.length === rows.length && confirm(`Ada pekerjaan tersimpan di peramban (${nLama} label) yang lebih baru dari berkas ini (${nBaru} label). Lanjutkan dari pekerjaan tersimpan?`)) {
+      rows = s.rows; i = s.i || 0;
+    }
+  }
+  if (!lama) i = Math.max(0, rows.findIndex(r => !r.label));
+  $("kosong").hidden = true; $("kerja").hidden = false; $("ekspor").disabled = false;
+  tampil();
+});
+
+function tampil() {
+  const r = rows[i];
+  $("posisi").textContent = `Kalimat ${i + 1} dari ${rows.length}`;
+  $("idkal").textContent = r.id;
+  $("kalimat").textContent = r.kalimat;
+  $("catatan").value = r.catatan;
+  const n = rows.filter(x => x.label).length;
+  $("progres").textContent = `${n} terisi (${Math.round(100 * n / rows.length)}%)` + (i < 50 ? " · bagian percobaan (50 pertama)" : "");
+  $("isi").style.width = (100 * n / rows.length) + "%";
+  const hit = {}; rows.forEach(x => x.label && (hit[x.label] = (hit[x.label]||0) + 1));
+  $("sebaran").textContent = LABEL.map(([k]) => `${k} ${hit[k]||0}`).join(" · ");
+  $("tombol").innerHTML = "";
+  LABEL.forEach(([k, nama], j) => {
+    const b = document.createElement("button");
+    b.innerHTML = `<b>${j + 1} · ${k}</b><small>${nama}</small>`;
+    if (r.label === k) b.className = "aktif";
+    b.onclick = () => pilih(k);
+    $("tombol").appendChild(b);
+  });
+}
+function pilih(k) { rows[i].label = k; rows[i].catatan = $("catatan").value; simpanLokal(); pindah(1); }
+function pindah(d) { rows[i].catatan = $("catatan").value; i = Math.min(rows.length - 1, Math.max(0, i + d)); simpanLokal(); tampil(); }
+
+$("maju").onclick = () => pindah(1);
+$("mundur").onclick = () => pindah(-1);
+$("lompat").onclick = () => { const k = rows.findIndex(r => !r.label); if (k < 0) alert("Semua kalimat sudah dilabeli."); else { pindah(k - i); } };
+$("nomor").onchange = e => { const k = parseInt(e.target.value, 10) - 1; if (k >= 0 && k < rows.length) pindah(k - i); };
+$("catatan").oninput = () => { rows[i].catatan = $("catatan").value; simpanLokal(); };
+
+document.addEventListener("keydown", e => {
+  if (!rows.length) return;
+  if (document.activeElement === $("catatan") || document.activeElement === $("nomor")) {
+    if (e.key === "Escape") document.activeElement.blur();
+    return;
+  }
+  if (e.key >= "1" && e.key <= "5") pilih(LABEL[+e.key - 1][0]);
+  else if (e.key === "ArrowRight") pindah(1);
+  else if (e.key === "ArrowLeft") pindah(-1);
+  else if (e.key.toLowerCase() === "c") { e.preventDefault(); $("catatan").focus(); }
+});
+
+$("ekspor").onclick = () => {
+  rows[i].catatan = $("catatan").value;
+  const teks = "﻿" + ["id,kalimat,label,catatan", ...rows.map(r => [r.id, r.kalimat, r.label, r.catatan].map(sel).join(","))].join("\r\n") + "\r\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([teks], { type: "text/csv;charset=utf-8" }));
+  a.download = namaBerkas || "lembar_pelabel.csv";
+  a.click();
+};
+</script>
+</body>
+</html>

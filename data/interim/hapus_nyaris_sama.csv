@@ -1,0 +1,11 @@
+﻿id_dibuang,kalimat_dibuang,id_dipertahankan,kalimat_dipertahankan,jaccard
+t1153,pair programming dengan teman sekelas,t0131,lakukan pair programming dengan teman sekelas,0.833
+t1800,buat dokumen perancangan basis data,t0174,buat dokumen perancangan basis data konseptual,0.833
+t1033,atur alarm untuk kelas pagi,t0259,atur alarm bangun untuk kelas pagi,0.833
+t1053,charge laptop dan power bank semalam,t0282,charge laptop dan power bank,0.833
+t1698,atur pencahayaan untuk sesi foto produk,t0320,atur pencahayaan studio untuk sesi foto produk,0.857
+t1022,pelajari prinsip dasar animasi dua belas kaidah,t0386,pelajari prinsip dasar animasi dua belas kaidah Disney,0.875
+t1224,pelajari struktur pohon biner pencarian,t0613,pelajari struktur pohon biner,0.8
+t1456,kembalikan buku ke perpustakaan,t0810,kembalikan buku pinjaman ke perpustakaan,0.8
+t1366,tandai tenggat tugas di kalender,t0900,tandai tenggat tugas di kalender digital,0.833
+t1501,susun lembar penilaian rubrik tugas kelompok,t1495,susun rubrik penilaian tugas kelompok,0.833

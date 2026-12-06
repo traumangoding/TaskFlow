@@ -1,1 +1,31 @@
-# TaskFlow
+# TaskFlow AI
+
+Klasifikasi tugas mahasiswa (5 kategori) dan penjadwal berbasis kategori. PKM-AI Kelompok 11.
+
+## Tahap 1: pelabelan data
+
+Data: 1.913 kalimat tugas unik (`data/raw/todo_list_mahasiswa_final.md`, hanya-baca).
+Label: `BEL` belajar, `TUL` menulis, `PRA` praktik, `KOM` komunikasi, `ADM` administrasi. Lihat `docs/pedoman_label.md`.
+
+Semua skrip dijalankan dari akar repositori. Pasang dulu: `pip install -r requirements.txt`.
+
+| Langkah | Siapa | Perintah / berkas | Hasil |
+|---|---|---|---|
+| 0. Buat lembar (sudah) | A1 | `python scripts/01_buat_lembar.py` | `data/interim/lembar_pelabel{1,2}.csv` |
+| 1. Cek kalimat nyaris sama (sudah) | A1 | `python scripts/00_cek_nyaris_sama.py` | `data/interim/hapus_nyaris_sama.csv` (10 kalimat dibuang saat penggabungan) |
+| 2. Putuskan pertanyaan terbuka di pedoman, kirim ke dosen | Semua | `docs/pedoman_label.md` | Pedoman v0.2 |
+| 3. Percobaan: label 50 kalimat pertama, sendiri-sendiri | A1, A2 | `tools/alat_label.html` | 50 baris pertama tiap lembar terisi |
+| 4. Kappa percobaan | A1 | `python scripts/02_hitung_kappa.py data/interim/lembar_pelabel1.csv data/interim/lembar_pelabel2.csv 50` | Kappa + `kalimat_berbeda_percobaan.csv`; perbaiki pedoman |
+| 5. Pelabelan penuh, sendiri-sendiri | A1, A2 | `tools/alat_label.html`; cek: `python scripts/cek_lembar.py <lembar>` | Dua lembar lengkap |
+| 6. Kappa final | A1 | perintah langkah 4 tanpa `50` | `kappa_final.txt`, `kalimat_berbeda.csv` |
+| 7. Diskusikan kalimat berbeda, isi kolom `label_final` dan `alasan` | A1, A2, K | `data/interim/kalimat_berbeda.csv` | Semua baris berbeda punya `label_final` |
+| 8. Gabungkan + cek Gerbang 1 | A1 | `python scripts/03_buat_tasks_labeled.py` | `data/processed/tasks_labeled.csv` |
+| 9. Bagi 80:20 berstrata, SEKALI | A1 | `python scripts/04_bagi_data.py` | `train.csv`, `test.csv` |
+
+### Alat pelabelan
+
+Buka `tools/alat_label.html` di peramban (tanpa internet, tanpa server), pilih lembar sendiri, tekan `1`–`5` untuk memberi label.
+Pekerjaan tersimpan otomatis di peramban, tetapi tetap tekan **Simpan CSV** secara berkala dan ganti berkas lembar di `data/interim/` dengan hasil unduhan.
+
+Aturan independensi: pelabel tidak melihat lembar pelabel lain atau `data/interim/kunci_sementara.csv` (pengelompokan berkas sumber) sampai pelabelan selesai.
+Bila repositori ini dibagikan ke pelabel, ingat bahwa `kunci_sementara.csv` ikut terbawa; bagikan lembar saja bila perlu.

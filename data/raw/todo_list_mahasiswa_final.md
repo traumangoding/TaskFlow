@@ -1,0 +1,1942 @@
+# To Do List Mahasiswa (Final)
+
+Total **1913** tugas unik dalam 5 kategori. Setiap baris adalah satu tugas.
+
+| Kategori | Jumlah |
+|---|---|
+| Membaca dan belajar | 398 |
+| Menulis dan menyusun dokumen | 386 |
+| Praktik dan pengerjaan teknis | 371 |
+| Komunikasi dan kolaborasi | 368 |
+| Administrasi dan urusan rutin | 390 |
+
+> Catatan: kategori pada berkas ini masih **sementara** (mengikuti pengelompokan di berkas sumber). Label resmi untuk Cohen's Kappa tetap harus dibuat oleh dua pelabel secara independen.
+
+## Membaca dan belajar
+
+- review materi kuliah kelas
+- belajar mid test ADA
+- latihan kuis database
+- ikut seminar blockchain
+- ikut training foto
+- latihan soal akuntansi biaya
+- review standar akuntansi keuangan
+- latihan soal kuis pengantar akuntansi
+- belajar buat ujian tengah semester akuntansi
+- cek materi manajemen operasional
+- cari referensi jurnal bisnis
+- cari referensi moodboard di pinterest
+- eksplorasi font buat tugas tipografi
+- ikut seminar kewirausahaan
+- latihan jurnal umum dan buku besar
+- baca bab tiga buku struktur data
+- tonton rekaman kuliah algoritma pertemuan lima
+- hafalkan rumus turunan parsial buat kalkulus
+- pahami cara kerja protokol routing OSPF
+- baca ulang slide pertemuan kedua statistika
+- pelajari perbedaan stack dan queue
+- tonton tutorial figma tentang auto layout
+- baca jurnal tentang machine learning untuk klasifikasi teks
+- pelajari teori warna dasar buat tugas desain
+- ulang materi hukum Newton sebelum kuis
+- baca artikel tentang etika profesi teknologi informasi
+- tonton video pembahasan soal UTS tahun lalu
+- pelajari konsep inflasi di ekonomi makro
+- baca modul praktikum jaringan komputer
+- latihan soal integral tak tentu
+- catat poin penting dari webinar karier
+- pelajari dasar-dasar pemasaran digital
+- baca studi kasus perusahaan startup lokal
+- hafalkan istilah dalam audit internal
+- pelajari struktur laporan arus kas metode langsung
+- tonton kuliah tamu soal kecerdasan buatan
+- baca peraturan perpajakan terbaru
+- pelajari model OSI layer per layer
+- ulangi bahasan pointer dalam bahasa C
+- baca paper tentang convolutional neural network
+- pelajari prinsip komposisi dalam fotografi
+- tonton dokumenter sejarah desain grafis
+- baca buku pengantar manajemen keuangan
+- pelajari teknik storytelling untuk presentasi
+- latihan soal probabilitas bersyarat
+- baca materi tentang pengendalian intern
+- tonton kelas daring tentang SQL join
+- pelajari konsep rekursi lewat contoh faktorial
+- baca panduan APA untuk sitasi
+- pelajari prinsip dasar animasi dua belas kaidah Disney
+- tonton tutorial after effects untuk pemula
+- baca ringkasan teori perilaku konsumen
+- pelajari cara menghitung break even point
+- ulang materi aljabar linear soal matriks invers
+- baca dokumentasi framework Laravel
+- pelajari konsep REST API
+- tonton podcast tentang manajemen waktu mahasiswa
+- baca artikel soal keamanan siber di kampus
+- pelajari akuntansi aset tetap dan penyusutan
+- hafalkan tahapan siklus hidup pengembangan perangkat lunak
+- baca catatan teman soal sistem operasi
+- latihan soal logika proposisional
+- pelajari sejarah perkembangan ilmu ekonomi
+- tonton ulasan tentang teori kepemimpinan
+- baca materi bahasa Inggris untuk TOEFL
+- latihan listening lewat video berbahasa Inggris
+- kerjakan soal tryout tes potensi akademik
+- pelajari jenis-jenis kontrak kerja
+- baca panduan penggunaan Git dan GitHub
+- pelajari konsep object oriented dengan pewarisan
+- tonton kuliah umum soal ekonomi kreatif
+- baca laporan tahunan sebuah perusahaan publik
+- pelajari analisis rasio likuiditas
+- ulang rumus distribusi normal
+- baca tentang prinsip UX heuristics Nielsen
+- pelajari alur kerja metode agile scrum
+- tonton demo penggunaan docker
+- baca bab tentang teori produksi mikroekonomi
+- pelajari tipografi serif dan sans serif
+- baca artikel mengenai tren desain kemasan
+- pelajari dasar pencahayaan studio foto
+- tonton kelas singkat soal pivot table
+- baca tinjauan pustaka milik kakak tingkat
+- pelajari cara kerja algoritma pencarian biner
+- pelajari beda TCP dan UDP
+- hafalkan perintah dasar linux
+- baca teori motivasi Maslow
+- tonton tutorial blender buat modeling dasar
+- pelajari perhitungan harga pokok produksi
+- baca makalah tentang blockchain dalam akuntansi
+- ulang materi fisika gelombang dan bunyi
+- pelajari pengertian entitas relasi pada ERD
+- baca buku kecil tentang berpikir kritis
+- tonton ceramah tentang kewirausahaan sosial
+- pelajari definisi hipotesis nol dan alternatif
+- baca blog tentang optimasi query database
+- latihan membaca grafik permintaan dan penawaran
+- tonton pelatihan excel fungsi vlookup
+- baca regulasi tentang perlindungan data pribadi
+- pelajari struktur pohon biner
+- ulang bahasan limit fungsi
+- baca laporan riset pasar industri kopi
+- pelajari prinsip desain responsif
+- hafalkan nama-nama tokoh dalam teori manajemen klasik
+- baca panduan etika penelitian
+- tonton video cara menyusun jurnal penyesuaian
+- pelajari konsep big data lima V
+- latihan soal pemrograman dinamis
+- baca artikel soal branding personal
+- pelajari standar penulisan skripsi kampus
+- pelajari metode regresi linear sederhana
+- tonton workshop public speaking
+- baca ulang catatan kuliah pancasila
+- pelajari mekanisme kerja firewall
+- tonton rekaman diskusi panel soal fintech
+- baca bab teori antrian di riset operasi
+- pelajari dasar tata bahasa Jepang untuk kelas pilihan
+- hafalkan kosakata baru bahasa Inggris akademik
+- baca buku desain tanpa ribet
+- pelajari tahapan pembuatan stop motion
+- latihan soal pajak pertambahan nilai
+- baca studi tentang kepuasan pelanggan ritel
+- pelajari cara kerja compiler secara garis besar
+- pelajari konsep subnetting IPv4
+- tonton tutorial lightroom untuk koreksi warna
+- baca tentang analisis rantai nilai Porter
+- ulang materi termodinamika bagian pertama
+- pelajari algoritma pengurutan merge sort
+- baca makalah soal ekonomi hijau
+- pelajari konsep transaksi ACID di database
+- tonton video penjelasan neraca lajur
+- baca panduan menulis abstrak ilmiah
+- pelajari sistem koordinat dan transformasi di grafika komputer
+- latihan menjawab soal studi kasus manajemen sumber daya manusia
+- baca literatur dasar tentang psikologi konsumen
+- pelajari konsep deadlock pada sistem operasi
+- tonton kuliah daring MIT soal pengantar pemrograman
+- baca ringkasan undang-undang cipta kerja bagian ketenagakerjaan
+- pelajari variasi gaya ilustrasi vektor
+- hafalkan akun-akun dalam bagan akun standar
+- pelajari penggunaan regex untuk validasi input
+- baca panduan keselamatan lab komputer
+- tonton tutorial membuat prototipe interaktif
+- ulang materi soal peluang kombinatorik
+- baca artikel tentang digital nomad dan pekerjaan jarak jauh
+- pelajari metodologi design thinking lima tahap
+- pelajari teori portofolio Markowitz
+- baca catatan hasil diskusi kelompok belajar
+- pelajari penggunaan fungsi lambda dalam Python
+- tonton rekaman sesi tanya jawab bersama alumni
+- baca isi syllabus mata kuliah semester ini
+- pelajari konsep caching di sisi peramban
+- latihan soal sistem persamaan linear
+- baca buku tentang kebiasaan atomik
+- pelajari cara membaca laporan laba rugi komprehensif
+- pelajari peta jalan karier data analyst
+- tonton tutorial tentang kerning dan tracking
+- baca artikel populer soal etika kecerdasan buatan
+- pelajari strategi segmentasi targeting positioning
+- ulang istilah penting dalam hukum bisnis
+- pelajari penggunaan tableau untuk visualisasi data
+- baca catatan rapat praktikum minggu lalu
+- pelajari konsep pemrograman asinkron JavaScript
+- baca tulisan tentang kebijakan moneter bank sentral
+- pelajari standar aksesibilitas web WCAG
+- tonton pembahasan latihan soal olimpiade
+- pelajari prinsip dasar enkripsi simetris
+- baca panduan menyusun daftar pustaka otomatis
+- pelajari penghitungan nilai waktu uang
+- hafalkan alur proses bisnis pengadaan barang
+- baca ulasan buku pilihan dosen
+- latihan soal komputasi numerik metode Newton Raphson
+- tonton tutorial pembuatan tipografi kinetik
+- pelajari bagaimana cara kerja mesin pencari
+- baca artikel tentang kesehatan mental mahasiswa
+- pelajari kerangka kerja COSO
+- ulang bab tentang pemodelan UML
+- pelajari alur perkembangan pasar modal Indonesia
+- tonton video review kamera mirrorless
+- baca referensi tambahan buat esai filsafat
+- pelajari gaya penulisan jurnalistik
+- pelajari analisis sentimen sederhana dengan Python
+- baca daftar bacaan wajib untuk mata kuliah sosiologi
+- latihan menghafal tabel periodik unsur
+- tonton diskusi pakar tentang e-commerce Asia Tenggara
+- pelajari konsep microservices
+- baca ringkasan materi sebelum masuk kelas tutorial
+- tinjau kembali catatan kecil dari sesi konsultasi dosen
+- pelajari konsep hashing dan tabel hash
+- baca teori permainan untuk mata kuliah ekonomi
+- tonton ulasan tentang desain sistem notifikasi
+- pelajari tahapan audit eksternal
+- ulang bahasan matriks transformasi pada grafika
+- baca kumpulan soal latihan statistika inferensial
+- pelajari prinsip dasar sistem pakar
+- tonton kelas tentang copywriting persuasif
+- baca laporan tren industri kreatif tahun ini
+- bedah bab satu buku struktur data
+- tonton ulang rekaman kuliah kalkulus
+- rangkum diktat statistika dasar
+- baca jurnal tentang machine learning terapan
+- hafalkan rumus turunan dan integral
+- pelajari konsep normalisasi basis data
+- tandai poin penting di slide jaringan komputer
+- kerjakan soal latihan aljabar linear
+- dengarkan podcast edukasi soal ekonomi makro
+- susun kartu hafalan istilah akuntansi
+- pahami alur algoritma sorting
+- catat ulang materi pertemuan ketiga
+- baca artikel ilmiah tentang etika profesi
+- telusuri tutorial react di youtube
+- ikuti webinar keamanan siber
+- ulas ulang catatan kuliah sistem operasi
+- baca bab tentang pemasaran digital
+- kupas contoh soal fisika dasar
+- selesaikan modul kursus python di coursera
+- tonton video penjelasan hukum newton
+- baca ringkasan teori keagenan
+- pelajari cara kerja enkripsi simetris
+- bandingkan metode depresiasi garis lurus dan saldo menurun
+- simak kuliah umum tentang kecerdasan buatan
+- baca e-book desain antarmuka pengguna
+- pelajari teori warna untuk tugas ilustrasi
+- telaah studi kasus kegagalan startup
+- hafal istilah dasar perpajakan
+- pelajari struktur dokumen sdlc
+- baca panduan penulisan sitasi apa
+- belajar query join pada sql
+- pahami konsep inheritance dan polymorphism
+- tonton tutorial figma tingkat lanjut
+- pelajari teknik komposisi rule of thirds
+- baca regulasi terbaru pajak pertambahan nilai
+- ulangi materi subnetting ip address
+- baca buku pengantar manajemen sumber daya manusia
+- pelajari rumus rasio likuiditas
+- latihan soal deret dan limit fungsi
+- baca paper tentang jaringan saraf tiruan
+- siapkan ringkasan bab teori portofolio
+- pelajari dasar git dan github
+- bikin mind map materi pemasaran jasa
+- selesaikan kuis online di platform kampus
+- baca jurnal tentang perilaku konsumen gen z
+- pelajari fitur pivot table di excel
+- tonton kuliah daring tentang data mining
+- baca modul praktikum basis data minggu ini
+- ulas materi etika bisnis dan csr
+- hafalkan nama-nama protokol lapisan aplikasi
+- baca laporan tahunan perusahaan sebagai bahan studi
+- pelajari prinsip dasar tipografi serif dan sans
+- latihan soal rekayasa perangkat lunak
+- baca panduan teknik fotografi low light
+- pelajari diagram uml use case
+- baca teks hukum bisnis tentang kontrak dagang
+- tonton ulang materi rapat umum pemegang saham
+- baca referensi tentang rantai pasok global
+- pelajari alur kerja agile dan scrum
+- latihan soal matematika diskrit
+- baca buku saku analisis laporan arus kas
+- ikuti workshop dasar ui ux
+- pelajari konsep big data dan hadoop
+- belajar menghitung break even point
+- cermati contoh jurnal penyesuaian
+- ulang konsep pointer dalam bahasa c
+- simak tutorial video editing premiere pro
+- baca tren desain kemasan tahun ini
+- pelajari analisis regresi linear sederhana
+- tuntaskan bacaan wajib mata kuliah sosiologi
+- tinjau ulang soal ujian semester lalu
+- tonton penjelasan konsep inflasi dan deflasi
+- baca artikel tentang strategi digital marketing umkm
+- pelajari hukum ohm dan rangkaian seri paralel
+- telusuri literatur pendukung bab dua skripsi
+- pelajari konsep cloud computing dan iaas
+- baca materi komunikasi antarbudaya
+- latihan menulis kueri mongodb
+- pelajari standar audit internal
+- latihan menggambar anatomi dasar
+- belajar animasi dua belas prinsip disney
+- baca panduan dasar akuntansi syariah
+- pelajari model bisnis kanvas
+- eksplor tutorial blender untuk pemula
+- ulas materi pengendalian kualitas statistik
+- tonton ceramah ted tentang kreativitas
+- pelajari cara kerja compiler
+- baca rangkuman teori permintaan dan penawaran
+- hafalkan kode akun dalam bagan akun
+- belajar membaca grafik candlestick untuk mata kuliah investasi
+- ikuti sesi tutor sebaya mata kuliah kalkulus
+- pelajari konsep machine learning supervised
+- baca catatan kaki jurnal yang akan dikutip
+- pelajari perbedaan ifrs dan psak
+- latihan soal toefl bagian reading
+- belajar kosakata bahasa inggris akademik
+- tonton penjelasan tentang kerangka pancasila untuk kuis kewarganegaraan
+- tonton rekaman kuliah minggu lalu yang terlewat
+- catat rumus turunan parsial ke lembar contekan
+- pahami algoritma dijkstra lewat contoh graf kecil
+- ulangi materi normalisasi basis data sampai bentuk ketiga
+- baca paper tentang heuristik nielsen
+- rangkum prinsip desain antarmuka manusia dan komputer
+- kerjakan soal latihan integral lipat dua
+- hafalkan perintah dasar linux untuk praktikum
+- bedah contoh soal ujian tahun lalu
+- buat kartu flashcard istilah jaringan komputer
+- dengarkan podcast pemrograman sambil perjalanan
+- pelajari cara kerja protokol tcp dan udp
+- telusuri dokumentasi resmi react hooks
+- pahami konsep rekursi dengan menggambar pohon pemanggilan
+- baca artikel etika kecerdasan buatan
+- simak tutorial sql join dari kanal youtube
+- tandai poin penting di slide pertemuan sepuluh
+- latihan big o notation lewat lima soal
+- pelajari struktur pohon biner pencarian
+- kuasai teknik dynamic programming dasar
+- baca ulang catatan kuliah statistika
+- selesaikan modul kursus online python
+- tonton webinar karier di bidang data
+- pelajari teknik wawancara berbasis perilaku
+- baca satu bab buku atomic habits
+- pelajari konsep pengujian usabilitas
+- hafal siklus akuntansi dari jurnal sampai laporan
+- bandingkan metode sorting merge dan quick
+- pahami teorema limit dengan contoh grafik
+- simulasikan soal quiz algoritma greedy
+- kupas materi subnetting kelas c
+- baca ringkasan undang undang perpajakan
+- pelajari alur pembuatan wireframe
+- dalami konsep REST API lewat dokumentasi
+- tonton kuliah umum tentang UX research
+- baca modul praktikum sistem operasi
+- latihan soal deret tak hingga
+- pelajari penjadwalan proses cpu round robin
+- baca e-book desain grafis dasar
+- pelajari teori warna untuk poster
+- dalami konsep hashing dan tabel hash
+- ikuti kelas singkat tentang git branching
+- kuasai pemetaan ER diagram ke tabel relasional
+- pelajari prinsip gestalt untuk tata letak
+- latihan menghitung depresiasi garis lurus
+- hafalkan pasal penting etika bisnis
+- telusuri tutorial tailwind untuk tampilan responsif
+- baca jurnal tentang aksesibilitas web
+- pelajari analisis regresi sederhana di excel
+- pelajari cara membaca neraca keuangan perusahaan
+- dalami konsep graph traversal bfs dan dfs
+- ulas bab kepemimpinan di buku manajemen
+- latihan soal matriks dan determinan
+- pelajari fotografi eksposur segitiga
+- pelajari prinsip dasar animasi dua belas kaidah
+- tonton tutorial after effects untuk transisi
+- kenali macam macam lisensi perangkat lunak
+- telaah bahan bacaan pengantar ekonomi mikro
+- pelajari konsep elastisitas permintaan
+- pelajari dasar keamanan siber dan enkripsi
+- ikuti sesi belajar bareng malam hari di perpustakaan
+- dengarkan rekaman penjelasan dosen soal basis data
+- pelajari penggunaan docker untuk pemula
+- tinjau soal remedial sebelum tanggal ujian
+- pelajari konsep linked list ganda
+- pahami cara kerja jaringan neural sederhana
+- cari tahu perbedaan sql dan nosql
+- selami teori permainan di mata kuliah ekonomi
+- ringkas modul pemasaran digital
+- pelajari akuntansi biaya proses dan pesanan
+- baca panduan lomba sebelum mendaftar
+- kerjakan kuis latihan di platform e-learning
+- telusuri sumber pustaka untuk kerangka teori
+- baca biografi tokoh desainer ternama
+- pelajari strategi menghafal dengan teknik spaced repetition
+- pelajari bahasa pemrograman baru lewat proyek mini
+- telusuri contoh portofolio ux yang bagus
+- baca kisi kisi ujian akhir
+- pelajari penggunaan figma auto layout
+- tonton ulang demo praktikum minggu kemarin
+- kuasai ekspresi reguler untuk validasi form
+- pelajari formula vlookup dan pivot table
+- pelajari pola desain singleton dan factory
+- dalami konsep kompleksitas ruang
+- pelajari lagi hukum newton untuk kuis fisika
+- baca materi gelombang dan optik
+- ringkas teori ekonomi makro dalam satu halaman
+- baca laporan tahunan perusahaan untuk bahan studi kasus
+- kenali gaya penulisan akademik yang baik
+- pelajari alur pemrosesan gambar digital
+- cari tahu cara kerja kompresi file
+- tonton video penjelasan tentang algoritma pencarian biner
+- baca buku pedoman organisasi kemahasiswaan
+- latihan menghitung bunga majemuk
+- tonton dokumenter proses kreatif seniman ilustrasi
+- baca tulisan blog tentang karier fresh graduate
+- siapkan daftar istilah baru untuk dihafal
+- pelajari ritme tipografi di majalah
+- tandai bagian materi yang masih bingung
+- kerjakan soal try out sertifikasi
+- pelajari konsep antrian di manajemen operasi
+- buka kembali kamus istilah akuntansi
+- telaah panduan penulisan makalah kampus
+- catat ide ide menarik dari kuliah tamu
+
+## Menulis dan menyusun dokumen
+
+- buat perencanaan proyek aol ai
+- kerjain laporan comnet
+- bikin laporan cb
+- revisi jobdesc
+- revisi proposal
+- design ppt
+- bikin template approach
+- bikin laporan laba rugi
+- bikin business plan buat proyek
+- bikin kuesioner survei konsumen
+- rapihin portofolio desain
+- tulis esai refleksi mata kuliah agama
+- susun bab satu latar belakang skripsi
+- ketik notulen rapat himpunan
+- rangkum jurnal untuk tinjauan pustaka
+- tulis abstrak versi bahasa Inggris
+- lengkapi daftar isi dan daftar gambar laporan
+- buat makalah kelompok tentang etika bisnis
+- susun CV versi terbaru
+- tulis surat lamaran magang
+- siapkan cover letter untuk perusahaan startup
+- buat proposal kegiatan bakti sosial
+- susun rundown acara orientasi
+- tulis caption untuk konten instagram organisasi
+- bikin artikel opini buat mading kampus
+- ketik ulang catatan kuliah biar rapi
+- buat mind map ringkasan bab sembilan
+- susun kerangka karya tulis ilmiah
+- tulis rencana anggaran biaya kegiatan
+- bikin diagram alir proses bisnis
+- buat dokumen spesifikasi kebutuhan perangkat lunak
+- susun use case diagram sistem perpustakaan
+- tulis laporan akhir praktikum fisika dasar
+- buat flowchart algoritma pencarian
+- ketik naskah video profil jurusan
+- rapikan format penulisan sitasi di bab dua
+- buat poster ilmiah untuk lomba
+- tulis refleksi diri untuk portofolio magang
+- susun surat izin kegiatan ke fakultas
+- bikin ringkasan eksekutif untuk proposal usaha
+- tulis review buku untuk tugas literasi
+- susun daftar pustaka gaya APA tujuh
+- buat spreadsheet anggaran bulanan pribadi
+- tulis script presentasi lima menit
+- bikin laporan kegiatan magang mingguan
+- tulis essay beasiswa dengan sudut pandang pribadi
+- susun timeline proyek akhir semester
+- buat panduan pengguna aplikasi tugas besar
+- tulis dokumentasi API buat tim
+- rancang struktur halaman pada wireframe
+- buat laporan analisis rasio keuangan
+- susun lembar kerja penyesuaian akhir periode
+- tulis kesimpulan dan saran laporan penelitian
+- buat narasi singkat tentang konsep desain kemasan
+- ketik transkrip wawancara narasumber
+- susun matriks risiko proyek
+- buat press release acara seminar
+- tulis ulasan kritis film dokumenter
+- bikin brief kreatif untuk klien tugas branding
+- susun lembar observasi untuk penelitian lapangan
+- tulis jurnal harian kegiatan kepanitiaan
+- buat surat pernyataan kesediaan jadi panitia
+- siapkan outline presentasi sidang proposal
+- susun bahan paparan untuk dosen tamu
+- tulis deskripsi produk usaha rintisan
+- buat dokumen perancangan basis data konseptual
+- bikin dokumen kebijakan privasi untuk aplikasi
+- tulis paragraf pembuka laporan kerja praktik
+- susun materi infografis tentang literasi keuangan
+- buat tabel perbandingan metode penelitian
+- tulis metodologi penelitian kualitatif
+- rancang kuesioner skala likert untuk skripsi
+- susun lembar persetujuan responden
+- bikin catatan perbaikan setelah bimbingan
+- tulis post mortem proyek hackathon
+- susun draf kontrak kerja sama sponsor
+- tulis surat permohonan beasiswa prestasi
+- ketik pidato singkat perwakilan angkatan
+- buat dokumen onboarding untuk anggota baru
+- tulis analisis kebutuhan pengguna aplikasi
+- susun persona pengguna dari hasil riset
+- buat laporan audit sederhana sebuah toko kelontong
+- tulis narasi pengantar katalog portofolio
+- rancang struktur buku panduan kegiatan
+- buat copywriting iklan produk fiktif untuk kelas
+- susun ringkasan hasil diskusi mingguan
+- tulis artikel blog tentang pengalaman volunteer
+- buat daftar periksa persiapan acara
+- bikin grafik perbandingan pendapatan tiga tahun
+- tulis rekomendasi perbaikan untuk studi kasus
+- susun lembar penilaian rubrik tugas kelompok
+- buat catatan rapat singkat dalam dokumen bersama
+- tulis laporan hasil survei kepuasan peserta
+- bikin presentasi pitch untuk lomba bisnis
+- susun peta konsep tentang teori akuntansi
+- tulis surat ucapan terima kasih untuk narasumber
+- buat template laporan bulanan divisi
+- susun kerangka pemikiran dalam penelitian
+- tulis spesifikasi pengujian untuk aplikasi tugas besar
+- ketik poin-poin evaluasi kegiatan
+- buat ringkasan bacaan dalam satu halaman
+- tulis rancangan arsitektur sistem terdistribusi
+- susun narasi proses kreatif karya ilustrasi
+- buat deskripsi singkat tiap karya portofolio
+- tulis refleksi kegiatan kuliah kerja nyata
+- susun log perubahan versi dokumen proyek
+- buat jadwal belajar mingguan di spreadsheet
+- tulis pengantar kata pada buku kenangan angkatan
+- bikin ringkasan temuan usability testing
+- susun proposal penelitian dosen pembimbing
+- tulis ulang kalimat yang terlalu panjang di bab empat
+- buat lembar fakta tentang produk untuk kampanye
+- tulis kronologi kejadian untuk laporan insiden
+- susun glosarium istilah proyek
+- buat template notulensi untuk rapat divisi
+- tulis laporan perbandingan harga pemasok
+- bikin dokumen standar operasional prosedur kegiatan
+- susun naskah podcast kelas komunikasi
+- tulis ulasan produk hasil uji coba
+- buat grafik pareto dari data keluhan
+- susun draf pitch untuk investor angel
+- tulis bagian hasil dan pembahasan laporan praktikum
+- rancang kisi-kisi soal untuk asisten dosen
+- buat dokumentasi arsitektur kode proyek akhir
+- tulis rencana pemasaran untuk usaha kuliner kampus
+- susun penjelasan model bisnis kanvas
+- buat revisi pada abstrak setelah masukan dosen
+- tulis summary rapat evaluasi bulanan
+- bikin daftar kebutuhan logistik acara
+- susun cerita pengguna untuk backlog produk
+- tulis proposal lomba karya tulis ilmiah
+- buat tulisan singkat sebagai bahan newsletter jurusan
+- susun rubrik mandiri untuk menilai portofolio
+- tulis berita acara serah terima barang inventaris
+- bikin ringkasan data penelitian dalam tabel
+- tulis catatan pengembangan diri akhir semester
+- susun ulang urutan slide presentasi akhir
+- buat deskripsi tugas untuk anggota tim
+- tulis daftar pertanyaan wawancara riset pasar
+- rancang tata letak buletin organisasi
+- susun analisis PESTEL untuk industri tekstil
+- tulis surat pengantar permohonan data
+- buat ringkasan panduan wisuda
+- tulis naskah drama pendek tugas bahasa Indonesia
+- susun hasil brainstorming menjadi satu dokumen
+- buat sertifikat digital panitia dengan template
+- tulis kata sambutan ketua pelaksana
+- susun draf anggaran dasar organisasi
+- tulis laporan penilaian kinerja anggota
+- buat outline buku harian proyek tahun depan
+- bikin laporan kajian kelayakan usaha
+- susun hasil audit internal dalam format memo
+- tulis dokumen asumsi proyeksi keuangan
+- buat tabel rincian biaya produksi
+- susun penjelasan dari setiap tab di spreadsheet
+- tulis komentar kode agar mudah dipahami
+- bikin catatan rilis untuk versi pertama aplikasi
+- susun bahan presentasi seminar proposal
+- tulis pengantar singkat untuk dokumentasi foto
+- buat lembar evaluasi mentor magang
+- rapikan margin dan spasi seluruh dokumen skripsi
+- tulis rencana kerja organisasi semester genap
+- bikin rancangan wireframe low fidelity di kertas
+- susun pembahasan soal latihan untuk adik tingkat
+- tulis permohonan peminjaman ruangan secara resmi
+- susun daftar target belajar tiga bulan ke depan
+- tulis ulasan perbandingan dua framework
+- susun daftar tabel dan lampiran skripsi
+- tulis rancangan wawancara untuk tugas etnografi
+- buat ringkasan kebijakan dari tiga artikel berita
+- susun lembar kerja analisis break even
+- tulis surat undangan untuk dosen penguji
+- buat catatan kaki yang konsisten di bab tiga
+- tulis rancangan kerja sama dengan mitra komunitas
+- susun peta perjalanan pelanggan dalam satu halaman
+- buat dokumen perbandingan fitur kompetitor aplikasi
+- tulis narasi singkat untuk video penggalangan dana
+- susun daftar asumsi untuk model keuangan
+- tulis artikel ringkas tentang tips belajar efektif
+- buat bagan struktur organisasi kepanitiaan
+- susun lembar monitoring progres skripsi
+- tulis tinjauan atas literatur yang berbeda pendapat
+- buat pedoman penamaan berkas dan folder proyek
+- tulis catatan hasil kunjungan industri
+- susun bahan pidato pelepasan
+- tulis draf email permohonan wawancara
+- buat tabel jadwal produksi konten
+- susun ringkasan dokumen hukum untuk tugas kewarganegaraan
+- tulis refleksi tentang kerja tim dalam proyek
+- buat lembar rencana pembelajaran individual
+- susun peraturan permainan untuk acara lomba internal
+- tulis ulang paragraf kesimpulan supaya lebih padat
+- buat catatan perbandingan harga bahan baku
+- tulis uraian tugas untuk posisi staf baru
+- susun naskah voice over video promosi
+- tulis kisah sukses singkat dari seorang alumni
+- revisi proposal bisnis
+- tulis draf esai pengantar ilmu politik
+- buat daftar pustaka dengan format apa
+- rangkai abstrak untuk makalah seminar
+- tulis refleksi mingguan mata kuliah kewirausahaan
+- susun kerangka makalah etika profesi
+- edit paragraf pendahuluan laporan magang
+- cek tata bahasa artikel opini kampus
+- buat ringkasan eksekutif proposal sponsorship
+- tulis rencana anggaran kegiatan seminar
+- rancang outline presentasi sidang
+- susun lembar pengesahan laporan kerja praktik
+- tulis caption konten instagram himpunan
+- buat surat permohonan izin kegiatan
+- tulis rangkuman jurnal untuk tugas review
+- buat dokumentasi api untuk proyek akhir
+- susun spesifikasi kebutuhan perangkat lunak
+- tulis user story untuk aplikasi tugas kuliah
+- buat flowchart proses bisnis di draw io
+- ketik naskah video pengenalan jurusan
+- susun rubrik penilaian tugas kelompok
+- tulis cerpen untuk tugas bahasa indonesia
+- buat resume dan cv untuk magang
+- tulis motivation letter beasiswa
+- susun daftar pertanyaan wawancara narasumber
+- tulis transkrip hasil wawancara
+- buat laporan pertanggungjawaban kegiatan
+- rancang struktur database di dokumen perancangan
+- buat slide pembuka untuk presentasi tesis mini
+- tulis kata pengantar laporan praktikum
+- susun tabel perbandingan kompetitor
+- tulis naskah pidato untuk lomba debat
+- rapikan footnote makalah sejarah
+- buat poster ilmiah berukuran a1
+- susun timeline proyek di google sheets
+- tulis deskripsi produk untuk tugas pemasaran
+- susun bab metodologi penelitian kuantitatif
+- tulis ulang paragraf agar bebas plagiarisme
+- buat infografis hasil survei
+- tulis artikel blog tentang pengalaman organisasi
+- susun daftar isi otomatis di word
+- buat lembar kerja budget bulanan pribadi
+- buat laporan keuangan sederhana untuk umkm binaan
+- susun draf kontrak kerja sama dengan mitra
+- tulis naskah podcast kampus
+- buat rangkuman mingguan kegiatan magang
+- susun daftar tilik pengujian aplikasi
+- tulis laporan bug hasil pengujian
+- buat katalog produk digital untuk tugas branding
+- susun brief kreatif proyek desain
+- buat panduan penggunaan aplikasi untuk pengguna awam
+- ketik ulang catatan tangan jadi dokumen digital
+- buat tabel hasil analisis regresi
+- susun kisi-kisi soal untuk tutor sebaya
+- tulis ulasan buku untuk tugas literasi
+- rancang struktur website portofolio
+- buat modul pembelajaran singkat untuk adik tingkat
+- tulis rencana keuangan startup tahun pertama
+- susun lembar observasi lapangan
+- tulis catatan kaki dan referensi bab empat
+- susun agenda acara run down seminar
+- tulis sinopsis film pendek tugas akhir
+- buat template laporan mingguan divisi
+- tulis surat lamaran magang untuk perusahaan teknologi
+- buat daftar riwayat revisi dokumen proyek
+- susun rencana pengujian penerimaan pengguna
+- buat dokumen persyaratan bisnis untuk tugas analisis sistem
+- tulis jurnal harian praktik kerja lapangan
+- rangkai naskah iklan layanan masyarakat
+- susun tabel penjadwalan belajar semester ini
+- tulis ringkasan studi kasus audit
+- buat dokumen risiko dan mitigasi proyek
+- tulis ulang bagian pembahasan skripsi
+- susun diagram erd untuk tugas basis data
+- tulis kode etik tim hackathon
+- buat lembar persetujuan responden penelitian
+- tulis artikel ringkas untuk majalah dinding jurusan
+- susun presentasi laporan keuangan triwulan
+- buat copywriting singkat untuk poster acara
+- tulis kebijakan privasi untuk aplikasi tugas
+- siapkan draf pitch untuk investor simulasi
+- rapikan format margin dan spasi di laporan akhir
+- tulis kerangka teori untuk bab dua
+- buat tabel rasio keuangan dalam laporan tahunan
+- tulis catatan rapat evaluasi bulanan
+- buat template invoice untuk proyek freelance
+- susun rencana pemasaran produk fiktif
+- tulis deskripsi proyek untuk portofolio github
+- buat file readme untuk repositori tugas
+- susun outline makalah etika profesi
+- tulis abstrak jurnal dalam bahasa inggris
+- rampungkan bab pendahuluan skripsi
+- sunting typo di laporan praktikum fisika
+- tulis refleksi mingguan untuk mata kuliah karakter
+- buat notulen rapat divisi acara
+- susun kerangka esai untuk lomba karya tulis
+- rapikan daftar pustaka dengan format apa
+- karang caption instagram untuk kegiatan himpunan
+- menyusun timeline kegiatan semester genap
+- buat surat izin kegiatan untuk dekanat
+- perbarui cv dengan pengalaman terbaru
+- gambar diagram use case untuk laporan
+- tulis user story untuk fitur login
+- susun readme proyek github
+- dokumentasikan endpoint api dalam satu file
+- tulis panduan instalasi untuk anggota tim
+- merangkum hasil survei menjadi satu halaman
+- buat infografis ringkas dari data penelitian
+- susun slide pembuka untuk presentasi final
+- tulis naskah pidato lima menit
+- tulis skrip video promosi organisasi
+- siapkan naskah mc untuk acara penutupan
+- karang sinopsis untuk proyek film pendek
+- buat laporan pertanggungjawaban dana acara
+- tulis catatan evaluasi setelah event selesai
+- perbaiki tata bahasa di draft proposal sponsor
+- susun daftar tugas terbagi per anggota tim
+- buat jurnal harian praktikum
+- tulis kesimpulan akhir laporan praktikum jaringan
+- buat tabel perbandingan produk pesaing
+- tulis analisis masalah untuk studi kasus manajemen
+- susun rekomendasi strategi dari hasil analisis swot
+- selesaikan bagian metodologi penelitian
+- tulis ringkasan eksekutif untuk business plan
+- susun proposal sponsorship untuk perusahaan lokal
+- buat kerangka pitch deck tujuh slide
+- tulis copy untuk halaman landing page
+- tulis tinjauan pustaka tiga paragraf
+- perbaiki tata letak laporan di microsoft word
+- tambahkan nomor halaman dan daftar isi otomatis
+- tulis daftar riwayat kegiatan organisasi
+- susun portofolio fotografi dalam bentuk pdf
+- bikin template email resmi ke dosen
+- buat standar penamaan file tim
+- susun flowchart alur sistem informasi
+- tulis catatan kaki untuk kutipan langsung
+- susun checklist keperluan sebelum ujian
+- ketik ulang catatan tulisan tangan
+- tulis draft pengumuman rapat umum
+- buat deskripsi singkat untuk kartu karakter
+- tulis artikel populer tentang teknologi untuk majalah kampus
+- susun logbook kegiatan magang
+- tulis feedback untuk laporan teman sekelompok
+- tulis rencana studi satu semester
+- buat laporan perkembangan mingguan proyek
+- susun peta konsep dari materi bab lima
+- tulis kata pengantar laporan akhir
+- format ulang tabel hasil di lampiran
+- tulis dokumentasi desain sistem
+- susun ringkasan rapat tim dalam lima poin
+- tulis teks alternatif untuk gambar di situs
+- tulis term of reference untuk kepanitiaan
+- susun tabel pembagian tugas panitia
+- tulis analisis kebutuhan pengguna dari wawancara
+- tulis laporan hasil uji coba aplikasi
+- susun persona pengguna untuk riset ux
+- tulis problem statement dengan jelas
+- buat journey map pelanggan
+- susun laporan keuangan bulanan himpunan
+- tulis rangkuman buku untuk tugas resensi
+- tulis esai argumentatif tentang media sosial
+- tuliskan poin evaluasi untuk presentasi kemarin
+- siapkan bahan tulisan untuk blog pribadi
+- tulis kronologi kejadian untuk laporan kasus
+- susun arsip dokumen proyek berdasarkan tanggal
+- tulis surat pernyataan kesediaan tim
+- buat lembar kerja penilaian rubrik
+- tulis pesan pengantar untuk newsletter jurusan
+- buat naskah podcast tentang dunia kerja
+- tulis instruksi penggunaan prototipe
+- tulis analisis kompetitor dalam tabel
+- tulis versi singkat dari proposal untuk investor
+- rangkai narasi di balik konsep desain
+- susun daftar referensi untuk presentasi
+- tulis catatan perbaikan dari hasil sidang
+- tulis kata kunci seo untuk artikel
+- tulis pernyataan visi untuk tim proyek
+- tulis daftar risiko beserta mitigasinya
+- rapikan slide dengan satu gaya visual konsisten
+- tulis agenda rapat untuk besok pagi
+- susun lembar jawaban esai ujian terbuka
+- rangkum seminar yang baru diikuti
+- susun catatan rumus penting di satu halaman
+- buat dokumen perancangan basis data
+- tulis laporan hasil observasi lapangan
+- tulis ulasan film untuk tugas apresiasi
+- susun tabel jadwal produksi video
+- perbaiki susunan kalimat di abstrak
+- tulis surat penawaran jasa desain
+- buat dokumen standar prosedur operasional kepanitiaan
+
+## Praktik dan pengerjaan teknis
+
+- mengerjakan gslc
+- lanjutin desain interface
+- design poster
+- kerjain aol db
+- kerjain lomba hackathon
+- bikin sketsa konsep karakter
+- revisi layout poster di illustrator
+- foto produk buat tugas fotografi
+- render video motion graphic
+- revisi warna dan komposisi ilustrasi
+- export file desain siap cetak
+- rekonsiliasi bank buat tugas
+- hitung pajak penghasilan badan
+- cek neraca saldo biar balance
+- kerjain studi kasus audit
+- input data transaksi di excel
+- kerjakan tugas online
+- debug error null pointer di program java
+- bangun halaman login dengan react
+- konfigurasi router di packet tracer
+- buat query SQL untuk laporan penjualan
+- jalankan unit test pada modul pembayaran
+- deploy aplikasi tugas besar ke server kampus
+- install dan atur virtual machine ubuntu
+- buat skema database untuk sistem perpustakaan
+- optimalkan loop agar program lebih cepat
+- implementasikan algoritma dijkstra dalam python
+- rakit rangkaian lampu dengan arduino
+- kalibrasi sensor suhu untuk praktikum
+- push commit terakhir ke repositori tim
+- merge cabang fitur ke main
+- bereskan konflik merge di file konfigurasi
+- bikin REST API untuk data mahasiswa
+- uji coba endpoint memakai postman
+- tulis fungsi validasi form di javascript
+- atur kabel LAN di laboratorium
+- pasang switch dan cek konektivitas antar komputer
+- latihan membuat model 3D di blender
+- tekstur ulang objek kursi pada proyek 3D
+- animasikan logo dengan keyframe
+- susun layer vektor ilustrasi menjadi rapi
+- tracing sketsa tangan menjadi vektor
+- mockup kemasan dalam bentuk tiga dimensi
+- atur pencahayaan studio untuk sesi foto produk
+- edit foto portrait di lightroom
+- retouch kulit pada foto model
+- coba tiga variasi palet warna untuk poster
+- buat prototipe aplikasi di figma
+- uji coba alur navigasi prototipe bersama teman
+- eksperimen dengan efek glitch di premiere
+- potong rekaman wawancara menjadi klip pendek
+- mixing audio untuk video dokumenter
+- scan sketsa dengan resolusi tinggi
+- cetak uji warna pada kertas art paper
+- jilid dan finishing katalog portofolio
+- hitung penyusutan aset memakai metode saldo menurun
+- susun jurnal penyesuaian di software akuntansi
+- buat laporan buku besar pembantu piutang
+- verifikasi saldo kas dengan bukti transaksi
+- hitung harga pokok penjualan metode FIFO
+- selesaikan soal kasus pajak penghasilan karyawan
+- siapkan formulir SPT tahunan simulasi
+- bangun model dcf sederhana di excel
+- pakai solver untuk optimasi alokasi anggaran
+- jalankan analisis regresi di SPSS
+- olah data survei dengan pivot table
+- buat dashboard penjualan di power BI
+- visualisasikan tren harga dengan matplotlib
+- latih model klasifikasi dengan scikit-learn
+- evaluasi akurasi model menggunakan confusion matrix
+- scraping data harga dari situs e-commerce
+- jalankan simulasi antrian dengan python
+- coba kompilasi program C di terminal
+- perbaiki warning pada kode assembly
+- implementasi struktur data linked list tanpa library
+- tulis stored procedure untuk transaksi
+- indeks kolom agar query lebih cepat
+- backup database sebelum migrasi
+- isi data dummy ke tabel pengujian
+- konfigurasi docker compose buat proyek kelompok
+- set up pipeline CI sederhana di github
+- cek log server saat terjadi error
+- amankan input form dari injeksi SQL
+- coba kerjakan soal live coding dengan timer
+- rakit komputer mini dengan raspberry pi
+- pasang sistem operasi dual boot
+- ukur kecepatan jaringan wifi kampus
+- konfigurasi VLAN pada switch virtual
+- hitung subnet untuk tiga departemen
+- buat aplikasi to do sederhana dengan flutter
+- uji aplikasi di emulator android
+- sinkronkan aset desain ke dalam project unity
+- atur collider pada karakter game
+- buat level pertama game tugas akhir
+- rekam gameplay untuk bahan presentasi
+- perbaiki bug lompatan pemain di game
+- bikin animasi walk cycle delapan frame
+- gambar ulang karakter dengan garis yang lebih bersih
+- susun frame stop motion satu per satu
+- atur ritme potongan di video musik
+- bikin thumbnail untuk video kelas
+- ekspor gambar dalam resolusi tiga kali lipat
+- rapikan layer photoshop dan beri nama jelas
+- siapkan file CMYK untuk percetakan
+- cek bleed dan margin sebelum cetak
+- gunting dan tempel mockup brosur
+- uji keterbacaan font pada ukuran kecil
+- warnai ilustrasi digital dengan teknik cel shading
+- jahit prototipe tas untuk tugas desain produk
+- bikin maket bangunan dari karton
+- praktik titrasi di laboratorium kimia
+- ukur arus dan tegangan dengan multimeter
+- simulasikan rangkaian logika di logisim
+- kerjakan lembar kerja praktikum mikrokontroler
+- ambil data pengamatan pada percobaan gelombang
+- hitung galat dari hasil pengukuran
+- plot grafik hasil praktikum dengan origin
+- catat data percobaan di buku laboratorium
+- jalankan skrip otomatisasi pada excel
+- rekap data inventaris toko di spreadsheet
+- hitung nilai bunga majemuk pada tabel amortisasi
+- tuntaskan studi kasus penilaian saham
+- hitung rasio profitabilitas dari laporan contoh
+- bangun anggaran kas untuk simulasi bisnis
+- rancang simulasi bisnis di game manajemen
+- uji coba produk contoh kepada lima responden
+- buat prototipe kemasan dari kertas karton
+- gunakan canva untuk membuat feed instagram
+- jadwalkan unggahan konten lewat tools penjadwalan
+- uji A/B pada dua versi poster
+- cek performa landing page dengan lighthouse
+- perbaiki tampilan mobile yang berantakan
+- tambahkan fitur pencarian di aplikasi web
+- hubungkan front end dengan back end
+- tangani error saat upload file
+- pasang autentikasi JWT pada API
+- coba fitur dark mode pada antarmuka
+- ganti ikon aplikasi dengan versi vektor
+- tulis test case untuk kasus batas
+- jalankan profiler untuk mencari kebocoran memori
+- kompres gambar agar halaman lebih ringan
+- konversi data CSV ke format JSON
+- migrasikan tabel lama ke skema baru
+- bangun chatbot sederhana dengan aturan if else
+- latih jaringan saraf kecil untuk digit tulisan tangan
+- cek overfitting pada hasil pelatihan
+- atur hyperparameter lewat grid search
+- anotasi data gambar untuk dataset kelompok
+- jalankan notebook jupyter dari awal sampai akhir
+- gabungkan modul buatan teman ke proyek utama
+- cek ulang rumus yang error di sel excel
+- hitung depresiasi dengan metode jumlah angka tahun
+- koreksi selisih kecil pada rekonsiliasi kas
+- sesuaikan format akun dengan bagan standar
+- latihan soal live praktikum database
+- potret detail tekstur untuk tugas fotografi makro
+- ambil gambar langit senja untuk bahan latar
+- pasang tripod dan atur fokus manual
+- simulasikan transaksi pembelian kredit di aplikasi
+- cetak label harga untuk lomba bazar
+- bangun stan pameran untuk acara fakultas
+- siapkan demo produk untuk juri lomba
+- uji ketahanan prototipe dengan beban sederhana
+- olah suara voice over memakai audacity
+- cek sinkronisasi subtitle dengan dialog
+- gambar ulang denah ruang dengan skala yang benar
+- ukur ulang dimensi kemasan agar pas
+- cetak ulang tiga halaman yang tinta pudar
+- ukur lebar kolom agar tabel di laporan pas
+- pasang plugin lint pada editor kode
+- coba algoritma greedy untuk soal penjadwalan
+- buat animasi loading pada tombol aplikasi
+- konversi file video ke format yang lebih ringan
+- cek kompatibilitas aplikasi di beberapa peramban
+- atur kontras warna agar lolos standar aksesibilitas
+- jalankan migrasi skema memakai alat ORM
+- cetak ulang sampel kain dengan motif baru
+- tes kecepatan render pada tiga pengaturan berbeda
+- buat ikon set dengan grid dua puluh empat piksel
+- uji coba mikrofon dan kamera sebelum rekaman
+- tambah validasi di form pendaftaran peserta
+- bangun komponen tabel yang bisa diurutkan
+- buat skrip untuk mengganti nama banyak berkas sekaligus
+- susun rangkaian seri paralel di papan percobaan
+- buat grafik perbandingan hasil dua algoritma
+- hitung ulang saldo awal pada jurnal pembuka
+- selesaikan latihan soal rekursi di platform kompetisi
+- ambil tangkapan layar hasil pengujian untuk laporan
+- modifikasi template wordpress untuk blog kelas
+- uji beban sederhana pada API tugas kelompok
+- isi lembar data praktikum dengan cermat
+- lukis ulang objek dengan teknik cat air
+- potret ulang sampel produk dengan latar putih
+- gambar bagan ER pada draw io
+- debug error pada program java
+- coding fitur login dengan firebase
+- rancang skema tabel di mysql
+- deploy website tugas ke hosting gratis
+- tulis unit test untuk modul kalkulator
+- push kode ke repositori github
+- perbaiki bug pada tampilan responsif
+- pasang dan atur server xampp
+- install ulang library yang bermasalah
+- optimalkan query yang lambat
+- gambar wireframe halaman beranda
+- bangun halaman dashboard dengan bootstrap
+- uji koneksi api menggunakan postman
+- olah dataset dengan pandas
+- latih model klasifikasi sederhana
+- visualisasi data penjualan di tableau
+- rakit rangkaian lampu led di breadboard
+- ukur tegangan di praktikum elektronika
+- kalibrasi sensor suhu arduino
+- solder komponen di papan pcb
+- jalankan eksperimen pendulum di laboratorium
+- catat data pengamatan praktikum fisika
+- ambil sampel foto outdoor untuk tugas portofolio
+- retouch foto potret di lightroom
+- atur pencahayaan studio mini di kamar
+- edit video dokumenter di davinci resolve
+- animasikan logo dengan after effects
+- gambar ulang vektor logo umkm
+- cutting stiker untuk proyek branding
+- ilustrasi digital karakter maskot kampus
+- mockup kemasan di photoshop
+- siapkan file warna cmyk sebelum cetak
+- buat model tiga dimensi di blender
+- uji kelayakan usability dengan lima responden
+- hitung nilai npv dan irr proyek investasi
+- susun jurnal penyesuaian akhir periode
+- hitung harga pokok produksi bulan ini
+- buat kertas kerja audit di spreadsheet
+- hitung depresiasi aset tetap
+- cek kembali kesalahan posting buku besar
+- hitung ppn masukan dan keluaran
+- isi spt tahunan simulasi di praktikum pajak
+- buat laporan perubahan modal
+- jalankan simulasi monte carlo di excel
+- bangun model keuangan tiga laporan
+- uji regresi dengan spss
+- olah data kuesioner di google forms
+- hitung uji validitas dan reliabilitas
+- buat grafik tren penjualan di excel
+- tulis skrip otomatisasi dengan python
+- buat bot sederhana untuk telegram
+- rancang algoritma pencarian rute
+- implementasi struktur data linked list
+- kompilasi program c dan cek warning
+- ubah kode agar lebih efisien
+- refactor fungsi yang terlalu panjang
+- setup virtual machine untuk praktikum linux
+- cek log server saat error muncul
+- aktifkan firewall pada jaringan lab
+- pasang kabel utp di lab jaringan
+- uji kecepatan transfer data antar komputer
+- perbarui driver perangkat laptop
+- cadangkan data proyek ke hard disk eksternal
+- bersihkan data duplikat di spreadsheet
+- buat formula vlookup untuk rekap nilai
+- latih keterampilan stop motion untuk tugas animasi
+- rekam audio voice over untuk video
+- cetak dummy booklet dan cek lipatannya
+- uji warna hasil cetak sablon
+- buat maket arsitektur dari karton
+- gambar teknik komponen mesin di autocad
+- hitung beban struktur sederhana
+- uji kekuatan material di laboratorium
+- ukur tinggi bangunan dengan theodolit
+- bangun landing page produk fiktif
+- ganti tema warna situs di css
+- atur animasi transisi halaman
+- perbaiki typo pada antarmuka aplikasi
+- hubungkan aplikasi ke basis data cloud
+- uji beban aplikasi dengan jmeter
+- scan kerentanan website latihan
+- rancang rangkaian listrik rumah di simulator
+- rekam layar demonstrasi aplikasi
+- edit ulang thumbnail video tugas
+- bikin chart perbandingan biaya produksi
+- selesaikan analisis break even di excel
+- tes fungsi macro pada file laporan
+- hitung ukuran sampel untuk penelitian
+- beri anotasi pada gambar dataset
+- siapkan lingkungan docker untuk proyek tim
+- koding fitur autentikasi pengguna
+- perbaiki bug pada halaman checkout
+- buat skema database untuk toko online
+- tulis query sql dengan subquery
+- deploy aplikasi ke server percobaan
+- rancang topologi jaringan kantor kecil
+- debug program rekursi yang looping tanpa akhir
+- implementasikan struktur data heap dari nol
+- susun unit test untuk modul pembayaran
+- rakit rangkaian sederhana di praktikum elektronika
+- ukur hasil percobaan pendulum di lab fisika
+- hitung galat pengukuran praktikum
+- olah data mentah survei memakai pandas
+- buat visualisasi grafik penjualan bulanan
+- latih model klasifikasi dengan dataset kecil
+- bersihkan dataset dari nilai kosong
+- rancang komponen tombol dan form reusable
+- slicing desain menjadi halaman html
+- tambahkan animasi hover pada kartu produk
+- integrasikan peta ke dalam aplikasi
+- tes tampilan di layar ponsel dan tablet
+- perbaiki kontras warna agar mudah dibaca
+- buat endpoint api untuk daftar tugas
+- sambungkan frontend dengan backend lewat fetch
+- atur cors pada server express
+- tulis skrip migrasi tabel
+- pasang library baru dan cek kompatibilitasnya
+- setel environment variable untuk produksi
+- latih algoritma sorting di platform kompetisi
+- selesaikan soal coding di leetcode
+- ujicoba kecepatan program dengan input besar
+- buat kalkulator sederhana dengan gui
+- rancang class diagram lalu terapkan di kode
+- rekam layar demo aplikasi
+- edit video dokumenter di premiere
+- mixing suara untuk proyek video
+- atur pencahayaan untuk sesi foto produk
+- retouch foto hasil pemotretan
+- gambar ilustrasi vektor untuk stiker
+- buat logo untuk proyek branding
+- susun mockup kaos dan tote bag
+- cetak poster ukuran a3 di percetakan
+- uji coba warna cetak sebelum produksi massal
+- pasang rig sederhana pada karakter
+- animasikan siklus jalan karakter
+- buat pola kemasan dengan dieline
+- hitung harga pokok produksi barang
+- cocokkan saldo kas dengan bukti transaksi
+- hitung penyusutan aset tetap di spreadsheet
+- buat tabel amortisasi pinjaman
+- olah data keuangan perusahaan sampel
+- uji hipotesis dengan spss
+- hitung nilai npv dan irr untuk proyek
+- bangun dashboard di power bi
+- rapikan formula excel biar tidak error
+- buat simulasi antrian dengan python
+- kerjakan proyek akhir mata kuliah pbo
+- jalankan pengujian usabilitas dengan lima pengguna
+- catat temuan dari uji coba prototipe
+- rancang sistem notifikasi untuk aplikasi
+- setel database lokal untuk pengembangan
+- cadangkan proyek ke repositori github
+- merge cabang fitur ke cabang utama
+- selesaikan konflik pada pull request
+- tinjau kode teman sebelum digabung
+- instal dependensi proyek di laptop baru
+- perbaiki layout yang pecah di browser lain
+- tambahkan validasi input pada form pendaftaran
+- bangun fitur pencarian dengan filter
+- buat halaman admin untuk kelola data
+- pasang fitur login dengan google
+- ubah gambar menjadi format webp agar ringan
+- uji keamanan form terhadap sql injection
+- latihan membuat query agregasi
+- buat stored procedure sederhana
+- konversi diagram er menjadi skrip create table
+- cek performa halaman memakai lighthouse
+- siapkan data dummy untuk demo
+- rancang algoritma rute terpendek untuk peta kampus
+- tulis solusi soal graf untuk latihan lomba
+- simulasikan serangan ping untuk praktikum jaringan
+- atur ip statis di lab komputer
+- rapikan struktur folder proyek
+- buat sketsa wireframe di kertas lebih dulu
+- cetak prototipe kartu permainan
+- rancang antarmuka dengan mode gelap
+- pasang ikon dan font ke dalam desain
+
+## Komunikasi dan kolaborasi
+
+- persiapan interview tfi
+- mempersiapkan interview cb
+- persiapan interview orgnasisasi
+- kerja kelompok compnet
+- kerja kelompok comphys
+- presentasi comnet
+- volunteer usher mobilisasi
+- tanggal 1 volun mobilisasi
+- cek jobdesc dnd
+- cek jobdesc humas
+- bales chat dosen pembimbing
+- bales forum ai
+- latihan presentasi computer network
+- asistensi tugas ke dosen
+- kerja kelompok proyek branding umkm
+- kerja kelompok analisis laporan keuangan
+- kerja kelompok studi kasus bisnis
+- rapat evaluasi divisi marketing
+- balas forum diskusi ekonomi
+- siapin pertanyaan buat dosen tamu
+- latihan pitch deck presentasi
+- presentasi strategi pemasaran
+- konsultasi bab dua skripsi dengan dosen
+- hubungi kakak tingkat soal info magang
+- tanya teman soal materi yang terlewat
+- ajak anggota tim diskusi pembagian tugas
+- kabari ketua kelompok tentang progres
+- pimpin rapat koordinasi panitia
+- jadi moderator diskusi panel
+- bawakan sesi tanya jawab dengan narasumber
+- hadiri rapat pleno himpunan
+- ikut kumpul perdana divisi acara
+- hubungi sponsor lewat email resmi
+- tindak lanjuti balasan dari calon sponsor
+- telepon vendor percetakan buat negosiasi harga
+- negosiasi jadwal praktikum dengan asisten
+- kirim pesan pengingat ke seluruh peserta
+- umumkan perubahan jadwal di grup angkatan
+- dampingi peserta baru saat registrasi
+- sambut tamu undangan di meja penerima
+- latihan wawancara dengan simulasi HRD
+- siapkan jawaban untuk pertanyaan kelemahan diri
+- ikut mock interview bersama career center
+- minta rekomendasi dari dosen untuk beasiswa
+- ngobrol santai dengan mentor soal arah karier
+- datang ke jam konsultasi dosen wali
+- jelaskan kendala kode kepada teman satu tim
+- review kode bareng rekan kelompok
+- lakukan pair programming dengan teman sekelas
+- sampaikan laporan progres mingguan ke pembimbing
+- paparkan hasil riset di depan kelas
+- latihan membawakan demo aplikasi
+- rekam video perkenalan diri untuk seleksi
+- ikut sesi networking acara alumni
+- sapa pembicara seminar dan minta kontak
+- berikan masukan pada presentasi kelompok lain
+- terima kritik dari juri lomba dengan terbuka
+- bantu teman yang kesulitan memahami akuntansi
+- jadi tutor sebaya untuk mata kuliah kalkulus
+- gelar sesi belajar bersama menjelang ujian
+- atur jadwal rapat lewat polling
+- siapkan agenda rapat sebelum dimulai
+- kirim notulen kepada semua peserta rapat
+- bagi tugas dan tenggat di papan kanban
+- perbarui status tugas di trello
+- gabung ke grup diskusi telegram mata kuliah
+- aktif bertanya di sesi webinar
+- tulis komentar membangun di forum LMS
+- jawab pertanyaan adik tingkat di grup
+- koordinasi dengan tim dokumentasi sebelum acara
+- samakan persepsi tema acara dengan divisi desain
+- diskusi konsep video bareng tim kreatif
+- minta feedback desain kepada teman satu studio
+- presentasikan moodboard ke klien tugas
+- jelaskan alasan pemilihan warna kepada dosen
+- tawarkan produk kepada calon pembeli saat bazar
+- layani pertanyaan pengunjung di booth pameran
+- lakukan wawancara dengan pemilik usaha lokal
+- buat janji temu dengan narasumber penelitian
+- kunjungi responden untuk mengisi kuesioner
+- bagikan tautan survei di grup kelas
+- pantau respons peserta pada kuesioner
+- latihan debat untuk lomba antar kampus
+- latihan menyampaikan pidato di depan cermin
+- bahas strategi lomba bareng satu tim
+- sepakati pembagian peran dalam tim hackathon
+- sinkronkan hasil pekerjaan front end dan back end
+- adakan stand up meeting singkat setiap pagi
+- temui koordinator lab untuk urusan alat
+- bicarakan perpanjangan tenggat dengan dosen
+- jelaskan alasan keterlambatan kepada asisten
+- minta penjelasan ulang soal kuis kepada dosen
+- hubungi admin prodi soal jadwal sidang
+- ajukan pertanyaan lewat email kepada penguji
+- diskusi topik skripsi dengan teman seangkatan
+- ikut forum alumni jurusan secara daring
+- jadi pembawa acara pada malam keakraban
+- latih kompak dengan tim paduan suara kampus
+- ikut gladi resik acara wisuda
+- bantu panitia mengatur barisan peserta
+- jadi relawan registrasi di acara donor darah
+- ajak teman ikut kegiatan bersih pantai
+- menyapa peserta baru di grup whatsapp komunitas
+- siapkan materi sharing untuk anggota komunitas
+- bawakan workshop singkat soal desain dasar
+- menjadi pemateri di kelas asistensi
+- kolaborasi dengan jurusan lain buat proyek lintas bidang
+- tukar kontak dengan mitra proyek dari kampus lain
+- kabari pembimbing soal perubahan judul
+- hubungi tim humas untuk publikasi acara
+- koordinasikan jadwal posting dengan tim media sosial
+- diskusi pembagian tugas pembuatan poster
+- ingatkan teman satu kelompok soal tenggat pengumpulan
+- hubungi teman yang belum membalas kabar rapat
+- cek kesiapan pembicara tiga hari sebelum acara
+- hubungi MC untuk konfirmasi susunan acara
+- jemput narasumber di stasiun
+- antar tamu undangan ke ruang acara
+- latihan menjawab pertanyaan sidang dengan teman
+- siapkan skrip tanya jawab untuk presentasi akhir
+- simulasi presentasi lengkap dengan timer
+- jelaskan model bisnis kepada juri secara singkat
+- ceritakan pengalaman organisasi dalam wawancara
+- jawab pesan rekan magang yang bertanya soal tugas
+- ikut meeting zoom dengan supervisor magang
+- tanyakan umpan balik kerja kepada mentor
+- sampaikan ide fitur baru ke product owner tim
+- debat sehat soal pilihan teknologi dengan teman
+- cari solusi bareng saat server tim bermasalah
+- minta bantuan kakak tingkat untuk debugging
+- ajak diskusi dosen soal peluang penelitian
+- hubungi pembicara tamu untuk mengucapkan terima kasih
+- kirim ucapan selamat kepada teman yang menang lomba
+- hadiri acara pelepasan mahasiswa baru
+- menyapa petugas perpustakaan untuk menanyakan buku
+- tanyakan prosedur peminjaman alat kepada laboran
+- negosiasi pembagian tugas yang adil di kelompok
+- selesaikan perbedaan pendapat dalam tim dengan kepala dingin
+- bantu anggota baru memahami alur kerja divisi
+- bimbing adik asuh dalam kegiatan mentoring
+- rapat singkat dengan tim sebelum presentasi
+- pastikan semua anggota hadir saat sidang kelompok
+- tawarkan bantuan kepada panitia yang kewalahan
+- bangun relasi dengan komunitas desainer lokal
+- ikut diskusi kelompok terarah untuk penelitian
+- lakukan pitching ide usaha kepada dosen kewirausahaan
+- jelaskan fitur aplikasi kepada calon pengguna
+- uji coba produk dengan teman sambil minta komentar
+- ajak tim melakukan retrospektif setelah proyek selesai
+- berikan apresiasi kepada anggota tim yang berkontribusi besar
+- sosialisasikan program kerja kepada anggota organisasi
+- adakan open recruitment dan wawancarai calon anggota
+- kabari peserta lomba soal hasil seleksi
+- kumpulkan aspirasi mahasiswa lewat forum terbuka
+- kirim undangan rapat kepada seluruh pengurus
+- diskusikan kendala skripsi dengan sesama pejuang wisuda
+- ikut sesi curhat bersama konselor kampus
+- hubungi teman lama untuk bertukar informasi lowongan
+- balas komentar di postingan komunitas
+- ikut sesi live instagram bareng organisasi
+- koordinasi pengambilan barang titipan di sekretariat
+- tanyakan arahan revisi kepada penguji skripsi
+- ajak teman melakukan simulasi sidang
+- hubungi juru foto untuk acara dokumentasi
+- bahas anggaran kegiatan dengan bendahara
+- beri tahu panitia tentang perubahan konsumsi
+- minta saran desain dari dosen seni rupa
+- bawakan ice breaking pada acara pembukaan
+- jelaskan alur lomba kepada para juri
+- kabari tim soal kendala teknis lomba daring
+- hubungi petugas kebersihan untuk koordinasi acara
+- jemput perwakilan sponsor di lobi kampus
+- diskusi cara membagi hasil laba dengan tim usaha
+- temui kepala laboratorium untuk meminta izin penelitian
+- sampaikan rasa terima kasih kepada pembimbing lapangan
+- koordinasi urutan penampilan dengan koordinator hiburan
+- bahas isi pamflet bersama tim publikasi
+- latihan menyampaikan kabar kurang baik dengan sopan
+- tawarkan diri untuk jadi notulen rapat
+- tukar jadwal piket dengan teman satu divisi
+- undang kakak tingkat untuk berbagi pengalaman lomba
+- cek kesediaan pembicara lewat pesan singkat
+- bantu menenangkan rekan kelompok yang panik sebelum presentasi
+- minta tanggapan teman soal draf pitch
+- atur giliran bicara agar semua anggota kebagian
+- hubungi pengelola gedung soal sewa aula
+- bicarakan pembagian tugas pada kerja bakti kampus
+- tanya ketua panitia soal kebutuhan relawan
+- laporkan hasil rapat kepada ketua organisasi
+- temani teman baru berkeliling kampus
+- sampaikan keluhan fasilitas kepada bagian sarana
+- ajak anggota kelompok makan siang sambil berdiskusi
+- sapa tim pengurus lintas angkatan di forum sharing
+- konfirmasi jadwal bimbingan lewat pesan singkat
+- tanya dosen soal rubrik penilaian presentasi
+- hubungi juri undangan untuk menyesuaikan waktu lomba
+- klarifikasi salah paham di grup dengan kepala dingin
+- beri semangat kepada tim sebelum lomba dimulai
+- bantu penerjemah acara memahami istilah teknis
+- interview cb
+- kerjain lomba hackathon bareng tim
+- jadwalkan rapat koordinasi panitia
+- hubungi narasumber untuk sesi wawancara
+- balas email asisten dosen soal revisi
+- ajak anggota kelompok diskusi lewat zoom
+- bagi tugas ke anggota tim proyek
+- bantu adik tingkat memahami materi dasar
+- ikut diskusi panel di forum kampus
+- hadir di sesi konsultasi bimbingan akademik
+- konfirmasi kehadiran ke koordinator acara
+- hubungi sponsor untuk kegiatan himpunan
+- kirim pesan terima kasih ke mentor
+- latihan menjawab pertanyaan wawancara beasiswa
+- simulasikan sesi tanya jawab sidang
+- jadi moderator diskusi kelas
+- presentasikan hasil riset di depan kelas
+- dengarkan masukan dari dosen penguji
+- koordinasi dengan tim desain soal tema acara
+- tanya ketua divisi tentang jadwal rapat
+- ikut briefing sebelum acara dimulai
+- bantu peserta registrasi di meja depan
+- sapa tamu undangan di acara seminar
+- pandu peserta menuju ruang workshop
+- hubungi pembicara untuk konfirmasi jadwal
+- rapat kecil dengan tim front end
+- review kode teman lewat pull request
+- pair programming dengan teman sekelas
+- jelaskan alur aplikasi ke anggota baru
+- presentasi demo produk ke pengguna uji
+- kumpulkan umpan balik dari responden
+- bahas pembagian bab dengan teman satu kelompok
+- cari anggota tim untuk lomba business case
+- ikut networking di acara karier kampus
+- tanyakan lowongan magang ke senior
+- konsultasi tugas akhir lewat whatsapp dosen
+- balas pesan dari panitia ospek
+- minta tanda tangan dosen wali di kampus
+- ajukan pertanyaan di sesi q and a webinar
+- hubungi pihak umkm mitra proyek
+- tawarkan bantuan ke teman yang kesulitan
+- atur jadwal belajar bersama sebelum ujian
+- simpulkan hasil diskusi kelompok di grup chat
+- kabari tim kalau ada perubahan jadwal
+- latihan berbicara di depan cermin untuk pidato
+- siapkan elevator pitch tiga puluh detik
+- bantu rekan menyusun jawaban studi kasus
+- adakan sesi sharing ilmu antaranggota divisi
+- laporkan progres mingguan ke dosen pembimbing
+- sampaikan kendala proyek ke ketua tim
+- negosiasi pembagian tugas yang adil
+- komunikasikan tenggat baru ke seluruh anggota
+- ikuti rapat pleno organisasi mahasiswa
+- siapkan bahan presentasi bersama partner kelompok
+- tanya feedback desain ke teman ilustrator
+- diskusikan ide konten dengan tim media sosial
+- bantu menjadi pembawa acara kegiatan kampus
+- kumpulkan pertanyaan peserta untuk sesi diskusi
+- hubungi alumni untuk meminta saran karier
+- ajak teman satu jurusan ikut kompetisi
+- bantu menjelaskan rubrik penilaian ke anggota tim
+- undang pembicara ke kelas komunitas
+- hubungi vendor percetakan soal harga
+- tawarkan kolaborasi dengan komunitas fotografi
+- bahas strategi branding dengan klien simulasi
+- koordinasi logistik dengan tim perlengkapan
+- ikut rapat persiapan lomba debat
+- presentasi proposal usaha ke juri
+- latihan debat mosi ekonomi dengan tim
+- tanggapi komentar di grup diskusi kelas
+- bantu teman latihan presentasi tugas akhir
+- beri masukan ke desain poster milik teman
+- hubungi dosen untuk meminta surat rekomendasi
+- komunikasikan hasil riset ke mitra lapangan
+- ajukan pertanyaan klarifikasi tentang soal ujian
+- atur janji temu dengan konselor akademik
+- terima telepon dari panitia seleksi beasiswa
+- kontak pemilik umkm untuk survei lapangan
+- ikut sesi diskusi buku bersama komunitas literasi
+- kabarkan jadwal gladi resik ke semua peserta
+- bantu memandu sesi ice breaking di orientasi
+- bahas ide inovasi produk bersama tim startup
+- tanggapi permintaan revisi dari anggota tim lain
+- siapkan skrip pembukaan untuk sesi presentasi
+- ajak teman satu angkatan buat kerja bakti himpunan
+- sampaikan terima kasih kepada panitia di akhir acara
+- presentasi hasil usability test ke dosen
+- hubungi kakak tingkat untuk minta tips magang
+- jadwalkan rapat panitia lewat google meet
+- kirim ucapan terima kasih setelah wawancara
+- tanyakan detail tugas ke asisten dosen
+- telepon sponsor untuk menindaklanjuti penawaran
+- bagikan hasil riset ke grup angkatan
+- bantu teman memahami materi yang sulit
+- minta masukan dari mentor soal portofolio
+- diskusikan pembagian peran dengan tim hackathon
+- buat grup chat baru untuk proyek akhir
+- undang narasumber untuk sesi sharing
+- siapkan slide untuk mock interview
+- latihan menjawab pertanyaan tentang kelemahan diri
+- berlatih bicara di depan cermin sebelum presentasi
+- sinkronkan kemajuan kerja dengan rekan satu tim
+- ingatkan anggota kelompok soal tenggat
+- ajak teman belajar bareng sebelum ujian
+- tanyakan jadwal konsultasi ke dosen wali
+- ikuti rapat koordinasi mingguan himpunan
+- jawab komentar peserta di akun instagram acara
+- balas email tawaran magang
+- balas pesan ketua divisi soal jadwal latihan
+- hubungi pihak percetakan soal harga
+- minta tanda tangan pembina kegiatan
+- berikan masukan untuk desain milik teman
+- latihan peran mc dengan tim acara
+- rapat kecil bareng tim desain soal revisi
+- ikut sesi networking dengan alumni
+- tanya kabar kakak mentor lewat chat
+- tindak lanjuti balasan dari hrd
+- kirim portofolio ke calon pemberi kerja
+- berdiskusi dengan dosen soal topik skripsi
+- presentasi progres tengah semester ke pembimbing
+- siapkan jawaban untuk sesi tanya jawab
+- latih intonasi untuk presentasi bahasa inggris
+- simulasi wawancara bersama teman dekat
+- buat janji temu dengan dosen penguji
+- hubungi ketua kelompok untuk gabung tugas
+- laporkan hambatan proyek ke koordinator
+- tanggapi pertanyaan di forum mata kuliah
+- tawarkan bantuan ke panitia seksi dokumentasi
+- bagi tugas poster ke tiga anggota
+- bicarakan pembagian honor dengan tim freelance
+- dengarkan arahan koordinator lapangan di briefing pagi
+- ikut kunjungan industri bersama angkatan
+- kenalan dengan peserta lain di acara kampus
+- update status tugas di papan kanban tim
+- tanya klien soal revisi logo
+- pantau grup kelas supaya tidak ketinggalan informasi
+- beri kabar ke orang tua soal jadwal ujian
+- mengajukan pertanyaan lewat fitur chat di webinar
+- beri apresiasi ke tim setelah acara selesai
+- ajak kakak tingkat jadi pembicara tamu
+- siapkan perkenalan diri dalam satu menit
+- konsultasi kelayakan topik lomba ke dosen
+- rekap hasil diskusi lalu bagikan ke grup
+- ikuti rapat pleno pemilihan ketua himpunan
+- koordinasi dengan tim humas soal publikasi
+- tegur pelan teman yang belum mengerjakan bagiannya
+- cari partner tim untuk lomba business case
+- menyapa tim baru di hari pertama magang
+- ajukan permohonan bimbingan ke dosen lewat pesan singkat
+- kirim reminder ke peserta workshop
+- hadiri sidang teman sebagai bentuk dukungan
+- tampil membawakan presentasi tim di kelas
+- latihan negosiasi untuk simulasi bisnis
+- jelaskan ide proyek ke calon investor kampus
+- diskusi interaktif bareng mentor industri
+- wawancarai pemilik umkm untuk tugas
+- kunjungi stand pameran dan tanya penjelasan produk
+- temui kepala laboratorium soal jadwal praktikum
+- sampaikan kendala jaringan ke bagian it kampus
+- ajak ngobrol tim soal ide fitur tambahan
+- minta tolong senior mengecek draft cv
+- sapa dosen penguji sebelum sidang dimulai
+- rekomendasikan buku bagus ke teman sekelas
+- bantu adik tingkat memahami alur registrasi
+- tanya panitia soal dress code acara
+- tawarkan tumpangan ke teman satu arah pulang
+- ceritakan progres magang ke dosen pembimbing akademik
+- gabung voice call malam hari untuk debugging bareng
+- tukar kontak dengan pembicara seminar
+
+## Administrasi dan urusan rutin
+
+- bayar kuliah
+- jalan sore setiap hari
+- sarapan sebelum berangkat kuliah
+- kumpulin tugas gslc
+- cek notif bimay
+- ngumpulin jawaban fisika
+- kumpulin karya ke google drive kelas
+- kumpulin tugas praktikum pajak
+- beli kertas dan alat gambar
+- isi KRS sebelum batas akhir
+- cek jadwal kuliah untuk minggu depan
+- perbarui status kehadiran di sistem akademik
+- ambil kartu ujian di bagian akademik
+- cetak kartu mahasiswa yang hilang
+- legalisir fotokopi ijazah SMA
+- urus perpanjangan kartu perpustakaan
+- kembalikan buku pinjaman ke perpustakaan
+- bayar denda keterlambatan peminjaman buku
+- daftar ulang beasiswa semester ini
+- unggah berkas persyaratan beasiswa
+- foto dokumen untuk keperluan pendaftaran
+- isi formulir pengajuan cuti akademik
+- minta tanda tangan dosen wali pada lembar KRS
+- cek nilai semester di portal kampus
+- ajukan permohonan remedial ke dosen
+- daftar sidang skripsi lewat sistem
+- serahkan berkas wisuda ke fakultas
+- ambil toga sesuai jadwal pengambilan
+- bayar iuran kas kelas bulan ini
+- transfer uang kos ke pemilik
+- isi saldo e-money buat naik kereta
+- beli token listrik untuk kamar kos
+- bayar tagihan wifi kos
+- tukar galon air habis
+- cuci baju seminggu penuh
+- setrika kemeja buat presentasi besok
+- bersihkan kamar dan rapikan meja belajar
+- belanja bulanan di minimarket
+- masak bekal untuk makan siang
+- isi ulang obat rutin
+- olahraga pagi tiga puluh menit
+- tidur sebelum jam sebelas malam
+- minum air putih delapan gelas
+- cek kesehatan di klinik kampus
+- jadwalkan vaksin booster
+- antre di apotek untuk menebus resep
+- servis motor sebelum perjalanan jauh
+- isi bensin sebelum berangkat
+- perpanjang STNK kendaraan
+- beli tiket kereta untuk pulang kampung
+- pesan tiket bus untuk libur akhir semester
+- packing barang bawaan pulang
+- cek isi tas sebelum berangkat kuliah
+- siapkan seragam almamater
+- charge laptop dan power bank semalam
+- backup file penting ke penyimpanan awan
+- bersihkan folder download yang penuh
+- perbarui password akun kampus
+- aktifkan verifikasi dua langkah pada email
+- cek email kampus setiap pagi
+- hapus notifikasi grup yang tidak penting
+- atur ulang kalender mingguan
+- catat deadline tugas di planner
+- review daftar tugas harian sebelum tidur
+- tulis rencana belanja mingguan
+- catat pengeluaran harian di aplikasi keuangan
+- cek saldo rekening dan sisihkan tabungan
+- bayar cicilan paylater tepat waktu
+- cairkan uang beasiswa di bank
+- laporkan perubahan nomor rekening ke bagian keuangan
+- ambil bukti pembayaran di loket kasir
+- scan dokumen persyaratan magang
+- tanda tangani formulir persetujuan orang tua
+- kirim berkas lamaran magang lewat portal
+- isi data diri pada formulir pendaftaran lomba
+- daftarkan tim hackathon sebelum pendaftaran ditutup
+- konfirmasi kehadiran seminar lewat tautan
+- unduh sertifikat seminar yang sudah terbit
+- simpan e-sertifikat dalam folder arsip
+- cetak lembar presensi untuk kegiatan organisasi
+- fotokopi materi kuliah di tempat fotokopi dekat kampus
+- beli materai untuk surat pernyataan
+- ambil paket di loker kos
+- kirim paket buku ke kampung halaman
+- cek status pengajuan surat di bagian tata usaha
+- urus kartu BPJS yang akan kedaluwarsa
+- perbarui KTP sesuai domisili
+- ikut absen rapat pagi di lobi fakultas
+- tinggalkan catatan izin untuk kelas yang tidak bisa dihadiri
+- ajukan izin sakit beserta surat dokter
+- ambil jaket almamater di sekretariat
+- cek jadwal piket laboratorium
+- ikut piket kebersihan sekretariat himpunan
+- rapikan arsip dokumen organisasi
+- inventaris barang milik sekretariat
+- catat peminjaman proyektor di buku log
+- kembalikan kunci ruang rapat
+- reservasi ruang diskusi di perpustakaan
+- pinjam laptop lab untuk ujian praktik
+- periksa kelengkapan berkas sebelum diserahkan
+- tandai tugas yang sudah selesai di daftar
+- hapus tugas lama dari papan kerja
+- ganti sprei dan sarung bantal kamar kos
+- sikat kamar mandi bagian bawah
+- buang sampah dan pilah botol plastik
+- tata ulang lemari pakaian
+- jemur kasur supaya tidak lembap
+- servis laptop yang sering panas
+- ganti baterai mouse nirkabel
+- beli kabel charger cadangan
+- perbarui sistem operasi laptop
+- instal ulang antivirus yang kedaluwarsa
+- perpanjang langganan aplikasi pelajar
+- klaim diskon mahasiswa pada platform belajar
+- tebus voucher makan di kantin
+- belanja sayur di pasar pagi
+- stok mi instan dan telur untuk akhir bulan
+- potong rambut sebelum acara besar
+- sikat gigi dan skincare rutin malam hari
+- meditasi lima menit sebelum belajar
+- jalan kaki ke kampus bila cuaca cerah
+- peregangan ringan setelah duduk lama
+- siapkan pakaian olahraga untuk jadwal futsal
+- ambil hasil cetak poster di percetakan
+- hubungi layanan pelanggan soal tagihan yang salah
+- setor tugas fisik ke loker dosen
+- kumpulkan laporan praktikum tepat sebelum tenggat
+- tempel pengumuman kegiatan di mading
+- cek ulang nama di daftar peserta ujian
+- verifikasi data pada sistem pelaporan kehadiran
+- cek ruangan ujian di papan pengumuman
+- siapkan alat tulis untuk ujian besok
+- bawa kartu identitas saat ujian
+- tandai tanggal libur nasional di kalender
+- ambil surat tugas dari bagian kemahasiswaan
+- update daftar kontak penting di ponsel
+- hapus foto dan file lama agar memori lega
+- pindahkan berkas kuliah ke folder per semester
+- bayar langganan streaming bersama teman kos
+- bagi tagihan listrik dengan teman sekamar
+- hitung ulang anggaran akhir bulan
+- siapkan oleh-oleh untuk keluarga
+- telepon orang tua di akhir pekan
+- cek cuaca sebelum berangkat pagi
+- bangun lebih awal untuk menghindari macet
+- pesan ojek daring untuk ke stasiun
+- isi daftar hadir kegiatan volunteer
+- perbarui dokumen izin kegiatan di kemahasiswaan
+- mengisi survei evaluasi dosen di portal
+- cek penerimaan email konfirmasi pendaftaran
+- cek tanggal pembayaran uang pangkal
+- foto ukuran tiga kali empat untuk berkas pendaftaran
+- cetak bukti registrasi ulang
+- ambil rapor sementara di ruang akademik
+- tanda tangan berita acara peminjaman alat
+- beli perlengkapan mandi yang habis
+- bayar iuran sampah bulanan
+- pastikan jadwal ronda malam kos sudah dicatat
+- susun ulang daftar belanja kebutuhan dapur
+- atur alarm bangun untuk kelas pagi
+- tandai tanggal sidang di kalender dinding
+- ambil cucian di laundry langganan
+- perbaiki resleting tas yang rusak
+- ganti ban sepeda yang kempes
+- tempel stiker nama pada peralatan lab
+- simpan struk pembelian untuk klaim reimburse
+- ajukan penggantian dana kegiatan ke bendahara
+- kirim formulir pindah jurusan ke fakultas
+- hitung sisa sks yang harus ditempuh
+- konfirmasi data wisudawan di sistem
+- isi tracer study sebelum lulus
+- beli sabun cuci piring dan spons
+- cek stok beras dan minyak goreng
+- rapikan kabel di bawah meja belajar
+- bersihkan layar laptop dan keyboard
+- atur ulang urutan aplikasi di layar ponsel
+- unduh jadwal ujian akhir dalam bentuk PDF
+- periksa kuota internet sebelum kelas daring
+- beli paket data tambahan untuk akhir bulan
+- siapkan uang tunai untuk ongkos angkot
+- cek jadwal kereta untuk perjalanan besok
+- daftarkan diri pada program bimbingan karier
+- pindahkan foto kegiatan ke album bersama
+- tulis ulang nomor telepon darurat di dompet
+- cek kedaluwarsa makanan di kulkas kos
+- ambil titipan dokumen dari teman
+- catat nomor resi pengiriman berkas
+- tutup pendaftaran akun lama di aplikasi kampus
+- bawa fotokopi KTP saat mengurus berkas
+- hubungi pengelola kos soal keran bocor
+- beli obat flu sebelum musim ujian
+- isi formulir kehadiran kegiatan sosial
+- cek ulang tagihan listrik bulan lalu
+- siapkan kantong belanja kain sebelum ke pasar
+- isi krs semester depan
+- cek jadwal kuliah minggu ini
+- perpanjang kartu perpustakaan
+- ambil transkrip nilai di bagian akademik
+- legalisir ijazah sma di sekretariat
+- daftar ulang beasiswa bidikmisi
+- unggah berkas magang ke portal kampus
+- bayar iuran kas kelas
+- bayar tagihan kos tiap awal bulan
+- isi saldo kartu transportasi
+- beli paket data bulanan
+- ganti baterai mouse wireless
+- belanja kebutuhan dapur untuk seminggu
+- cuci baju dan setrika seragam
+- bersihkan kamar kos akhir pekan
+- atur alarm bangun subuh
+- minum vitamin setiap pagi
+- olahraga ringan tiga kali seminggu
+- siapkan bekal makan siang
+- isi bensin motor sebelum kuliah
+- perpanjang stnk sepeda motor
+- daftar vaksin di klinik kampus
+- periksa kesehatan rutin di puskesmas
+- booking ruang diskusi di perpustakaan
+- fotokopi materi kuliah di koperasi
+- cetak kartu ujian dari portal akademik
+- scan ktp dan kartu mahasiswa
+- urus surat keterangan aktif kuliah
+- ajukan cuti akademik lewat sistem
+- cek status pembayaran ukt
+- unduh bukti pembayaran semester
+- rapikan folder tugas di laptop
+- backup file kuliah ke cloud
+- hapus file sampah dari penyimpanan
+- aktifkan verifikasi dua langkah di email kampus
+- cek email kampus setiap malam
+- tandai tenggat tugas di kalender
+- susun jadwal mingguan di notion
+- sisihkan uang tabungan bulanan
+- cek saldo rekening sebelum akhir bulan
+- bayar listrik kos lewat aplikasi
+- tarik uang tunai di atm dekat kampus
+- ambil paket dari kurir di pos satpam
+- kirim paket buku ke rumah
+- cek jadwal bus antar jemput kampus
+- isi formulir evaluasi dosen
+- isi survei kepuasan layanan akademik
+- daftar kegiatan ormawa semester ini
+- urus kartu anggota himpunan
+- ambil jaket almamater di koperasi
+- ambil seragam praktikum di laboratorium
+- pinjam alat lab dan kembalikan tepat waktu
+- kembalikan buku ke perpustakaan sebelum jatuh tempo
+- daftar sidang proposal lewat portal
+- pilih jadwal bimbingan dengan dosen wali
+- daftar seminar kampus yang gratis
+- ambil sertifikat kegiatan di sekretariat
+- simpan sertifikat dalam satu folder digital
+- cek pengumuman beasiswa di papan info
+- urus formulir pindah kelas
+- periksa daftar hadir perkuliahan
+- hitung sisa sks yang harus diambil
+- cek syarat kelulusan di buku panduan
+- catat nomor penting dosen dan staf
+- isi data diri di portal alumni
+- perbarui profil linkedin
+- unggah foto formal untuk kartu ujian
+- belanja alat tulis bulanan
+- beli tinta printer di toko dekat kampus
+- ganti kuota internet yang hampir habis
+- isi ulang token listrik kos
+- laundry seminggu sekali
+- siapkan baju rapi untuk presentasi besok
+- setrika kemeja untuk acara formal
+- cek kondisi ban sepeda sebelum berangkat
+- ambil jatah makan di kantin beasiswa
+- urus surat izin tidak masuk kuliah
+- antar surat sakit ke bagian akademik
+- ambil obat di apotek setelah konsultasi
+- belanja bulanan di pasar swalayan
+- cek tanggal kadaluarsa stok makanan di kos
+- siram tanaman kecil di kamar
+- buang sampah setiap pagi
+- ganti seprai kasur tiap dua minggu
+- isi daftar belanja di aplikasi catatan
+- evaluasi anggaran mingguan setiap minggu malam
+- reset jadwal tugas di papan kanban
+- perbarui daftar to do harian sebelum tidur
+- siapkan tas dan perlengkapan untuk besok pagi
+- cek cuaca sebelum pergi ke kampus
+- foto bukti kehadiran kegiatan sebagai arsip
+- verifikasi data nilai di portal akademik
+- ajukan revisi nilai yang keliru
+- minta stempel kegiatan di bagian kemahasiswaan
+- bayar denda keterlambatan perpustakaan
+- unduh jadwal ujian akhir semester
+- konfirmasi ruang ujian dan nomor kursi
+- cek jadwal kuliah hari ini
+- perpanjang pinjaman buku perpustakaan
+- urus kartu mahasiswa yang hilang
+- cetak surat keterangan aktif kuliah
+- fotokopi ktp untuk berkas beasiswa
+- foto pas untuk keperluan berkas
+- unggah bukti pembayaran ke portal kampus
+- cek saldo uang saku bulan ini
+- top up kartu transportasi
+- beli paket data internet
+- bayar tagihan kos
+- transfer uang listrik ke ibu kos
+- cuci baju akhir pekan
+- setrika kemeja untuk presentasi
+- bersihkan kamar kos
+- belanja bahan makanan mingguan
+- masak nasi dan lauk untuk bekal
+- beli galon air minum
+- olahraga ringan di pagi hari
+- atur alarm untuk kelas pagi
+- siapkan tas dan alat tulis untuk besok
+- charge laptop dan power bank
+- cek kalender akademik semester ini
+- tandai tenggat tugas di kalender digital
+- perbarui to do list mingguan
+- atur ulang jadwal belajar mingguan
+- bereskan meja belajar
+- hapus file lama di laptop
+- backup dokumen penting ke cloud
+- ganti password akun kampus
+- cek email kampus setiap sore
+- balas surel dari bagian keuangan
+- daftar ulang untuk semester baru
+- isi kuesioner evaluasi dosen
+- daftar ujian susulan jika perlu
+- ambil jas almamater di bagian kemahasiswaan
+- ambil name tag untuk kegiatan
+- daftar ikut lomba lewat formulir online
+- daftar kegiatan volunteer bulan depan
+- isi formulir pendaftaran magang
+- urus surat rekomendasi dari dosen
+- tanda tangani lembar persetujuan proposal
+- cek status beasiswa di portal
+- laporkan nilai semester ke pemberi beasiswa
+- bayar iuran kas angkatan
+- bayar iuran himpunan
+- tukar uang receh untuk parkir
+- bayar parkir bulanan kampus
+- servis motor ke bengkel langganan
+- cek tekanan ban sebelum perjalanan jauh
+- pesan tiket seminar secara daring
+- pinjam proyektor dari bagian sarana
+- kembalikan buku ke perpustakaan
+- kembalikan kunci loker praktikum
+- ambil paket di pos satpam
+- beli printer tinta untuk cetak tugas
+- cetak modul praktikum minggu depan
+- jilid laporan akhir
+- beli baterai untuk mouse nirkabel
+- cari kos baru yang lebih dekat kampus
+- pantau harga laptop bekas
+- beli tinta spidol untuk papan tulis kelompok
+- beli buku catatan baru
+- ganti kabel charger yang rusak
+- atur ulang rak buku
+- siapkan baju untuk acara formal
+- ambil jaket di laundry
+- potong rambut sebelum wawancara
+- jadwalkan cek gigi rutin
+- isi daftar hadir praktikum
+- konfirmasi data diri di sistem akademik
+- perbarui foto profil di portal mahasiswa
+- cek pengumuman jadwal ujian
+- pilih mata kuliah pilihan sebelum batas akhir
+- ajukan cuti untuk kegiatan organisasi
+- simpan bukti transfer di folder khusus
+- rapikan folder unduhan
+- rekap jadwal kuis semua mata kuliah
+- hitung sisa anggaran bulanan
+- sisihkan tabungan akhir bulan
+- isi formulir kontak darurat di kampus
+- tanda tangani kontrak sewa kos
+- catat jadwal shift kerja paruh waktu
+- cek jadwal bus kampus
+- pesan makan siang lewat aplikasi
+- sisihkan waktu istirahat sebelum rapat
+- atur waktu tidur siang singkat
+- sikat gigi dan siap berangkat
+- siram tanaman di balkon kos
+- jemur handuk dan seprai
+- buang sampah ke tempat pembuangan
+- isi pulsa dan paket telepon
+- cek tagihan listrik token
+- unduh sertifikat seminar
+- simpan sertifikat lomba di map digital
+- update linkedin dengan pengalaman terbaru
+- bawa payung kalau mendung
+- susun daftar belanja bulanan
+- tukar jadwal piket kos
+
