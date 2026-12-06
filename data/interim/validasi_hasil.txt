@@ -1,0 +1,14 @@
+Sampel validasi: 150 kalimat
+
+     Manusia1 vs AI1 (Opus)    kesepakatan 0.867  kappa 0.832
+     Manusia1 vs AI2 (Sonnet)  kesepakatan 0.847  kappa 0.807
+   AI1 (Opus) vs AI2 (Sonnet)  kesepakatan 0.973  kappa 0.966
+
+Tabel silang Manusia1 (baris) vs AI1 (kolom):
+label  BEL  TUL  PRA  KOM  ADM
+label                         
+BEL     35    0    2    1    0
+TUL      0   22    1    0    0
+PRA      0    3   28    0    0
+KOM      1    0    0   18    2
+ADM      3    1    3    3   27
