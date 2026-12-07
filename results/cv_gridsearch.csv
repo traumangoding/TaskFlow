@@ -1,0 +1,4 @@
+model,akurasi_cv,akurasi_sd,f1_makro_cv,f1_makro_sd,parameter_terbaik
+naive_bayes,0.8423,0.0164,0.8393,0.0162,"{""clf__alpha"": 1.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata""}"
+svm_linear,0.8607,0.0142,0.8584,0.015,"{""clf__C"": 1.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}"
+regresi_logistik,0.8653,0.0177,0.8635,0.019,"{""clf__C"": 3.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}"

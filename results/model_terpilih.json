@@ -1,0 +1,16 @@
+{
+  "model": "regresi_logistik",
+  "akurasi_cv": 0.8653,
+  "f1_makro_cv": 0.8635,
+  "parameter": {
+    "clf__C": 3.0,
+    "preprocess": "ringan",
+    "tfidf": "kata+karakter, sublinear_tf"
+  },
+  "alasan": "akurasi CV 5-lipatan tertinggi pada train.csv (seri -> F1 makro); data uji tidak dipakai",
+  "versi": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5"
+  },
+  "random_state": 42
+}

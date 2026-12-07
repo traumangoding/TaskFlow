@@ -29,3 +29,14 @@ Pekerjaan tersimpan otomatis di peramban, tetapi tetap tekan **Simpan CSV** seca
 
 Aturan independensi: pelabel tidak melihat lembar pelabel lain atau `data/interim/kunci_sementara.csv` (pengelompokan berkas sumber) sampai pelabelan selesai.
 Bila repositori ini dibagikan ke pelabel, ingat bahwa `kunci_sementara.csv` ikut terbawa; bagikan lembar saja bila perlu.
+
+## Tahap 2: model klasifikasi
+
+```bash
+python -m pytest ml/tests -q
+python -m ml.train      # CV + GridSearchCV pada train.csv, simpan models/taskflow_clf.joblib
+python -m ml.evaluate   # evaluasi SEKALI pada test.csv
+```
+
+Hasil: regresi logistik (TF-IDF kata + karakter, pra-pemrosesan ringan), akurasi CV 0,865, akurasi uji 0,895. Rincian di `docs/hasil_model.md`.
+Muat model dari akar repositori: `joblib.load("models/taskflow_clf.joblib").predict(["bikin laporan praktikum"])`.
