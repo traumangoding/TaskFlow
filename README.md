@@ -40,3 +40,40 @@ python -m ml.evaluate   # evaluasi SEKALI pada test.csv
 
 Hasil: regresi logistik (TF-IDF kata + karakter, pra-pemrosesan ringan), akurasi CV 0,865, akurasi uji 0,895. Rincian di `docs/hasil_model.md`.
 Muat model dari akar repositori: `joblib.load("models/taskflow_clf.joblib").predict(["bikin laporan praktikum"])`.
+
+## Backend (FastAPI + MySQL)
+
+Siapkan basis data sekali (MySQL 8 atau MariaDB 10.6+):
+
+```bash
+mysql -u root -p < backend/schema.sql
+mysql -u root -p -e "CREATE USER 'taskflow'@'localhost' IDENTIFIED BY 'ganti_sandi'; GRANT ALL ON taskflow.* TO 'taskflow'@'localhost';"
+```
+
+Jalankan dari akar repositori (model dimuat dari `models/taskflow_clf.joblib`):
+
+```bash
+export DATABASE_URL="mysql+pymysql://taskflow:ganti_sandi@localhost/taskflow?charset=utf8mb4"
+uvicorn backend.main:app --reload
+```
+
+Tanpa `DATABASE_URL`, backend memakai SQLite lokal (`taskflow_dev.db`), cukup untuk mencoba UI. Dokumentasi interaktif: http://localhost:8000/docs.
+Setiap permintaan ke `/tasks` dan `/settings` wajib membawa header `X-Session-Id` berisi UUID yang dibuat peramban sekali lalu disimpan di `localStorage`.
+
+| Endpoint | Fungsi |
+|---|---|
+| `GET /health` | Cek layanan |
+| `POST /classify` `{"teks"}` | Kategori + probabilitas per kategori |
+| `POST /tasks` | Buat tugas; kategori diprediksi otomatis; prasyarat divalidasi (harus ada, satu sesi, tanpa siklus) |
+| `GET /tasks`, `GET /tasks/{id}` | Daftar / detail tugas sesi ini |
+| `PUT /tasks/{id}` | Ubah tugas; siklus diperiksa ulang; ganti nama = prediksi ulang, koreksi pengguna dipertahankan |
+| `DELETE /tasks/{id}` | Hapus tugas beserta prasyarat yang menunjuknya |
+| `PATCH /tasks/{id}/kategori` `{"kategori"}` | Koreksi kategori, dicatat di `koreksi_kategori` |
+| `GET/PUT /settings` | Kapasitas fokus harian (bawaan 240 menit) |
+| `POST /schedule` | Belum ada (501): menunggu paket `scheduler/` |
+
+Uji (SQLite; atau MySQL lewat `TEST_DATABASE_URL`):
+
+```bash
+python -m pytest backend/tests -q
+```
