@@ -11,7 +11,7 @@ t0009,tulis surat lamaran magang untuk perusahaan teknologi,TUL
 t0010,konversi diagram er menjadi skrip create table,PRA
 t0011,ikut networking di acara karier kampus,KOM
 t0012,bicarakan pembagian honor dengan tim freelance,KOM
-t0013,isi lembar data praktikum dengan cermat,TUL
+t0013,isi lembar data praktikum dengan cermat,PRA
 t0014,perbaiki resleting tas yang rusak,ADM
 t0015,balas surel dari bagian keuangan,KOM
 t0016,setrika kemeja untuk acara formal,ADM
@@ -22,7 +22,7 @@ t0020,tambah validasi di form pendaftaran peserta,PRA
 t0021,susun draf pitch untuk investor angel,TUL
 t0022,kunjungi stand pameran dan tanya penjelasan produk,KOM
 t0023,backup file kuliah ke cloud,PRA
-t0024,minta tanda tangan dosen wali pada lembar KRS,ADM
+t0024,minta tanda tangan dosen wali pada lembar KRS,KOM
 t0025,susun daftar referensi untuk presentasi,TUL
 t0026,ketik ulang catatan tulisan tangan,TUL
 t0027,dengarkan rekaman penjelasan dosen soal basis data,BEL
@@ -35,8 +35,8 @@ t0033,tulis unit test untuk modul kalkulator,TUL
 t0034,susun persona pengguna dari hasil riset,PRA
 t0035,bandingkan metode sorting merge dan quick,BEL
 t0036,susun daftar asumsi untuk model keuangan,TUL
-t0037,bimbing adik asuh dalam kegiatan mentoring,ADM
-t0038,ajukan pertanyaan di sesi q and a webinar,BEL
+t0037,bimbing adik asuh dalam kegiatan mentoring,KOM
+t0038,ajukan pertanyaan di sesi q and a webinar,KOM
 t0039,uji regresi dengan spss,PRA
 t0040,bangun halaman dashboard dengan bootstrap,PRA
 t0041,buat laporan keuangan sederhana untuk umkm binaan,TUL
@@ -503,7 +503,7 @@ t0501,uji kelayakan usability dengan lima responden,PRA
 t0502,baca tentang prinsip UX heuristics Nielsen,BEL
 t0503,gambar bagan ER pada draw io,TUL
 t0504,bangun dashboard di power bi,PRA
-t0505,selesaikan soal coding di leetcode,PRA
+t0505,selesaikan soal coding di leetcode,BEL
 t0506,buat naskah podcast tentang dunia kerja,TUL
 t0507,siapkan agenda rapat sebelum dimulai,TUL
 t0508,cek kesediaan pembicara lewat pesan singkat,KOM
@@ -973,7 +973,7 @@ t0971,baca laporan riset pasar industri kopi,BEL
 t0972,tulis kronologi kejadian untuk laporan kasus,TUL
 t0973,susun tabel perbandingan kompetitor,TUL
 t0974,isi formulir kontak darurat di kampus,ADM
-t0975,hadiri acara pelepasan mahasiswa baru,ADM
+t0975,hadiri acara pelepasan mahasiswa baru,KOM
 t0976,hubungi pengelola kos soal keran bocor,KOM
 t0977,rapikan struktur folder proyek,PRA
 t0978,susun daftar pustaka gaya APA tujuh,TUL

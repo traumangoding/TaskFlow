@@ -1,6 +1,6 @@
 # Pedoman Pelabelan TaskFlow AI
 
-Versi 0.1.1 (draf; 0.1.1 hanya menghapus contoh ganda dan menambah daftar pertanyaan terbuka, aturan belum diubah). Belum final: perbaiki setelah pelabelan percobaan 50 kalimat dan tinjauan dosen pendamping.
+Versi 0.2 (7 Desember 2026). Disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda; dipakai untuk dataset final.
 
 ## Prinsip
 
@@ -60,7 +60,7 @@ Contoh: isi saldo kartu transportasi | daftar sidang skripsi lewat sistem | klai
 
 Sepuluh kalimat yang pernah ditaruh di kategori berbeda oleh anggota tim dipakai sebagai dasar aturan di atas. (Berkas `catatan_pembersihan.md` yang dirujuk versi sebelumnya belum ada di repositori; tambahkan bila masih disimpan.)
 
-## Pertanyaan terbuka (putuskan sebelum atau sesudah percobaan 50 kalimat)
+## Pertanyaan terbuka (diputuskan di v0.2: ketiga usulan diterima)
 
 Ditemukan saat memeriksa data terhadap pedoman ini. Kategori di bawah adalah pengelompokan berkas sumber (`kategori_asal`), bukan label resmi.
 
@@ -70,7 +70,7 @@ Ditemukan saat memeriksa data terhadap pedoman ini. Kategori di bawah adalah pen
 
 Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 
-**Usulan dari percobaan 50 kalimat (κ = 0,67; lihat `docs/hasil_percobaan_50.md`). Belum disepakati: coret yang ditolak, lalu naikkan versi ke 0.2.**
+**Aturan dari percobaan 50 kalimat (κ = 0,67; lihat `docs/hasil_percobaan_50.md`). Disepakati di v0.2, kecuali bagian mencatat yang diperjelas di bawah.**
 
 - Semua kalimat berawalan **latihan** (soal, menghitung, menulis kueri, ngoding) → BEL, kecuali latihan bersama orang lain (lihat pertanyaan terbuka 1). Hitungan yang dikerjakan untuk dikumpulkan atau dipakai ("hitung harga pokok produksi bulan ini") → PRA.
 - **Mencatat atau menandai materi** untuk dipahami sendiri ("tandai poin penting di slide", "catat poin penting dari webinar") → BEL. Menulis catatan untuk orang lain (notulen) → TUL.
@@ -79,3 +79,16 @@ Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 - **Mengisi lembar data/hasil praktikum** → PRA (bagian dari kerja praktik). Mengisi formulir administratif → ADM.
 - **Memperbaiki barang pribadi** (resleting, sepatu, charger) → ADM (merawat barang). Memperbaiki kode atau karya → PRA.
 - **"Form" dalam kalimat coding** ("tambah validasi di form pendaftaran") adalah formulir aplikasi → PRA, bukan dokumen.
+
+**Aturan dari diskusi 57 kalimat berbeda (v0.2; alasan per kalimat di `data/interim/kalimat_berbeda.csv`):**
+
+- **Mencatat**: menandai materi untuk dipahami → BEL; menghasilkan catatan/ringkasan sebagai berkas ("ketik ulang catatan kuliah", "siapkan ringkasan bab", "bikin catatan perbaikan setelah bimbingan") → TUL.
+- **Latihan dan simulasi tanpa keterangan bersama orang lain** ("latihan debat untuk lomba", "simulasikan sesi tanya jawab sidang", "selesaikan soal coding di leetcode", "kerjakan soal latihan integral") → BEL.
+- **Kerja teknis berpasangan atau meninjau kode** ("pair programming", "tinjau kode teman", "uji coba produk dengan teman") → PRA; kata kerja utamanya pengerjaan teknis. Tetapi bila kalimat menonjolkan kerja kelompok atau menguji ke responden ("kerja kelompok proyek branding", "uji coba produk kepada lima responden") → KOM.
+- **Hadir di acara bersama orang** (sesi live organisasi, acara pelepasan) → KOM; **menyimak informasi** (briefing) → BEL.
+- **Keuangan pribadi** (hitung/evaluasi anggaran, spreadsheet budget pribadi) → ADM. **Laporan dan tabel keuangan untuk tugas** (laporan laba rugi, laporan perubahan modal, tabel rasio dalam laporan) → TUL. **Hitungan akuntansi untuk tugas** ("hitung harga pokok produksi") → PRA.
+- **Jadwal, timeline, dan tabel perencanaan** ("susun timeline proyek", "tabel jadwal produksi") → TUL.
+- **Poster ilmiah, journey map, flowchart algoritma** → PRA (karya desain atau rancangan teknis).
+- **Urusan tugas divisi** (cek jobdesc, tukar jadwal piket, perbarui status di trello) dan **pelaporan ke lembaga** (lapor rekening ke bagian keuangan, lapor nilai ke pemberi beasiswa) → ADM.
+- **Kalimat tidak jelas** ("tanggal 1 volun mobilisasi") → ADM.
+

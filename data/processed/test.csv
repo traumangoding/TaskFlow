@@ -1,382 +1,382 @@
 ﻿id,kalimat,label_final
+t0844,pelajari model OSI layer per layer,BEL
 t0635,pelajari fitur pivot table di excel,BEL
-t1453,latihan menyampaikan pidato di depan cermin,BEL
-t0943,bikin dokumen kebijakan privasi untuk aplikasi,TUL
-t1856,pantau respons peserta pada kuesioner,PRA
-t1383,tulis ulasan kritis film dokumenter,TUL
-t0566,buat grafik tren penjualan di excel,PRA
-t0528,tulis catatan evaluasi setelah event selesai,TUL
-t0887,gambar ulang karakter dengan garis yang lebih bersih,PRA
-t0648,mockup kemasan di photoshop,PRA
-t1835,tonton tutorial membuat prototipe interaktif,BEL
-t1712,belanja bulanan di minimarket,ADM
-t0745,hitung beban struktur sederhana,PRA
-t0878,buat sketsa wireframe di kertas lebih dulu,PRA
-t0721,susun tabel jadwal produksi video,TUL
-t0939,bangun komponen tabel yang bisa diurutkan,PRA
-t0159,buat pedoman penamaan berkas dan folder proyek,TUL
-t0529,pelajari sejarah perkembangan ilmu ekonomi,BEL
-t0396,booking ruang diskusi di perpustakaan,ADM
-t1742,aktif bertanya di sesi webinar,KOM
-t0335,tulis kata sambutan ketua pelaksana,TUL
-t0662,bayar cicilan paylater tepat waktu,ADM
-t0630,hubungi MC untuk konfirmasi susunan acara,KOM
-t1508,buat skema database untuk toko online,PRA
-t0573,dalami konsep kompleksitas ruang,BEL
-t0233,buang sampah ke tempat pembuangan,ADM
-t0676,tulis script presentasi lima menit,TUL
-t1228,susun jadwal mingguan di notion,ADM
-t0377,rapat kecil bareng tim desain soal revisi,KOM
-t1152,tonton dokumenter sejarah desain grafis,BEL
-t0621,konsultasi tugas akhir lewat whatsapp dosen,KOM
-t0675,ikut meeting zoom dengan supervisor magang,KOM
-t0085,perbaiki warning pada kode assembly,PRA
-t0245,ajukan cuti akademik lewat sistem,ADM
-t0433,buat infografis ringkas dari data penelitian,PRA
-t1529,cadangkan data proyek ke hard disk eksternal,ADM
-t1342,bayar denda keterlambatan perpustakaan,ADM
-t0876,susun lembar jawaban esai ujian terbuka,TUL
-t1585,cetak kartu ujian dari portal akademik,ADM
-t1810,diskusi cara membagi hasil laba dengan tim usaha,KOM
-t1797,diskusikan ide konten dengan tim media sosial,KOM
-t1777,buat panduan penggunaan aplikasi untuk pengguna awam,TUL
-t1530,pelajari dasar tata bahasa Jepang untuk kelas pilihan,BEL
-t1194,cek kesehatan di klinik kampus,ADM
-t0291,tulis test case untuk kasus batas,PRA
-t0820,siapkan formulir SPT tahunan simulasi,PRA
-t0622,cetak dummy booklet dan cek lipatannya,PRA
-t1634,selesaikan perbedaan pendapat dalam tim dengan kepala dingin,KOM
-t0551,laporkan perubahan nomor rekening ke bagian keuangan,ADM
-t0226,ikut sesi diskusi buku bersama komunitas literasi,KOM
-t0699,hubungkan aplikasi ke basis data cloud,PRA
-t1767,tulis pengantar kata pada buku kenangan angkatan,TUL
-t1367,balas komentar di postingan komunitas,KOM
-t1559,input data transaksi di excel,PRA
-t1341,cek status pengajuan surat di bagian tata usaha,ADM
-t0967,cocokkan saldo kas dengan bukti transaksi,PRA
-t1739,perbaiki susunan kalimat di abstrak,TUL
-t1082,pelajari perbedaan stack dan queue,BEL
-t0724,tulis kesimpulan dan saran laporan penelitian,TUL
-t0978,susun daftar pustaka gaya APA tujuh,TUL
-t0441,buat simulasi antrian dengan python,PRA
-t0579,bikin template approach,TUL
-t1584,pelajari formula vlookup dan pivot table,BEL
-t1692,ambil sampel foto outdoor untuk tugas portofolio,PRA
-t1597,hafalkan rumus turunan dan integral,BEL
-t0464,pelajari mekanisme kerja firewall,BEL
-t1538,buat katalog produk digital untuk tugas branding,PRA
-t1309,buat lembar rencana pembelajaran individual,TUL
-t1838,pimpin rapat koordinasi panitia,KOM
-t0192,buat outline buku harian proyek tahun depan,TUL
-t0779,ambil bukti pembayaran di loket kasir,ADM
-t0075,tonton tutorial tentang kerning dan tracking,BEL
-t1857,tulis skrip video promosi organisasi,TUL
-t1865,olahraga pagi tiga puluh menit,ADM
-t0821,ingatkan teman satu kelompok soal tenggat pengumpulan,KOM
-t1736,bersihkan dataset dari nilai kosong,PRA
-t1713,hitung uji validitas dan reliabilitas,PRA
-t1396,selesaikan soal kasus pajak penghasilan karyawan,PRA
-t0104,sampaikan rasa terima kasih kepada pembimbing lapangan,KOM
-t0015,balas surel dari bagian keuangan,KOM
-t1651,kerjakan lembar kerja praktikum mikrokontroler,PRA
-t0491,isi daftar hadir praktikum,ADM
-t1442,bayar parkir bulanan kampus,ADM
-t1306,hubungi sponsor lewat email resmi,KOM
-t1476,tulis draf email permohonan wawancara,TUL
-t0796,susun jurnal penyesuaian akhir periode,PRA
-t1809,pelajari teori portofolio Markowitz,BEL
-t0672,latih model klasifikasi dengan scikit-learn,PRA
-t1296,pelajari bagaimana cara kerja mesin pencari,BEL
-t1094,negosiasi jadwal praktikum dengan asisten,KOM
-t0728,atur animasi transisi halaman,PRA
-t0825,bayar iuran kas kelas bulan ini,ADM
-t0064,bersihkan kamar dan rapikan meja belajar,ADM
-t0786,pelajari model bisnis kanvas,BEL
-t1185,pelajari konsep REST API,BEL
-t1893,rancang struktur halaman pada wireframe,PRA
-t1176,tukar kontak dengan mitra proyek dari kampus lain,KOM
-t1746,dalami konsep REST API lewat dokumentasi,BEL
-t1913,kirim undangan rapat kepada seluruh pengurus,KOM
-t1019,bangun fitur pencarian dengan filter,PRA
-t0013,isi lembar data praktikum dengan cermat,TUL
-t0084,jalankan simulasi antrian dengan python,PRA
-t1179,belajar animasi dua belas prinsip disney,BEL
-t1580,pelajari cara membaca laporan laba rugi komprehensif,BEL
+t0947,tambahkan nomor halaman dan daftar isi otomatis,TUL
+t0891,ubah kode agar lebih efisien,PRA
+t1386,buat dokumen standar prosedur operasional kepanitiaan,TUL
+t1113,pasang tripod dan atur fokus manual,PRA
+t0536,rampungkan bab pendahuluan skripsi,TUL
+t0023,backup file kuliah ke cloud,PRA
+t1278,jalankan analisis regresi di SPSS,PRA
 t1467,tonton rekaman kuliah algoritma pertemuan lima,BEL
-t1014,cek jadwal bus antar jemput kampus,ADM
-t1776,tulis refleksi diri untuk portofolio magang,TUL
-t1872,pelajari alur pembuatan wireframe,BEL
-t1804,ajak kakak tingkat jadi pembicara tamu,KOM
-t1331,hubungi juri undangan untuk menyesuaikan waktu lomba,KOM
-t0880,tandai tanggal libur nasional di kalender,ADM
-t0168,cetak label harga untuk lomba bazar,PRA
-t0816,latihan debat untuk lomba antar kampus,BEL
-t1415,cermati contoh jurnal penyesuaian,BEL
-t0883,siram tanaman di balkon kos,ADM
-t0581,buat daftar pustaka dengan format apa,TUL
-t0125,selesaikan analisis break even di excel,PRA
-t0524,buat dokumen perbandingan fitur kompetitor aplikasi,TUL
-t0011,ikut networking di acara karier kampus,KOM
-t1173,tulis artikel ringkas untuk majalah dinding jurusan,TUL
-t0881,kerjakan proyek akhir mata kuliah pbo,PRA
+t0487,beli perlengkapan mandi yang habis,ADM
+t1888,atur ip statis di lab komputer,PRA
+t0967,cocokkan saldo kas dengan bukti transaksi,PRA
+t0724,tulis kesimpulan dan saran laporan penelitian,TUL
+t1805,tulis skrip migrasi tabel,PRA
+t0162,tulis sinopsis film pendek tugas akhir,TUL
+t1754,latih keterampilan stop motion untuk tugas animasi,BEL
+t1667,pinjam alat lab dan kembalikan tepat waktu,ADM
+t0179,menyapa tim baru di hari pertama magang,KOM
+t0336,rapikan slide dengan satu gaya visual konsisten,TUL
+t0601,belanja bulanan di pasar swalayan,ADM
+t1659,hubungi alumni untuk meminta saran karier,KOM
+t1384,uji coba mikrofon dan kamera sebelum rekaman,PRA
+t1453,latihan menyampaikan pidato di depan cermin,BEL
+t0378,catat deadline tugas di planner,ADM
+t0686,buat press release acara seminar,TUL
+t1865,olahraga pagi tiga puluh menit,ADM
+t0382,buat janji temu dengan dosen penguji,KOM
+t0070,minta feedback desain kepada teman satu studio,KOM
+t1030,komunikasikan hasil riset ke mitra lapangan,KOM
+t1617,ajak anggota tim diskusi pembagian tugas,KOM
+t0081,animasikan logo dengan after effects,PRA
+t1330,daftar ujian susulan jika perlu,ADM
 t1740,kerjain lomba hackathon,PRA
-t1023,minta rekomendasi dari dosen untuk beasiswa,KOM
-t1880,pasang autentikasi JWT pada API,PRA
-t0313,buat dokumen spesifikasi kebutuhan perangkat lunak,TUL
-t1015,siapkan slide untuk mock interview,TUL
-t0962,tawarkan tumpangan ke teman satu arah pulang,KOM
-t0775,rancang kisi-kisi soal untuk asisten dosen,TUL
-t0769,jalankan simulasi monte carlo di excel,PRA
-t1750,latihan membaca grafik permintaan dan penawaran,BEL
-t1017,tanggal 1 volun mobilisasi,ADM
-t1884,tanggapi permintaan revisi dari anggota tim lain,KOM
-t1445,hitung sisa sks yang harus ditempuh,ADM
-t0400,sosialisasikan program kerja kepada anggota organisasi,KOM
-t0610,ambil sertifikat kegiatan di sekretariat,ADM
-t1762,kumpulin karya ke google drive kelas,ADM
+t1300,tidur sebelum jam sebelas malam,ADM
+t1725,packing barang bawaan pulang,ADM
+t0886,tulis ulang paragraf kesimpulan supaya lebih padat,TUL
+t1204,tulis ulang nomor telepon darurat di dompet,ADM
+t0024,minta tanda tangan dosen wali pada lembar KRS,KOM
+t0989,jemput perwakilan sponsor di lobi kampus,KOM
+t1780,ketik naskah video profil jurusan,TUL
+t0957,latihan kuis database,BEL
+t0258,isi data diri di portal alumni,ADM
+t0647,pasang switch dan cek konektivitas antar komputer,PRA
+t0648,mockup kemasan di photoshop,PRA
+t1245,ganti ikon aplikasi dengan versi vektor,PRA
 t1187,bantu menjelaskan rubrik penilaian ke anggota tim,KOM
-t0036,susun daftar asumsi untuk model keuangan,TUL
+t1909,susun daftar target belajar tiga bulan ke depan,ADM
+t0644,bahas ide inovasi produk bersama tim startup,KOM
+t0084,jalankan simulasi antrian dengan python,PRA
+t1767,tulis pengantar kata pada buku kenangan angkatan,TUL
+t0242,bantu memandu sesi ice breaking di orientasi,KOM
+t0145,bikin grafik perbandingan pendapatan tiga tahun,PRA
+t0937,bayar iuran sampah bulanan,ADM
+t0565,ubah gambar menjadi format webp agar ringan,PRA
+t1757,format ulang tabel hasil di lampiran,TUL
+t0164,dalami konsep graph traversal bfs dan dfs,BEL
+t0727,rancang outline presentasi sidang,TUL
+t0984,susun bahan paparan untuk dosen tamu,TUL
+t1893,rancang struktur halaman pada wireframe,PRA
+t0581,buat daftar pustaka dengan format apa,TUL
+t0950,hafalkan istilah dalam audit internal,BEL
+t0796,susun jurnal penyesuaian akhir periode,PRA
+t0963,pelajari penggunaan tableau untuk visualisasi data,BEL
+t1847,baca catatan rapat praktikum minggu lalu,BEL
+t0887,gambar ulang karakter dengan garis yang lebih bersih,PRA
+t1310,buat slide pembuka untuk presentasi tesis mini,TUL
+t1794,laporkan progres mingguan ke dosen pembimbing,KOM
+t0194,buat daftar periksa persiapan acara,TUL
+t1661,cek nilai semester di portal kampus,ADM
+t1530,pelajari dasar tata bahasa Jepang untuk kelas pilihan,BEL
+t1857,tulis skrip video promosi organisasi,TUL
+t1762,kumpulin karya ke google drive kelas,ADM
+t0424,asistensi tugas ke dosen,KOM
+t0939,bangun komponen tabel yang bisa diurutkan,PRA
+t0405,retouch kulit pada foto model,PRA
 t1294,perbaiki typo pada antarmuka aplikasi,PRA
-t0677,pelajari alur pemrosesan gambar digital,BEL
-t1154,kabarkan jadwal gladi resik ke semua peserta,KOM
-t1429,sinkronkan aset desain ke dalam project unity,PRA
-t0094,siapkan seragam almamater,ADM
-t0714,buat janji temu dengan narasumber penelitian,KOM
-t0758,konversi data CSV ke format JSON,PRA
-t0585,baca artikel tentang digital nomad dan pekerjaan jarak jauh,BEL
-t0323,buat bot sederhana untuk telegram,PRA
-t1549,kalibrasi sensor suhu arduino,PRA
-t1724,hubungi teman lama untuk bertukar informasi lowongan,KOM
-t1316,menjadi pemateri di kelas asistensi,KOM
-t0445,pelajari diagram uml use case,BEL
+t0709,hubungi pembicara tamu untuk mengucapkan terima kasih,KOM
+t1708,tanyakan umpan balik kerja kepada mentor,KOM
+t0428,pasang library baru dan cek kompatibilitasnya,PRA
+t1346,periksa kesehatan rutin di puskesmas,ADM
+t1705,catat nomor resi pengiriman berkas,ADM
+t1332,jelaskan model bisnis kepada juri secara singkat,KOM
+t1477,siapkan bahan tulisan untuk blog pribadi,TUL
+t0881,kerjakan proyek akhir mata kuliah pbo,PRA
+t1544,pelajari tahapan pembuatan stop motion,BEL
+t1019,bangun fitur pencarian dengan filter,PRA
+t1247,baca ringkasan undang undang perpajakan,BEL
+t1554,hubungi dosen untuk meminta surat rekomendasi,KOM
+t0578,kerjakan tugas online,PRA
+t0890,ambil obat di apotek setelah konsultasi,ADM
+t1583,hapus tugas lama dari papan kerja,ADM
+t1236,pelajari strategi segmentasi targeting positioning,BEL
+t0447,telaah bahan bacaan pengantar ekonomi mikro,BEL
+t1538,buat katalog produk digital untuk tugas branding,PRA
 t0136,sapa tamu undangan di acara seminar,KOM
+t1215,pelajari algoritma pengurutan merge sort,BEL
+t0778,sapa tim pengurus lintas angkatan di forum sharing,KOM
+t1549,kalibrasi sensor suhu arduino,PRA
+t0021,susun draf pitch untuk investor angel,TUL
+t1713,hitung uji validitas dan reliabilitas,PRA
+t1142,pelajari cara membaca neraca keuangan perusahaan,BEL
+t1070,tonton ulasan tentang desain sistem notifikasi,BEL
+t1100,pelajari alur perkembangan pasar modal Indonesia,BEL
+t1468,laporkan nilai semester ke pemberi beasiswa,ADM
+t1776,tulis refleksi diri untuk portofolio magang,TUL
+t0677,pelajari alur pemrosesan gambar digital,BEL
+t1138,cari anggota tim untuk lomba business case,KOM
+t1838,pimpin rapat koordinasi panitia,KOM
+t0810,kembalikan buku pinjaman ke perpustakaan,ADM
+t0791,tekstur ulang objek kursi pada proyek 3D,PRA
+t0529,pelajari sejarah perkembangan ilmu ekonomi,BEL
+t0027,dengarkan rekaman penjelasan dosen soal basis data,BEL
+t1883,sisihkan waktu istirahat sebelum rapat,ADM
+t0590,siapkan materi sharing untuk anggota komunitas,TUL
+t0453,bangun stan pameran untuk acara fakultas,PRA
+t0527,tulis pernyataan visi untuk tim proyek,TUL
+t1798,diskusikan kendala skripsi dengan sesama pejuang wisuda,KOM
+t1175,bikin ringkasan data penelitian dalam tabel,TUL
+t1382,rapihin portofolio desain,PRA
+t0728,atur animasi transisi halaman,PRA
+t0043,kirim pesan pengingat ke seluruh peserta,KOM
+t0745,hitung beban struktur sederhana,PRA
+t0316,tulis ulang bagian pembahasan skripsi,TUL
+t1026,susun bahan pidato pelepasan,TUL
+t1594,mengajukan pertanyaan lewat fitur chat di webinar,KOM
+t0672,latih model klasifikasi dengan scikit-learn,PRA
+t1418,selesaikan konflik pada pull request,PRA
+t0434,pelajari konsep pengujian usabilitas,BEL
+t0559,isi bensin sebelum berangkat,ADM
+t0945,berikan masukan untuk desain milik teman,KOM
+t1756,antar surat sakit ke bagian akademik,ADM
+t0068,hubungi pembicara untuk konfirmasi jadwal,KOM
+t1529,cadangkan data proyek ke hard disk eksternal,ADM
+t1503,perbarui foto profil di portal mahasiswa,ADM
+t1419,umumkan perubahan jadwal di grup angkatan,KOM
+t0041,buat laporan keuangan sederhana untuk umkm binaan,TUL
+t0797,bangun chatbot sederhana dengan aturan if else,PRA
+t0809,latihan soal integral tak tentu,BEL
+t0602,koordinasi dengan tim dokumentasi sebelum acara,KOM
+t1065,buat poster ilmiah berukuran a1,PRA
+t0885,ambil transkrip nilai di bagian akademik,ADM
+t1441,ikut diskusi kelompok terarah untuk penelitian,KOM
+t1856,pantau respons peserta pada kuesioner,PRA
+t0249,latihan soal akuntansi biaya,BEL
+t1220,potong rekaman wawancara menjadi klip pendek,PRA
+t0574,verifikasi saldo kas dengan bukti transaksi,PRA
+t1821,jelaskan fitur aplikasi kepada calon pengguna,KOM
+t1110,koordinasikan jadwal posting dengan tim media sosial,KOM
+t0573,dalami konsep kompleksitas ruang,BEL
+t0468,hubungi vendor percetakan soal harga,KOM
+t0196,baca laporan tren industri kreatif tahun ini,BEL
+t0268,pindahkan foto kegiatan ke album bersama,ADM
+t0786,pelajari model bisnis kanvas,BEL
+t0245,ajukan cuti akademik lewat sistem,ADM
+t0076,daftar kegiatan volunteer bulan depan,ADM
+t0364,ulang materi aljabar linear soal matriks invers,BEL
+t1205,tulis copy untuk halaman landing page,TUL
+t0079,susun jurnal penyesuaian di software akuntansi,PRA
+t0631,susun peraturan permainan untuk acara lomba internal,TUL
+t0838,ambil cucian di laundry langganan,ADM
+t1832,susun materi infografis tentang literasi keuangan,TUL
+t1633,latihan soal pajak pertambahan nilai,BEL
+t0089,tonton pelatihan excel fungsi vlookup,BEL
+t1253,rancang struktur website portofolio,PRA
+t0444,baca panduan lomba sebelum mendaftar,BEL
+t0978,susun daftar pustaka gaya APA tujuh,TUL
+t0254,bersihkan kamar kos,ADM
+t0211,urus kartu BPJS yang akan kedaluwarsa,ADM
+t0816,latihan debat untuk lomba antar kampus,BEL
+t0415,cetak surat keterangan aktif kuliah,ADM
+t1779,volunteer usher mobilisasi,KOM
+t1829,baca tulisan tentang kebijakan moneter bank sentral,BEL
+t1238,tulis permohonan peminjaman ruangan secara resmi,TUL
+t1610,baca kumpulan soal latihan statistika inferensial,BEL
+t1559,input data transaksi di excel,PRA
+t0345,tulis deskripsi produk usaha rintisan,TUL
+t0478,selesaikan modul kursus python di coursera,BEL
+t0265,rancang komponen tombol dan form reusable,PRA
+t1540,tanda tangani formulir persetujuan orang tua,ADM
+t1481,telusuri literatur pendukung bab dua skripsi,BEL
+t0113,tulis daftar risiko beserta mitigasinya,TUL
+t1380,selesaikan bagian metodologi penelitian,TUL
+t1531,pahami teorema limit dengan contoh grafik,BEL
+t1244,susun rubrik mandiri untuk menilai portofolio,TUL
+t0900,tandai tenggat tugas di kalender digital,ADM
+t1035,pelajari konsep big data dan hadoop,BEL
+t1076,tanyakan detail tugas ke asisten dosen,KOM
+t0909,pasang plugin lint pada editor kode,PRA
+t0251,buat file readme untuk repositori tugas,TUL
+t1264,cetak ulang tiga halaman yang tinta pudar,ADM
+t1400,tonton webinar karier di bidang data,BEL
+t0993,tulis rencana anggaran biaya kegiatan,TUL
+t0418,pahami cara kerja jaringan neural sederhana,BEL
+t1907,susun lembar observasi untuk penelitian lapangan,TUL
+t1556,buat tabel jadwal produksi konten,TUL
+t0256,pahami alur algoritma sorting,BEL
 t0684,telusuri dokumentasi resmi react hooks,BEL
-t0801,klaim diskon mahasiswa pada platform belajar,ADM
-t0884,tonton tutorial figma tentang auto layout,BEL
-t0250,cek isi tas sebelum berangkat kuliah,ADM
-t1186,perbarui daftar to do harian sebelum tidur,ADM
-t1685,baca buku desain tanpa ribet,BEL
+t1686,tulis laporan hasil survei kepuasan peserta,TUL
+t0319,kupas contoh soal fisika dasar,BEL
+t0943,bikin dokumen kebijakan privasi untuk aplikasi,TUL
+t0285,kerja kelompok analisis laporan keuangan,KOM
+t0556,ulangi bahasan pointer dalam bahasa C,BEL
+t0878,buat sketsa wireframe di kertas lebih dulu,PRA
+t1152,tonton dokumenter sejarah desain grafis,BEL
+t1785,setor tugas fisik ke loker dosen,ADM
+t0540,belajar membaca grafik candlestick untuk mata kuliah investasi,BEL
+t1553,rekap hasil diskusi lalu bagikan ke grup,KOM
+t1038,bersihkan kamar kos akhir pekan,ADM
+t0533,baca kisi kisi ujian akhir,BEL
+t1454,buat bagan struktur organisasi kepanitiaan,TUL
+t0833,tulis kebijakan privasi untuk aplikasi tugas,TUL
+t1171,tukar galon air habis,ADM
+t0466,latih intonasi untuk presentasi bahasa inggris,BEL
+t1286,hafalkan perintah dasar linux untuk praktikum,BEL
+t1168,balas forum diskusi ekonomi,KOM
+t1609,bayar iuran himpunan,ADM
+t0694,uji kekuatan material di laboratorium,PRA
+t1648,baca laporan tahunan perusahaan sebagai bahan studi,BEL
+t0014,perbaiki resleting tas yang rusak,ADM
+t0490,latihan menghafal tabel periodik unsur,BEL
+t1036,baca modul praktikum jaringan komputer,BEL
+t0011,ikut networking di acara karier kampus,KOM
+t0038,ajukan pertanyaan di sesi q and a webinar,KOM
+t0820,siapkan formulir SPT tahunan simulasi,PRA
+t1710,perbarui driver perangkat laptop,ADM
+t1646,siapkan outline presentasi sidang proposal,TUL
+t1560,ikut training foto,BEL
+t0387,rekap data inventaris toko di spreadsheet,PRA
+t0033,tulis unit test untuk modul kalkulator,TUL
+t1270,cari referensi moodboard di pinterest,BEL
+t0986,buat deskripsi tugas untuk anggota tim,TUL
+t1873,tempel pengumuman kegiatan di mading,ADM
+t0558,tawarkan diri untuk jadi notulen rapat,KOM
+t0225,telusuri sumber pustaka untuk kerangka teori,BEL
+t1039,susun peta konsep dari materi bab lima,BEL
+t1058,isi krs semester depan,ADM
+t0666,jelaskan alasan keterlambatan kepada asisten,KOM
+t1345,rapikan arsip dokumen organisasi,ADM
+t0784,rakit rangkaian sederhana di praktikum elektronika,PRA
+t1289,buat lembar kerja budget bulanan pribadi,ADM
+t0252,ikuti rapat koordinasi mingguan himpunan,KOM
+t1263,ambil kartu ujian di bagian akademik,ADM
+t0769,jalankan simulasi monte carlo di excel,PRA
+t1054,tulis post mortem proyek hackathon,TUL
+t0140,tulis uraian tugas untuk posisi staf baru,TUL
+t1580,pelajari cara membaca laporan laba rugi komprehensif,BEL
+t0373,susun naskah podcast kelas komunikasi,TUL
+t1117,edit video dokumenter di davinci resolve,PRA
+t0290,buat grafik pareto dari data keluhan,PRA
+t1185,pelajari konsep REST API,BEL
+t0224,kenali gaya penulisan akademik yang baik,BEL
+t0088,bantu penerjemah acara memahami istilah teknis,KOM
+t1555,hitung ulang anggaran akhir bulan,ADM
+t0203,tulis teks alternatif untuk gambar di situs,TUL
+t1183,persiapan interview tfi,BEL
+t1637,latihan jurnal umum dan buku besar,BEL
+t0102,cek tekanan ban sebelum perjalanan jauh,ADM
+t0198,bikin artikel opini buat mading kampus,TUL
+t0767,bereskan meja belajar,ADM
+t0325,cek syarat kelulusan di buku panduan,ADM
+t0794,isi ulang obat rutin,ADM
+t1011,susun bab satu latar belakang skripsi,TUL
+t0587,uji coba produk contoh kepada lima responden,KOM
+t1357,catat peminjaman proyektor di buku log,ADM
+t1363,tulis catatan rapat evaluasi bulanan,TUL
+t1736,bersihkan dataset dari nilai kosong,PRA
+t0974,isi formulir kontak darurat di kampus,ADM
+t1603,konversi file video ke format yang lebih ringan,PRA
+t0471,simulasi presentasi lengkap dengan timer,BEL
+t0314,balas pesan ketua divisi soal jadwal latihan,KOM
+t1571,foto dokumen untuk keperluan pendaftaran,ADM
+t0260,hubungi pengelola gedung soal sewa aula,KOM
+t1308,tanya feedback desain ke teman ilustrator,KOM
+t1296,pelajari bagaimana cara kerja mesin pencari,BEL
+t1197,sisihkan uang tabungan bulanan,ADM
+t1370,siapkan tas dan alat tulis untuk besok,ADM
+t0002,ulas bab kepemimpinan di buku manajemen,BEL
+t1724,hubungi teman lama untuk bertukar informasi lowongan,KOM
+t1643,pelajari teknik storytelling untuk presentasi,BEL
+t1769,susun hasil brainstorming menjadi satu dokumen,TUL
 t1196,rapikan margin dan spasi seluruh dokumen skripsi,TUL
 t1718,cek overfitting pada hasil pelatihan,PRA
-t0627,bikin laporan laba rugi,TUL
-t0235,beli buku catatan baru,ADM
-t1832,susun materi infografis tentang literasi keuangan,TUL
-t0432,rangkum prinsip desain antarmuka manusia dan komputer,BEL
-t1741,tonton video penjelasan neraca lajur,BEL
-t1603,konversi file video ke format yang lebih ringan,PRA
-t1286,hafalkan perintah dasar linux untuk praktikum,BEL
-t0973,susun tabel perbandingan kompetitor,TUL
-t0488,susun checklist keperluan sebelum ujian,ADM
-t0764,simpan struk pembelian untuk klaim reimburse,ADM
-t1853,pelajari perhitungan harga pokok produksi,BEL
-t1305,siapkan oleh-oleh untuk keluarga,ADM
-t0106,temani teman baru berkeliling kampus,KOM
-t0443,belajar query join pada sql,BEL
-t1235,susun ringkasan dokumen hukum untuk tugas kewarganegaraan,TUL
-t1633,latihan soal pajak pertambahan nilai,BEL
-t1072,hubungkan front end dengan back end,PRA
-t0336,rapikan slide dengan satu gaya visual konsisten,TUL
-t1544,pelajari tahapan pembuatan stop motion,BEL
-t0784,rakit rangkaian sederhana di praktikum elektronika,PRA
-t1283,evaluasi anggaran mingguan setiap minggu malam,ADM
-t0473,tonton kuliah daring tentang data mining,BEL
-t0111,buat template laporan mingguan divisi,TUL
-t1379,tulis naskah pidato untuk lomba debat,TUL
-t0223,baca teori motivasi Maslow,BEL
-t1243,bikin ringkasan temuan usability testing,TUL
-t1357,catat peminjaman proyektor di buku log,ADM
-t1560,ikut training foto,BEL
-t1128,hubungi layanan pelanggan soal tagihan yang salah,KOM
-t0888,coba kompilasi program C di terminal,PRA
-t0246,susun presentasi laporan keuangan triwulan,TUL
-t1161,reservasi ruang diskusi di perpustakaan,ADM
-t0533,baca kisi kisi ujian akhir,BEL
-t0992,buat laporan pertanggungjawaban kegiatan,TUL
-t1036,baca modul praktikum jaringan komputer,BEL
-t1907,susun lembar observasi untuk penelitian lapangan,TUL
-t1546,buat surat permohonan izin kegiatan,TUL
-t0193,baca materi tentang pengendalian intern,BEL
-t0997,baca referensi tentang rantai pasok global,BEL
-t1684,tulis surat ucapan terima kasih untuk narasumber,TUL
-t0416,rekam video perkenalan diri untuk seleksi,BEL
-t0941,tulis naskah pidato lima menit,TUL
-t0326,berdiskusi dengan dosen soal topik skripsi,KOM
-t0240,tonton tutorial after effects untuk transisi,BEL
-t0408,rekonsiliasi bank buat tugas,PRA
-t1637,latihan jurnal umum dan buku besar,BEL
-t0715,isi bensin motor sebelum kuliah,ADM
-t0196,baca laporan tren industri kreatif tahun ini,BEL
-t0713,tanggapi pertanyaan di forum mata kuliah,KOM
-t1660,daftar ikut lomba lewat formulir online,ADM
-t1247,baca ringkasan undang undang perpajakan,BEL
-t1451,susun slide pembuka untuk presentasi final,TUL
-t0832,susun bahan presentasi seminar proposal,TUL
-t1703,cek pengumuman jadwal ujian,ADM
-t0045,ulangi materi normalisasi basis data sampai bentuk ketiga,BEL
-t1070,tonton ulasan tentang desain sistem notifikasi,BEL
-t0577,pantau grup kelas supaya tidak ketinggalan informasi,KOM
-t1831,hapus notifikasi grup yang tidak penting,ADM
-t1117,edit video dokumenter di davinci resolve,PRA
-t0154,baca regulasi tentang perlindungan data pribadi,BEL
-t0248,sikat kamar mandi bagian bawah,ADM
+t1415,cermati contoh jurnal penyesuaian,BEL
+t1230,gambar ilustrasi vektor untuk stiker,PRA
+t0720,baca bab tiga buku struktur data,BEL
 t1577,baca jurnal tentang machine learning terapan,BEL
-t1100,pelajari alur perkembangan pasar modal Indonesia,BEL
-t0088,bantu penerjemah acara memahami istilah teknis,KOM
-t1361,tanyakan jadwal konsultasi ke dosen wali,KOM
-t1113,pasang tripod dan atur fokus manual,PRA
-t0219,ganti seprai kasur tiap dua minggu,ADM
-t1644,menyusun timeline kegiatan semester genap,TUL
-t1270,cari referensi moodboard di pinterest,BEL
-t0458,evaluasi akurasi model menggunakan confusion matrix,PRA
-t0030,tulis dokumen asumsi proyeksi keuangan,TUL
-t0950,hafalkan istilah dalam audit internal,BEL
-t0984,susun bahan paparan untuk dosen tamu,TUL
-t1653,konfirmasi data diri di sistem akademik,ADM
-t0158,kumpulkan pertanyaan peserta untuk sesi diskusi,KOM
-t1142,pelajari cara membaca neraca keuangan perusahaan,BEL
-t1035,pelajari konsep big data dan hadoop,BEL
-t0208,atur waktu tidur siang singkat,ADM
-t0308,bagikan hasil riset ke grup angkatan,KOM
-t1497,cek ruangan ujian di papan pengumuman,ADM
-t1888,atur ip statis di lab komputer,PRA
-t1702,unduh bukti pembayaran semester,ADM
-t1694,diskusi konsep video bareng tim kreatif,KOM
-t1756,antar surat sakit ke bagian akademik,ADM
-t0574,verifikasi saldo kas dengan bukti transaksi,PRA
-t1047,tulis essay beasiswa dengan sudut pandang pribadi,TUL
-t0135,siapkan draf pitch untuk investor simulasi,TUL
-t0483,simpan e-sertifikat dalam folder arsip,ADM
-t0371,tulis jurnal harian praktik kerja lapangan,TUL
-t1253,rancang struktur website portofolio,PRA
-t1278,jalankan analisis regresi di SPSS,PRA
-t0361,baca artikel soal branding personal,BEL
-t1561,susun catatan rumus penting di satu halaman,BEL
-t1716,hubungi ketua kelompok untuk gabung tugas,KOM
-t0885,ambil transkrip nilai di bagian akademik,ADM
-t0201,tulis ringkasan eksekutif untuk business plan,TUL
-t0844,pelajari model OSI layer per layer,BEL
-t0556,ulangi bahasan pointer dalam bahasa C,BEL
-t1254,perbarui status tugas di trello,ADM
-t0194,buat daftar periksa persiapan acara,TUL
-t0931,cek pengumuman beasiswa di papan info,ADM
-t0882,sikat gigi dan siap berangkat,ADM
-t1346,periksa kesehatan rutin di puskesmas,ADM
-t1010,susun log perubahan versi dokumen proyek,TUL
-t1598,jelaskan alur lomba kepada para juri,KOM
-t0399,hitung sisa anggaran bulanan,ADM
-t1352,buat laporan pertanggungjawaban dana acara,TUL
-t0578,kerjakan tugas online,PRA
-t0362,rapikan folder unduhan,ADM
-t1805,tulis skrip migrasi tabel,PRA
-t1610,baca kumpulan soal latihan statistika inferensial,BEL
-t1608,tanya dosen soal rubrik penilaian presentasi,KOM
-t0096,siapkan alat tulis untuk ujian besok,ADM
-t0494,bantu teman memahami materi yang sulit,KOM
-t0197,dampingi peserta baru saat registrasi,KOM
-t1643,pelajari teknik storytelling untuk presentasi,BEL
-t1318,bawa fotokopi KTP saat mengurus berkas,ADM
-t0757,cek tagihan listrik token,ADM
-t0425,ikut kunjungan industri bersama angkatan,BEL
-t1441,ikut diskusi kelompok terarah untuk penelitian,KOM
-t1071,tonton kuliah tamu soal kecerdasan buatan,BEL
-t1757,format ulang tabel hasil di lampiran,TUL
-t1191,buat notulen rapat divisi acara,TUL
-t1065,buat poster ilmiah berukuran a1,PRA
-t0636,pelajari standar penulisan skripsi kampus,BEL
-t0029,hitung harga pokok produksi bulan ini,PRA
-t0027,dengarkan rekaman penjelasan dosen soal basis data,BEL
-t0640,simak tutorial sql join dari kanal youtube,BEL
-t0465,cek penerimaan email konfirmasi pendaftaran,ADM
-t1288,siapkan pakaian olahraga untuk jadwal futsal,ADM
-t0564,baca panduan penulisan sitasi apa,BEL
-t0770,buat mind map ringkasan bab sembilan,BEL
-t1518,buat jadwal belajar mingguan di spreadsheet,ADM
-t1883,sisihkan waktu istirahat sebelum rapat,ADM
-t1220,potong rekaman wawancara menjadi klip pendek,PRA
-t0455,beri semangat kepada tim sebelum lomba dimulai,KOM
-t1034,susun pembahasan soal latihan untuk adik tingkat,TUL
-t1737,atur kontras warna agar lolos standar aksesibilitas,PRA
-t1909,susun daftar target belajar tiga bulan ke depan,ADM
-t0310,pindahkan berkas kuliah ke folder per semester,ADM
-t1139,susun draf kontrak kerja sama dengan mitra,TUL
-t0909,pasang plugin lint pada editor kode,PRA
-t0694,uji kekuatan material di laboratorium,PRA
-t0161,masak nasi dan lauk untuk bekal,ADM
-t0957,latihan kuis database,BEL
-t0852,susun daftar tugas terbagi per anggota tim,KOM
-t1689,susun ringkasan rapat tim dalam lima poin,TUL
-t0664,susun daftar isi otomatis di word,TUL
-t0255,pelajari analisis regresi linear sederhana,BEL
-t1384,uji coba mikrofon dan kamera sebelum rekaman,PRA
-t0002,ulas bab kepemimpinan di buku manajemen,BEL
-t1470,latih kompak dengan tim paduan suara kampus,KOM
-t0540,belajar membaca grafik candlestick untuk mata kuliah investasi,BEL
-t0051,bahas strategi branding dengan klien simulasi,KOM
-t0525,baca tentang analisis rantai nilai Porter,BEL
-t0043,kirim pesan pengingat ke seluruh peserta,KOM
-t1215,pelajari algoritma pengurutan merge sort,BEL
-t1565,bikin ringkasan eksekutif untuk proposal usaha,TUL
-t0974,isi formulir kontak darurat di kampus,ADM
-t1503,perbarui foto profil di portal mahasiswa,ADM
-t0410,perbarui to do list mingguan,ADM
-t1245,ganti ikon aplikasi dengan versi vektor,PRA
-t1765,pilih mata kuliah pilihan sebelum batas akhir,ADM
-t1824,tukar uang receh untuk parkir,ADM
-t1443,baca panduan etika penelitian,BEL
-t1567,urus surat keterangan aktif kuliah,ADM
-t1236,pelajari strategi segmentasi targeting positioning,BEL
-t1382,rapihin portofolio desain,PRA
+t1828,aktifkan verifikasi dua langkah di email kampus,ADM
+t0493,pantau harga laptop bekas,ADM
+t0585,baca artikel tentang digital nomad dan pekerjaan jarak jauh,BEL
+t1082,pelajari perbedaan stack dan queue,BEL
+t0715,isi bensin motor sebelum kuliah,ADM
+t0883,siram tanaman di balkon kos,ADM
+t0118,tracing sketsa tangan menjadi vektor,PRA
+t0214,hubungi juru foto untuk acara dokumentasi,KOM
+t1040,tulis paragraf pembuka laporan kerja praktik,TUL
+t1508,buat skema database untuk toko online,PRA
+t0100,bayar tagihan kos,ADM
+t0499,cek jobdesc humas,ADM
+t1143,tuliskan poin evaluasi untuk presentasi kemarin,TUL
+t0758,konversi data CSV ke format JSON,PRA
 t1088,buat poster ilmiah untuk lomba,PRA
-t0014,perbaiki resleting tas yang rusak,ADM
-t0897,bikin laporan kegiatan magang mingguan,TUL
-t1418,selesaikan konflik pada pull request,PRA
-t0253,kerja kelompok comphys,KOM
-t0890,ambil obat di apotek setelah konsultasi,ADM
-t0987,export file desain siap cetak,PRA
-t1798,diskusikan kendala skripsi dengan sesama pejuang wisuda,KOM
-t1873,tempel pengumuman kegiatan di mading,ADM
-t1400,tonton webinar karier di bidang data,BEL
-t0093,ajukan permohonan bimbingan ke dosen lewat pesan singkat,KOM
-t0165,kirim pesan terima kasih ke mentor,KOM
-t1496,minta saran desain dari dosen seni rupa,KOM
-t0271,rekam audio voice over untuk video,PRA
-t1039,susun peta konsep dari materi bab lima,BEL
-t0329,tulis agenda rapat untuk besok pagi,TUL
-t0392,render video motion graphic,PRA
-t1563,beli kabel charger cadangan,ADM
-t0787,perbaiki tata letak laporan di microsoft word,TUL
+t1324,rapikan kabel di bawah meja belajar,ADM
+t1071,tonton kuliah tamu soal kecerdasan buatan,BEL
 t0151,ikut sesi live instagram bareng organisasi,KOM
-t0257,pastikan semua anggota hadir saat sidang kelompok,KOM
-t0966,kembalikan kunci ruang rapat,ADM
-t0312,pelajari perbedaan ifrs dan psak,BEL
-t0260,hubungi pengelola gedung soal sewa aula,KOM
-t0891,ubah kode agar lebih efisien,PRA
-t1067,hubungi narasumber untuk sesi wawancara,KOM
-t1038,bersihkan kamar kos akhir pekan,ADM
-t1363,tulis catatan rapat evaluasi bulanan,TUL
-t0835,bikin daftar kebutuhan logistik acara,TUL
-t0081,animasikan logo dengan after effects,PRA
-t0591,ganti kuota internet yang hampir habis,ADM
-t0477,baca artikel tentang strategi digital marketing umkm,BEL
-t0701,tulis laporan bug hasil pengujian,TUL
-t0947,tambahkan nomor halaman dan daftar isi otomatis,TUL
-t0735,tanya ketua divisi tentang jadwal rapat,KOM
-t1714,tulis surat pengantar permohonan data,TUL
-t0438,rancang struktur database di dokumen perancangan,TUL
-t0809,latihan soal integral tak tentu,BEL
+t1689,susun ringkasan rapat tim dalam lima poin,TUL
+t0676,tulis script presentasi lima menit,TUL
+t1395,tonton tutorial after effects untuk pemula,BEL
+t0699,hubungkan aplikasi ke basis data cloud,PRA
+t0525,baca tentang analisis rantai nilai Porter,BEL
+t1470,latih kompak dengan tim paduan suara kampus,KOM
+t0997,baca referensi tentang rantai pasok global,BEL
+t0831,samakan persepsi tema acara dengan divisi desain,KOM
+t0640,simak tutorial sql join dari kanal youtube,BEL
+t0671,komunikasikan tenggat baru ke seluruh anggota,KOM
+t1179,belajar animasi dua belas prinsip disney,BEL
+t1565,bikin ringkasan eksekutif untuk proposal usaha,TUL
+t1018,isi KRS sebelum batas akhir,ADM
+t1831,hapus notifikasi grup yang tidak penting,ADM
+t0250,cek isi tas sebelum berangkat kuliah,ADM
+t0888,coba kompilasi program C di terminal,PRA
+t0481,bayar denda keterlambatan peminjaman buku,ADM
+t0401,transfer uang kos ke pemilik,ADM
+t0636,pelajari standar penulisan skripsi kampus,BEL
+t0402,ngumpulin jawaban fisika,ADM
+t0429,pelajari prinsip dasar enkripsi simetris,BEL
+t1880,pasang autentikasi JWT pada API,PRA
+t1072,hubungkan front end dengan back end,PRA
+t0244,ambil jatah makan di kantin beasiswa,ADM
+t0899,buat flowchart proses bisnis di draw io,TUL
+t0322,cutting stiker untuk proyek branding,PRA
+t0723,sampaikan kendala proyek ke ketua tim,KOM
+t1457,minum vitamin setiap pagi,ADM
+t1692,ambil sampel foto outdoor untuk tugas portofolio,PRA
+t0015,balas surel dari bagian keuangan,KOM
+t0612,isi formulir kehadiran kegiatan sosial,ADM
+t0474,baca studi kasus perusahaan startup lokal,BEL
+t0704,tanyakan lowongan magang ke senior,KOM
+t1778,tindak lanjuti balasan dari hrd,KOM
+t1913,kirim undangan rapat kepada seluruh pengurus,KOM
+t1651,kerjakan lembar kerja praktikum mikrokontroler,PRA
+t1443,baca panduan etika penelitian,BEL
+t0334,rapikan footnote makalah sejarah,TUL
+t1429,sinkronkan aset desain ke dalam project unity,PRA
+t0766,cetak lembar presensi untuk kegiatan organisasi,ADM
+t0790,buat deskripsi singkat untuk kartu karakter,TUL
+t1306,hubungi sponsor lewat email resmi,KOM
+t0355,cek email kampus setiap sore,KOM
+t0171,unggah bukti pembayaran ke portal kampus,ADM
+t0205,baca catatan teman soal sistem operasi,BEL
+t1347,bagi tugas ke anggota tim proyek,KOM
+t0987,export file desain siap cetak,PRA
+t1176,tukar kontak dengan mitra proyek dari kampus lain,KOM
+t0898,cek jadwal bus kampus,ADM
+t1368,buat kerangka pitch deck tujuh slide,TUL
+t0836,tulis abstrak versi bahasa Inggris,TUL
+t0622,cetak dummy booklet dan cek lipatannya,PRA
+t0732,jadwalkan cek gigi rutin,ADM
+t1561,susun catatan rumus penting di satu halaman,BEL
+t0710,perbaiki tata bahasa di draft proposal sponsor,TUL
+t0949,siapkan ringkasan bab teori portofolio,TUL
+t0127,tanya kabar kakak mentor lewat chat,KOM
+t1721,cek tata bahasa artikel opini kampus,TUL
+t0442,tulis catatan kaki untuk kutipan langsung,TUL
+t0564,baca panduan penulisan sitasi apa,BEL
 t1626,tulis rekomendasi perbaikan untuk studi kasus,TUL
 t1647,susun proposal penelitian dosen pembimbing,TUL
-t0262,cairkan uang beasiswa di bank,ADM
-t0484,ikut briefing sebelum acara dimulai,BEL
-t0515,gambar diagram use case untuk laporan,TUL
-t0791,tekstur ulang objek kursi pada proyek 3D,PRA
-t0797,bangun chatbot sederhana dengan aturan if else,PRA
-t1594,mengajukan pertanyaan lewat fitur chat di webinar,KOM
-t0963,pelajari penggunaan tableau untuk visualisasi data,BEL
-t0964,pelajari cara kerja algoritma pencarian biner,BEL
-t1249,ikut sesi curhat bersama konselor kampus,KOM
-t0671,komunikasikan tenggat baru ke seluruh anggota,KOM
-t0647,pasang switch dan cek konektivitas antar komputer,PRA
-t0565,ubah gambar menjadi format webp agar ringan,PRA
-t1202,temui kepala laboratorium soal jadwal praktikum,KOM
-t0053,bantu menjadi pembawa acara kegiatan kampus,KOM
+t0235,beli buku catatan baru,ADM
+t0770,buat mind map ringkasan bab sembilan,BEL
+t0524,buat dokumen perbandingan fitur kompetitor aplikasi,TUL
+t1737,atur kontras warna agar lolos standar aksesibilitas,PRA
+t0440,scraping data harga dari situs e-commerce,PRA
+t1706,kumpulkan aspirasi mahasiswa lewat forum terbuka,KOM
+t0884,tonton tutorial figma tentang auto layout,BEL
+t0046,tonton video cara menyusun jurnal penyesuaian,BEL
+t0241,sampaikan keluhan fasilitas kepada bagian sarana,KOM
+t1285,tawarkan bantuan ke teman yang kesulitan,KOM
+t1396,selesaikan soal kasus pajak penghasilan karyawan,PRA
+t0566,buat grafik tren penjualan di excel,PRA
+t0082,cek kesiapan pembicara tiga hari sebelum acara,KOM
+t0138,minta masukan dari mentor soal portofolio,KOM
