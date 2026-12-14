@@ -70,10 +70,26 @@ Setiap permintaan ke `/tasks` dan `/settings` wajib membawa header `X-Session-Id
 | `DELETE /tasks/{id}` | Hapus tugas beserta prasyarat yang menunjuknya |
 | `PATCH /tasks/{id}/kategori` `{"kategori"}` | Koreksi kategori, dicatat di `koreksi_kategori` |
 | `GET/PUT /settings` | Kapasitas fokus harian (bawaan 240 menit) |
-| `POST /schedule` | Belum ada (501): menunggu paket `scheduler/`; aturannya di `docs/spesifikasi_penjadwal.md` |
+| `POST /schedule?mulai=YYYY-MM-DD` | Jadwal multihari (hari → blok → sesi) + peringatan berisiko terlambat; `mulai` bawaan hari ini |
 
 Uji (SQLite; atau MySQL lewat `TEST_DATABASE_URL`):
 
 ```bash
 python -m pytest backend/tests -q
+```
+
+## Penjadwal
+
+Paket Python murni `scheduler/`, dipakai oleh `POST /schedule` dan nanti oleh `simulation/simulate.py`. Aturannya di `docs/spesifikasi_penjadwal.md` v1.0.
+
+| Modul | Isi |
+|---|---|
+| `scheduler/splitting.py` | Pencicilan, persamaan (7) |
+| `scheduler/priority.py` | Urgensi dan skor prioritas, persamaan (8)–(9) |
+| `scheduler/planner.py` | `susun_jadwal()`: urutan harian, batching, penggabungan blok, peringatan |
+| `scheduler/baseline.py` | `schedule_baseline()`: tenggat terdekat, keluaran berformat sama |
+| `scheduler/metrik.py` | Perpindahan kategori, tugas terlambat, pelanggaran prasyarat |
+
+```bash
+python -m pytest scheduler/tests -q   # contoh hitung tangan + 500 skenario acak
 ```

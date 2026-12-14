@@ -108,8 +108,37 @@ def test_pengaturan(client):
     assert client.put("/settings", json={"kapasitas_harian_menit": 1441}).status_code == 422
 
 
-def test_schedule_belum_tersedia(client):
-    assert client.post("/schedule").status_code == 501
+def test_schedule_contoh_hitung_tangan(client):
+    """Skenario spesifikasi bagian 8 lewat API."""
+    def t(nama, tenggat, i, b, d, pras=()):
+        return buat(client, nama=nama, tenggat=f"2026-12-{tenggat}T23:59:00", kepentingan=i, manfaat=b,
+                    durasi_menit=d, prasyarat_ids=list(pras))["id"]
+    t1 = t("tulis laporan praktikum", 17, 3, 2, 200)
+    t2 = t("baca jurnal untuk makalah", 16, 2, 3, 60)
+    t3 = t("tulis makalah bab 2", 18, 2, 2, 80, [t2])
+    t4 = t("bayar ukt semester ini", 15, 3, 1, 20)
+    t5 = t("hubungi dosen pembimbing", 21, 1, 1, 30)
+    kat = {x["id"]: x["kategori_final"] for x in client.get("/tasks").json()}
+    # kategori dari model harus sama dengan contoh agar urutannya sama
+    assert [kat[i] for i in (t1, t2, t3, t4, t5)] == ["TUL", "BEL", "TUL", "ADM", "KOM"]
+
+    r = client.post("/schedule", params={"mulai": "2026-12-14"})
+    assert r.status_code == 200
+    j = r.json()
+    urutan = [[(s["tugas_id"], s["sesi_ke"]) for b in h["blok"] for s in b["sesi"]] for h in j["hari"]]
+    assert urutan == [[(t4, 1), (t2, 1), (t1, 1), (t1, 2)], [(t1, 3), (t3, 1), (t5, 1)]]
+    assert [h["tanggal"] for h in j["hari"]] == ["2026-12-14", "2026-12-15"]
+    assert j["kapasitas_harian_menit"] == 240 and j["peringatan"] == []
+
+
+def test_schedule_memakai_kapasitas_dan_mengabaikan_tugas_selesai(client):
+    client.put("/settings", json={"kapasitas_harian_menit": 90})
+    a = buat(client, durasi_menit=90)
+    buat(client, durasi_menit=90)
+    client.put(f"/tasks/{a['id']}", json={**TUGAS, "durasi_menit": 90, "selesai": True})
+    j = client.post("/schedule", params={"mulai": "2026-12-14"}).json()
+    assert len(j["hari"]) == 1 and j["hari"][0]["terpakai_menit"] == 90
+    assert client.post("/schedule").status_code == 200  # tanpa parameter: mulai hari ini
 
 
 def test_cari_siklus_murni():
