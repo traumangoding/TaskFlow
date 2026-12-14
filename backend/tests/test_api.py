@@ -103,7 +103,9 @@ def test_pengaturan(client):
     assert client.get("/settings").json() == {"kapasitas_harian_menit": 240}
     assert client.put("/settings", json={"kapasitas_harian_menit": 180}).status_code == 200
     assert client.get("/settings").json() == {"kapasitas_harian_menit": 180}
-    assert client.put("/settings", json={"kapasitas_harian_menit": 10}).status_code == 422
+    assert client.put("/settings", json={"kapasitas_harian_menit": 89}).status_code == 422
+    assert client.put("/settings", json={"kapasitas_harian_menit": 90}).status_code == 200
+    assert client.put("/settings", json={"kapasitas_harian_menit": 1441}).status_code == 422
 
 
 def test_schedule_belum_tersedia(client):

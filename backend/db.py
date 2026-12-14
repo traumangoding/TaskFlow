@@ -86,7 +86,7 @@ class Pengaturan(Base):
     __tablename__ = "pengaturan"
     session_id: Mapped[str] = mapped_column(String(36), primary_key=True)
     kapasitas_harian_menit: Mapped[int] = mapped_column(Integer, default=KAPASITAS_BAWAAN)
-    __table_args__ = (CheckConstraint("kapasitas_harian_menit BETWEEN 30 AND 1440", name="ck_kapasitas"),)
+    __table_args__ = (CheckConstraint("kapasitas_harian_menit BETWEEN 90 AND 1440", name="ck_kapasitas"),)
 
 
 def get_db():

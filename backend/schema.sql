@@ -42,5 +42,12 @@ CREATE TABLE IF NOT EXISTS koreksi_kategori (
 
 CREATE TABLE IF NOT EXISTS pengaturan (
     session_id             VARCHAR(36) PRIMARY KEY,
-    kapasitas_harian_menit INT NOT NULL DEFAULT 240 CHECK (kapasitas_harian_menit BETWEEN 30 AND 1440)
+    kapasitas_harian_menit INT NOT NULL DEFAULT 240,
+    -- Minimal 90 menit (= satu blok fokus maksimal), lihat docs/spesifikasi_penjadwal.md
+    CONSTRAINT ck_kapasitas CHECK (kapasitas_harian_menit BETWEEN 90 AND 1440)
 ) ENGINE=InnoDB;
+
+-- Migrasi basis data yang dibuat dengan versi lama skema ini (batas bawah 30 menit):
+--   UPDATE pengaturan SET kapasitas_harian_menit = 90 WHERE kapasitas_harian_menit < 90;
+--   ALTER TABLE pengaturan DROP CONSTRAINT <nama_lama>;   -- lihat SHOW CREATE TABLE pengaturan
+--   ALTER TABLE pengaturan ADD CONSTRAINT ck_kapasitas CHECK (kapasitas_harian_menit BETWEEN 90 AND 1440);

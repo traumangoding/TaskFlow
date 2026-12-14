@@ -45,4 +45,4 @@ class ClassifyKeluar(BaseModel):
 
 
 class PengaturanData(BaseModel):
-    kapasitas_harian_menit: int = Field(ge=30, le=1440)
+    kapasitas_harian_menit: int = Field(ge=90, le=1440)
