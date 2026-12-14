@@ -70,7 +70,7 @@ Setiap permintaan ke `/tasks` dan `/settings` wajib membawa header `X-Session-Id
 | `DELETE /tasks/{id}` | Hapus tugas beserta prasyarat yang menunjuknya |
 | `PATCH /tasks/{id}/kategori` `{"kategori"}` | Koreksi kategori, dicatat di `koreksi_kategori` |
 | `GET/PUT /settings` | Kapasitas fokus harian (bawaan 240 menit) |
-| `POST /schedule` | Belum ada (501): menunggu paket `scheduler/` |
+| `POST /schedule` | Belum ada (501): menunggu paket `scheduler/`; aturannya di `docs/spesifikasi_penjadwal.md` |
 
 Uji (SQLite; atau MySQL lewat `TEST_DATABASE_URL`):
 
