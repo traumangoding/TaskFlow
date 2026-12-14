@@ -1,6 +1,6 @@
 # Spesifikasi Penjadwal TaskFlow AI
 
-Versi 0.1 · 14 Desember 2026 · Status: **draf, menunggu persetujuan tim**
+Versi 1.0 · 14 Desember 2026 · Status: **disetujui tim** (A1–H2)
 
 Dokumen ini mengunci aturan penjadwal sebelum paket `scheduler/` dan `simulation/` ditulis. Ubah hanya dengan alasan tertulis di bagian [Riwayat perubahan](#9-riwayat-perubahan).
 Isian keputusan (40 butir, kode A1–H2) ada di [Lampiran](#10-lampiran-isian-formulir-keputusan): 39 Ya, 1 Tidak (A3). Isian disusun berdasarkan tujuan penelitian, yaitu:
@@ -217,10 +217,11 @@ Angka di 8.1–8.4 dijadikan **uji unit** di `scheduler/tests/`. Tabel ini juga 
 | 0.1 | 14 Des 2026 | Draf pertama dari isian formulir keputusan (40 butir: 39 Ya, 1 Tidak). Persamaan (7)–(9) disalin dari proposal hlm. 7–8. | Mengunci kasus tepi sebelum kode penjadwal ditulis |
 | 0.1 | 14 Des 2026 | **A3:** batas bawah kapasitas harian 30 → **90 menit** (maksimal tetap 1.440). Backend sudah diubah: validasi API, ORM, `backend/schema.sql` (commit `a688285`). | Setiap sesi ≤ 90 menit; dengan kapasitas < 90 sebagian sesi tidak pernah muat dan penjadwal tidak berhenti |
 | 0.1 | 14 Des 2026 | Catatan pelaksanaan untuk G2 (tugas lebih panjang dari K di baseline), G6 (hari tenggat dihitung tepat waktu; tidak terjadwal = terlambat), dan B6 (tugas pendek lewat batching, tanpa aturan khusus). Urutan seri C5 juga berlaku untuk D3/D4, dan batching dimulai ulang tiap hari. | Kasus yang tidak dijawab formulir, tetapi muncul saat menyusun contoh hitung tangan |
+| 1.0 | 14 Des 2026 | Tim menyetujui seluruh butir A1–H2 beserta catatan pelaksanaan versi 0.1. Isi aturan tidak berubah. | Spesifikasi dikunci; kode `scheduler/` dan `simulation/` mengikuti versi ini |
 
 ## 10. Lampiran: isian formulir keputusan
 
-Diisi berdasarkan tujuan penelitian. **Disetujui tim: ☐** (centang setelah dibahas; perubahan isian → tambah baris di Riwayat perubahan).
+Diisi berdasarkan tujuan penelitian. **Disetujui tim: ☑** (14 Des 2026, seluruh butir A1–H2 termasuk catatan B6, G2, G6). Perubahan isian sesudah ini → tambah baris di Riwayat perubahan.
 
 | No | Keputusan (usulan bawaan) | Isian | Alasan |
 |---|---|---|---|
