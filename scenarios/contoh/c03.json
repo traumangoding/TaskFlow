@@ -1,0 +1,14 @@
+{
+  "id": "c03",
+  "deskripsi": "CONTOH untuk menguji skrip, bukan data penelitian: skenario padat, kapasitas kecil",
+  "penyusun": "contoh",
+  "kapasitas_harian_menit": 120,
+  "tugas": [
+    {"id": 1, "nama": "selesaikan soal tugas statistika bab regresi", "kategori": "PRA", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 100, "prasyarat": []},
+    {"id": 2, "nama": "pelajari materi uji hipotesis dua sampel", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": []},
+    {"id": 3, "nama": "tulis bab tinjauan pustaka proposal skripsi", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [5]},
+    {"id": 4, "nama": "urus surat keterangan aktif kuliah di biro akademik", "kategori": "ADM", "tenggat_hari": 2, "kepentingan": 2, "manfaat": 1, "durasi_menit": 30, "prasyarat": []},
+    {"id": 5, "nama": "cari dan baca lima jurnal tentang sistem rekomendasi", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": []},
+    {"id": 6, "nama": "konsultasi judul skripsi dengan dosen pembimbing", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 30, "prasyarat": [3]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c01",
+  "deskripsi": "CONTOH untuk menguji skrip, bukan data penelitian: minggu UTS, banyak tugas tulis",
+  "penyusun": "contoh",
+  "kapasitas_harian_menit": 240,
+  "tugas": [
+    {"id": 1, "nama": "kerjakan laporan praktikum jarkom modul empat", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 200, "prasyarat": [2]},
+    {"id": 2, "nama": "ambil data ping dan traceroute di lab jaringan", "kategori": "PRA", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": []},
+    {"id": 3, "nama": "baca ulang slide routing statis sebelum UTS", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 60, "prasyarat": []},
+    {"id": 4, "nama": "balas pesan ketua kelompok soal pembagian bab", "kategori": "KOM", "tenggat_hari": 0, "kepentingan": 2, "manfaat": 1, "durasi_menit": 15, "prasyarat": []},
+    {"id": 5, "nama": "tulis esai refleksi kuliah kewarganegaraan", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 120, "prasyarat": []},
+    {"id": 6, "nama": "isi kuesioner evaluasi pembelajaran di portal", "kategori": "ADM", "tenggat_hari": 5, "kepentingan": 1, "manfaat": 1, "durasi_menit": 10, "prasyarat": []},
+    {"id": 7, "nama": "susun slide presentasi kelompok manajemen proyek", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [4]}
+  ]
+}

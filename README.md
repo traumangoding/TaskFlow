@@ -93,3 +93,16 @@ Paket Python murni `scheduler/`, dipakai oleh `POST /schedule` dan nanti oleh `s
 ```bash
 python -m pytest scheduler/tests -q   # contoh hitung tangan + 500 skenario acak
 ```
+
+## Simulasi dan analisis statistik
+
+Skenario asli: `scenarios/s01.json` … (minimal 20; format dan aturan di `scenarios/README.md`). `scenarios/contoh/` hanya untuk menguji skrip.
+
+```bash
+python -m simulation.simulate --cek   # validasi: format, siklus, kebocoran kalimat dari dataset
+python -m simulation.simulate         # -> results/simulasi.csv, results/skenario_ringkasan.csv
+python -m simulation.analisis         # -> results/analisis.csv, analisis.md, grafik_selisih.png
+```
+
+Penjadwal memakai kategori prediksi model (seperti aplikasi). Perpindahan kategori dihitung dengan kategori sebenarnya sebagai hasil utama (G5).
+Uji: Shapiro-Wilk pada selisih → uji t berpasangan atau Wilcoxon, Cohen's d_z, koreksi Holm untuk dua metrik utama (perpindahan kategori, tugas terlambat).

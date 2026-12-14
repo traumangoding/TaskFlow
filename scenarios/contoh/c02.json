@@ -1,0 +1,16 @@
+{
+  "id": "c02",
+  "deskripsi": "CONTOH untuk menguji skrip, bukan data penelitian: proyek pemrograman dan kepanitiaan",
+  "penyusun": "contoh",
+  "kapasitas_harian_menit": 180,
+  "tugas": [
+    {"id": 1, "nama": "rancang skema tabel untuk aplikasi kasir", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": []},
+    {"id": 2, "nama": "implementasi halaman login aplikasi kasir", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 240, "prasyarat": [1]},
+    {"id": 3, "nama": "rapat koordinasi divisi konsumsi dies natalis", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 1, "durasi_menit": 60, "prasyarat": []},
+    {"id": 4, "nama": "telepon vendor katering untuk konfirmasi menu", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 2, "manfaat": 1, "durasi_menit": 20, "prasyarat": [3]},
+    {"id": 5, "nama": "tonton video tutorial react hooks", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 3, "durasi_menit": 45, "prasyarat": []},
+    {"id": 6, "nama": "transfer iuran panitia ke bendahara", "kategori": "ADM", "tenggat_hari": 2, "kepentingan": 2, "manfaat": 1, "durasi_menit": 10, "prasyarat": []},
+    {"id": 7, "nama": "tulis dokumentasi api aplikasi kasir", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [2]},
+    {"id": 8, "nama": "kirim undangan rapat evaluasi ke anggota divisi", "kategori": "KOM", "tenggat_hari": 5, "kepentingan": 1, "manfaat": 1, "durasi_menit": 15, "prasyarat": []}
+  ]
+}

@@ -10,3 +10,4 @@ SQLAlchemy==2.1.10
 PyMySQL==1.2.4
 cryptography==50.0.1
 httpx==0.29.0
+scipy==1.18.1
