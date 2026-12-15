@@ -1,0 +1,18 @@
+{
+  "id": "s12",
+  "id_asal": "s12",
+  "penyusun": "ATW",
+  "deskripsi": "minggu padat lomba JOINTS UGM LingoLens dan kompetisi pemrograman INC, Oktober 2026",
+  "kapasitas_harian_menit": 330,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:106",
+  "tugas": [
+    {"id": 1, "nama": "Desain maskot bunglon LingoLens dan varian warna ekspresi di Figma", "kategori": "PRA", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Rancang layar aplikasi belajar bahasa LingoLens di Magic Patterns dan Figma", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 210, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Kompilasi Team Reference Document (TRD) algoritma multi-bahasa di Overleaf LaTeX", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal pemrograman kompetitif bersama teman tim jelang INC", "kategori": "KOM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Unggah berkas desain LingoLens untuk seleksi JOINTS UGM", "kategori": "ADM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [2], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Ikut babak penyisihan kompetisi pemrograman INC secara daring", "kategori": "PRA", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 3, "durasi_menit": 300, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

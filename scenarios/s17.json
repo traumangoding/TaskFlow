@@ -1,0 +1,17 @@
+{
+  "id": "s17",
+  "id_asal": "s17",
+  "penyusun": "ATW",
+  "deskripsi": "minggu proyek akhir Character Building Agama dan Mini SWOT semester 3, Desember 2026",
+  "kapasitas_harian_menit": 270,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:153",
+  "tugas": [
+    {"id": 1, "nama": "Riset faktor internal dan eksternal untuk analisis SWOT perusahaan Grab dan kampus BINUS", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Susun dokumen proyek Mini SWOT Grab dan analisis strategis BINUS", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Diskusi kelompok penyelarasan bab laporan akhir CB Agama tentang filantropi keagamaan", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Tulis bagian kajian teori pemberdayaan ekonomi dan keterkaitan SDG 1 serta SDG 10", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Rapikan format dan kumpulkan laporan akhir kelompok CB Agama", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 30, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

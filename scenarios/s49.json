@@ -1,0 +1,18 @@
+{
+  "id": "s49",
+  "id_asal": "s07",
+  "penyusun": "MEDT",
+  "deskripsi": "Pertengahan Semester 3 — seleksi pengurus organisasi sosial dan konsep lomba STACK 2026 (November 2026)",
+  "kapasitas_harian_menit": 180,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/MEDT.txt:77",
+  "tugas": [
+    {"id": 1, "nama": "Siapkan bahan dan latihan jawaban untuk wawancara seleksi mentor dan pengurus organisasi", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 2, "nama": "Ikuti sesi wawancara pendaftaran divisi Kesehatan & Lingkungan organisasi mahasiswa", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [1], "perkiraan": ["durasi_menit"]},
+    {"id": 3, "nama": "Diskusi ide aplikasi peminjaman alat warga berbasis QR code untuk kelurahan", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 4, "nama": "Tulis konsep proyek dan abstrak aplikasi inventaris warga untuk lomba STACK 2026", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [3], "perkiraan": ["durasi_menit"]},
+    {"id": 5, "nama": "Siapkan tim dan pendaftaran lomba web development ITechno Cup 2026", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 1, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 6, "nama": "Cuci baju mandiri di laundromat dekat tempat tinggal", "kategori": "ADM", "tenggat_hari": 4, "kepentingan": 1, "manfaat": 1, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["durasi_menit"]}
+  ]
+}

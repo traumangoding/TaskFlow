@@ -1,0 +1,19 @@
+{
+  "id": "s37",
+  "id_asal": "s17",
+  "penyusun": "KH",
+  "deskripsi": "minggu tugas kelompok Computer Networks, Computational Physics, dan seminar blockchain, akhir Oktober 2026 (semester 3)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:191",
+  "tugas": [
+    {"id": 1, "nama": "Diskusi pembagian kerja tugas kelompok Computer Networks bersama teman", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Kerjakan bagian analisis teknis jaringan untuk tugas kelompok", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Tulis bagian laporan kelompok Computer Networks", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Olah data dan perhitungan tugas kelompok Computational Physics", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Tulis laporan hasil perhitungan Computational Physics", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Ikut seminar topik blockchain sebagai peserta", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 1, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 7, "nama": "Unggah laporan kelompok Computer Networks dan Computational Physics", "kategori": "ADM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [3, 5], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

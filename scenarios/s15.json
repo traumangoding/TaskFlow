@@ -1,0 +1,17 @@
+{
+  "id": "s15",
+  "id_asal": "s15",
+  "penyusun": "ATW",
+  "deskripsi": "minggu proyek arsitektur jaringan komputer lantai kampus, November 2026",
+  "kapasitas_harian_menit": 270,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:135",
+  "tugas": [
+    {"id": 1, "nama": "Diskusi pembagian topologi jaringan lantai 4, 5, dan 6 bersama teman kelompok", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Rancang segmentasi VLAN dan diagram topologi extended star untuk tiga lantai", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Susun slide presentasi arsitektur jaringan kampus di Canva", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 2, "durasi_menit": 120, "prasyarat": [2], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan penyampaian materi presentasi jaringan bersama teman kelompok", "kategori": "KOM", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Presentasikan proyek arsitektur jaringan komputer di kelas", "kategori": "KOM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

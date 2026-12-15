@@ -1,0 +1,19 @@
+{
+  "id": "s43",
+  "id_asal": "s01",
+  "penyusun": "MEDT",
+  "deskripsi": "Minggu akhir Semester 1 — pengumpulan rancangan sistem, proposal maggot, dan diagram UML (Desember 2025)",
+  "kapasitas_harian_menit": 180,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/MEDT.txt:1",
+  "tugas": [
+    {"id": 1, "nama": "Wawancara petugas parkir kampus soal kapasitas dan parkir paralel", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 2, "nama": "Susun 5 kebutuhan fungsional dan 2 non-fungsional modul parkir", "kategori": "TUL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["durasi_menit"]},
+    {"id": 3, "nama": "Wawancara staf kebersihan kantin soal sampah makanan", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 4, "nama": "Tulis proposal dan makalah budidaya Black Soldier Fly dari sampah kantin", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [3], "perkiraan": ["durasi_menit"]},
+    {"id": 5, "nama": "Buat diagram Activity dan Use Case alur pesan tiket bioskop", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 6, "nama": "Buat diagram Sequence alur pesan tiket bioskop", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [5], "perkiraan": ["durasi_menit"]},
+    {"id": 7, "nama": "Latihan soal coding struktur data C pakai struct biasa untuk persiapan ujian", "kategori": "BEL", "tenggat_hari": 7, "kepentingan": 2, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["durasi_menit"]}
+  ]
+}

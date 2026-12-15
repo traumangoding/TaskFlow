@@ -1,0 +1,17 @@
+{
+  "id": "s30",
+  "id_asal": "s10",
+  "penyusun": "KH",
+  "deskripsi": "minggu rekrutmen panitia PKM HIMTI dan latihan OOP Java, awal Juli 2026 (libur semester)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:108",
+  "tugas": [
+    {"id": 1, "nama": "Daftar open recruitment panitia PKM HIMTI", "kategori": "ADM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Siapkan jawaban wawancara kepanitiaan PKM HIMTI", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 45, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Ikut sesi wawancara seleksi panitia PKM HIMTI", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 40, "prasyarat": [2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan ngoding konsep Object-Oriented Programming di Java", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 2, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Catat jadwal latihan fisik hybrid dan rencana asupan nutrisi harian", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 1, "manfaat": 1, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

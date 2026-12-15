@@ -1,0 +1,21 @@
+{
+  "id": "s50",
+  "id_asal": "s08",
+  "penyusun": "MEDT",
+  "deskripsi": "Akhir Semester 3 — minggu padat simulasi fisika komputasi, proyek onboarding organisasi, dan materi mentoring (Desember 2026)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/MEDT.txt:89",
+  "tugas": [
+    {"id": 1, "nama": "Simulasi rangkaian penyearah AC ke DC (RLC) untuk daya laptop di antarmuka PPE", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 2, "nama": "Olah data hasil simulasi rangkaian RLC menggunakan Anaconda Python", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [1], "perkiraan": ["durasi_menit"]},
+    {"id": 3, "nama": "Susun laporan analisis simulasi fisika komputasi", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [2], "perkiraan": ["durasi_menit"]},
+    {"id": 4, "nama": "Rapat kelompok onboarding organisasi untuk menyusun proyek mini divisi", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 5, "nama": "Kerjakan bagian proyek mini onboarding organisasi divisi Kesehatan & Lingkungan", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 120, "prasyarat": [4], "perkiraan": ["durasi_menit"]},
+    {"id": 6, "nama": "Analisis pengelolaan sampah pedagang kaki lima di sekitar area kampus", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 7, "nama": "Buat 9 slide materi presentasi perbandingan algoritma Dijkstra dan TSP", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 8, "nama": "Tulis naskah pembuka dan alur penyampaian untuk sesi mentoring algoritma", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [7], "perkiraan": ["durasi_menit"]},
+    {"id": 9, "nama": "Latihan presentasi mandiri agar penyampaian materi mentoring lancar", "kategori": "BEL", "tenggat_hari": 7, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [8], "perkiraan": ["durasi_menit"]}
+  ]
+}

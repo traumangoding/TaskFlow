@@ -1,0 +1,18 @@
+{
+  "id": "s45",
+  "id_asal": "s03",
+  "penyusun": "MEDT",
+  "deskripsi": "Pertengahan Semester 2 — riset lapangan fast-fashion dan ekonomi sirkular (Maret–April 2026)",
+  "kapasitas_harian_menit": 150,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/MEDT.txt:26",
+  "tugas": [
+    {"id": 1, "nama": "Hubungi narasumber organisasi lingkungan dan penjual baju bekas untuk janji wawancara", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 1, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 2, "nama": "Wawancara mahasiswa dan pegawai laundry soal kebiasaan konsumsi pakaian", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["durasi_menit"]},
+    {"id": 3, "nama": "Wawancara narasumber organisasi daur ulang tekstil dan penjual thrift", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["durasi_menit"]},
+    {"id": 4, "nama": "Transkrip dan ringkas hasil wawancara riset kewarganegaraan", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 2, "manfaat": 2, "durasi_menit": 120, "prasyarat": [2, 3], "perkiraan": ["durasi_menit"]},
+    {"id": 5, "nama": "Susun laporan penelitian kualitatif praktik ekonomi sirkular Gen Z", "kategori": "TUL", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [4], "perkiraan": ["durasi_menit"]},
+    {"id": 6, "nama": "Kirim unit IEM yang bermasalah ke tempat servis untuk klaim garansi", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 1, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["durasi_menit"]}
+  ]
+}

@@ -1,0 +1,105 @@
+SKENARIO s01
+Penyusun: MEDT
+Deskripsi: Minggu akhir Semester 1 — pengumpulan rancangan sistem, proposal maggot, dan diagram UML (Desember 2025)
+Kapasitas: 180*
+
+1 | Wawancara petugas parkir kampus soal kapasitas dan parkir paralel | KOM | H+1 | 3 | 2 | 60* | -
+2 | Susun 5 kebutuhan fungsional dan 2 non-fungsional modul parkir | TUL | H+2 | 3 | 3 | 90* | 1
+3 | Wawancara staf kebersihan kantin soal sampah makanan | KOM | H+2 | 3 | 2 | 60* | -
+4 | Tulis proposal dan makalah budidaya Black Soldier Fly dari sampah kantin | TUL | H+4 | 3 | 3 | 180* | 3
+5 | Buat diagram Activity dan Use Case alur pesan tiket bioskop | PRA | H+5 | 3 | 3 | 120* | -
+6 | Buat diagram Sequence alur pesan tiket bioskop | PRA | H+6 | 3 | 3 | 120* | 5
+7 | Latihan soal coding struktur data C pakai struct biasa untuk persiapan ujian | BEL | H+7 | 2 | 3 | 120* | -
+
+SKENARIO s02
+Penyusun: MEDT
+Deskripsi: Awal Semester 2 — perancangan konsep bisnis dan prototipe UI marketplace sewa kostum (Februari–Maret 2026)
+Kapasitas: 180*
+
+1 | Diskusi ide konsep bisnis marketplace sewa kostum peer-to-peer | KOM | H+1 | 2 | 2 | 60* | -
+2 | Susun fitur utama prototipe seperti Virtual Try-On dan Size Prediction | TUL | H+2 | 3 | 2 | 90* | 1
+3 | Desain komponen UI dan Auto Layout di Figma untuk aplikasi sewa kostum | PRA | H+4 | 3 | 3 | 180* | 2
+4 | Buat varian komponen dan overlay scroll interaktif di Figma | PRA | H+5 | 3 | 3 | 120* | 3
+5 | Eksplorasi generasi UI pakai Uizard, Relume, dan v0 untuk referensi tampilan | BEL | H+6 | 1 | 2 | 60* | -
+6 | Bayar uang kuliah lewat transfer m-banking | ADM | H+7 | 3 | 1 | 15* | -
+
+SKENARIO s03
+Penyusun: MEDT
+Deskripsi: Pertengahan Semester 2 — riset lapangan fast-fashion dan ekonomi sirkular (Maret–April 2026)
+Kapasitas: 150*
+
+1 | Hubungi narasumber organisasi lingkungan dan penjual baju bekas untuk janji wawancara | KOM | H+1 | 3 | 1 | 30* | -
+2 | Wawancara mahasiswa dan pegawai laundry soal kebiasaan konsumsi pakaian | KOM | H+3 | 3 | 2 | 90* | 1
+3 | Wawancara narasumber organisasi daur ulang tekstil dan penjual thrift | KOM | H+4 | 3 | 2 | 90* | 1
+4 | Transkrip dan ringkas hasil wawancara riset kewarganegaraan | TUL | H+5 | 2 | 2 | 120* | 2, 3
+5 | Susun laporan penelitian kualitatif praktik ekonomi sirkular Gen Z | TUL | H+7 | 3 | 3 | 180* | 4
+6 | Kirim unit IEM yang bermasalah ke tempat servis untuk klaim garansi | ADM | H+6 | 2 | 1 | 45* | -
+
+SKENARIO s04
+Penyusun: MEDT
+Deskripsi: Akhir Semester 2 — pengerjaan proyek Scientific Computing dan prototipe web e-commerce (Mei–Juni 2026)
+Kapasitas: 240*
+
+1 | Implementasi kode metode Gauss-Seidel dan regresi kuadrat terkecil eksponensial | PRA | H+2 | 3 | 3 | 150* | -
+2 | Implementasi kode metode Newton-Raphson dan integrasi numerik | PRA | H+3 | 3 | 3 | 150* | -
+3 | Tulis laporan teknis hasil komputasi numerik Scientific Computing | TUL | H+4 | 3 | 3 | 180* | 1, 2
+4 | Desain mockup 5 halaman web e-commerce kecantikan di Figma | PRA | H+3 | 3 | 3 | 180* | -
+5 | Coding halaman web dengan filter kategori, validasi form JS, dan akordion FAQ | PRA | H+5 | 3 | 3 | 240* | 4
+6 | Survei lapangan ke toko pakaian bekas di area Alam Sutera untuk data tambahan | KOM | H+4 | 2 | 2 | 90* | -
+7 | Kumpulkan berkas proyek akhir dan laporan ke portal kampus | ADM | H+6 | 3 | 1 | 20* | 3, 5
+
+SKENARIO s05
+Penyusun: MEDT
+Deskripsi: Libur semester dan persiapan kompetisi nasional COMPFEST 18 & MAPID WebGIS (Juli–Agustus 2026)
+Kapasitas: 180*
+
+1 | Lengkapi profil pendaftaran dan verifikasi anggota tim untuk kompetisi COMPFEST 18 | ADM | H+1 | 3 | 1 | 45* | -
+2 | Kumpulkan berkas administrasi pendaftaran kompetisi pemrograman | ADM | H+2 | 3 | 1 | 30* | 1
+3 | Rapat tim pengembangan untuk pembagian tugas solusi geospasial WebGIS | KOM | H+2 | 3 | 2 | 90* | -
+4 | Olah data geospasial dan bangun fitur peta web untuk lomba WebGIS | PRA | H+5 | 3 | 3 | 210* | 3
+5 | Susun dokumen deskripsi solusi proyek WebGIS untuk tahap kurasi | TUL | H+6 | 3 | 2 | 120* | 4
+6 | Belajar dasar simulasi jaringan lewat kelas Cisco Packet Tracer | BEL | H+7 | 2 | 3 | 120* | -
+7 | Isi ulang paket data kuota internet bulanan untuk hotspot laptop | ADM | H+3 | 2 | 1 | 15* | -
+
+SKENARIO s06
+Penyusun: MEDT
+Deskripsi: Awal Semester 3 — pengembangan MVP web deteksi objek untuk lomba JOINTS (September–Oktober 2026)
+Kapasitas: 240*
+
+1 | Rapat tim lomba untuk menentukan alur fitur deteksi objek webcam dan flashcard | KOM | H+1 | 3 | 2 | 60* | -
+2 | Coding modul deteksi objek berbasis webcam untuk aplikasi web MVP | PRA | H+3 | 3 | 3 | 240* | 1
+3 | Coding fitur flashcard kosakata interaktif yang terhubung dengan deteksi objek | PRA | H+4 | 3 | 3 | 180* | 2
+4 | Push kode ke repositori GitHub dan atur deployment aplikasi di Railway | PRA | H+5 | 3 | 3 | 90* | 3
+5 | Kirim pesan eskalasi ke layanan bantuan kampus soal prioritas draf registrasi peminatan | KOM | H+2 | 3 | 1 | 30* | -
+6 | Kerjakan tugas mata kuliah Basic Statistic kelas LM01 | PRA | H+4 | 2 | 2 | 90* | -
+7 | Belanja kebutuhan harian dan pesan isi ulang galon air minum | ADM | H+3 | 1 | 1 | 30* | -
+
+SKENARIO s07
+Penyusun: MEDT
+Deskripsi: Pertengahan Semester 3 — seleksi pengurus organisasi sosial dan konsep lomba STACK 2026 (November 2026)
+Kapasitas: 180*
+
+1 | Siapkan bahan dan latihan jawaban untuk wawancara seleksi mentor dan pengurus organisasi | BEL | H+1 | 3 | 2 | 90* | -
+2 | Ikuti sesi wawancara pendaftaran divisi Kesehatan & Lingkungan organisasi mahasiswa | KOM | H+2 | 3 | 2 | 60* | 1
+3 | Diskusi ide aplikasi peminjaman alat warga berbasis QR code untuk kelurahan | KOM | H+3 | 2 | 2 | 60* | -
+4 | Tulis konsep proyek dan abstrak aplikasi inventaris warga untuk lomba STACK 2026 | TUL | H+5 | 3 | 3 | 150* | 3
+5 | Siapkan tim dan pendaftaran lomba web development ITechno Cup 2026 | ADM | H+6 | 2 | 1 | 45* | -
+6 | Cuci baju mandiri di laundromat dekat tempat tinggal | ADM | H+4 | 1 | 1 | 60* | -
+
+SKENARIO s08
+Penyusun: MEDT
+Deskripsi: Akhir Semester 3 — minggu padat simulasi fisika komputasi, proyek onboarding organisasi, dan materi mentoring (Desember 2026)
+Kapasitas: 240*
+
+1 | Simulasi rangkaian penyearah AC ke DC (RLC) untuk daya laptop di antarmuka PPE | PRA | H+2 | 3 | 3 | 120* | -
+2 | Olah data hasil simulasi rangkaian RLC menggunakan Anaconda Python | PRA | H+3 | 3 | 3 | 150* | 1
+3 | Susun laporan analisis simulasi fisika komputasi | TUL | H+4 | 3 | 3 | 120* | 2
+4 | Rapat kelompok onboarding organisasi untuk menyusun proyek mini divisi | KOM | H+2 | 3 | 2 | 90* | -
+5 | Kerjakan bagian proyek mini onboarding organisasi divisi Kesehatan & Lingkungan | PRA | H+4 | 3 | 2 | 120* | 4
+6 | Analisis pengelolaan sampah pedagang kaki lima di sekitar area kampus | TUL | H+5 | 2 | 2 | 90* | -
+7 | Buat 9 slide materi presentasi perbandingan algoritma Dijkstra dan TSP | TUL | H+5 | 3 | 3 | 150* | -
+8 | Tulis naskah pembuka dan alur penyampaian untuk sesi mentoring algoritma | TUL | H+6 | 2 | 2 | 60* | 7
+9 | Latihan presentasi mandiri agar penyampaian materi mentoring lancar | BEL | H+7 | 2 | 2 | 60* | 8
+
+* Jumlah skenario yang berhasil disusun: 8 skenario (s01 sampai s08). Seluruh daftar aktivitas diambil dari riwayat proyek kuliah, organisasi, kompetisi, dan rutinitas nyata kamu tanpa menambahkan tugas fiktif.
+* Skenario dengan perkiraan (*) terbanyak: s08 (memiliki 10 tanda perkiraan `*`: kapasitas harian serta durasi seluruh 9 tugas di dalamnya, karena dalam percakapan sebelumnya kamu menyebutkan daftar kegiatannya secara kualitatif tanpa mencatat durasi menit spesifik).

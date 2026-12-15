@@ -1,0 +1,18 @@
+{
+  "id": "s35",
+  "id_asal": "s15",
+  "penyusun": "KH",
+  "deskripsi": "minggu kuis Database Systems dan hitungan subnetting Computer Networks, akhir September 2026 (semester 3)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:166",
+  "tugas": [
+    {"id": 1, "nama": "Latihan query SQL (DDL, DML, JOIN, UNION, VIEW) di XAMPP MySQL", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Pelajari materi aljabar relasional dan REGEXP untuk persiapan kuis", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Ikut kuis mata kuliah Database Systems", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [1, 2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Kerjakan hitungan subnetting FLSM dan VLSM untuk tugas jaringan", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Diskusi pengecekan hasil hitungan subnetting bersama teman sekelas", "kategori": "KOM", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Unggah lembar jawaban hitungan subnetting ke LMS", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [4, 5], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

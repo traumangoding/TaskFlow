@@ -1,0 +1,18 @@
+{
+  "id": "s03",
+  "id_asal": "s03",
+  "penyusun": "ATW",
+  "deskripsi": "minggu persiapan UAS semester 1 dan administrasi awal tahun, Januari 2026",
+  "kapasitas_harian_menit": 270,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:20",
+  "tugas": [
+    {"id": 1, "nama": "Bayar tagihan apartemen periode Januari", "kategori": "ADM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Susun rangkuman rumus relasi, graf, tree, dan automata Matematika Diskrit", "kategori": "TUL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Latihan soal kuis UAS Matematika Diskrit", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [2], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal koding C rekursi, sorting struct, dan binary search", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Latihan soal file processing baca file angka.txt dengan C standar", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Latihan soal Statistika Dasar dan hitung deviasi populasi", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 105, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

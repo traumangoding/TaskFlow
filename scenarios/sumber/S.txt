@@ -1,0 +1,19 @@
+Berdasarkan riwayat percakapan dan catatan yang tersimpan pada sistem saat ini, tugas-tugas nyata yang tercatat belum cukup banyak dan belum memiliki rincian jadwal/tenggat yang lengkap untuk membentuk 20–30 skenario mingguan (masing-masing berisi 5–10 tugas bersamaan) tanpa mengarang tugas baru. Oleh karena itu, sesuai aturan agar tidak menambal dengan tugas karangan, skenario yang dapat disusun hanya **1 skenario** (`s01`) dari potongan tugas nyata yang tercatat.
+
+SKENARIO s01
+Penyusun: S
+Deskripsi: periode pengerjaan proyek mata kuliah AI, teori graf, dan persiapan acara organisasi KMBD (waktu spesifik tidak tercatat)
+Kapasitas: 180*
+
+1 | diskusi proyek AI kelompok bersama teman | KOM | H+3* | 3* | 3* | 60* | -
+2 | susun materi presentasi proyek AI | TUL | H+5* | 3* | 3* | 120* | 1
+3 | kerjakan tugas teori graf | PRA | H+4* | 3* | 3* | 100* | -
+4 | rancang konsep acara dan maskot organisasi | TUL | H+4* | 2* | 2* | 90* | -
+5 | buat materi promosi acara organisasi | PRA | H+6* | 2* | 2* | 110* | 4
+
+Ringkasan:
+
+* Jumlah skenario yang berhasil disusun: **1** (`s01`).
+* Skenario yang tugasnya paling banyak berupa perkiraan (`*`): **`s01`** (seluruh nilai durasi, kepentingan, manfaat belajar, tenggat, dan kapasitas harian pada skenario ini merupakan perkiraan karena detail jadwal/bobot eksplisit tidak tercatat).
+
+

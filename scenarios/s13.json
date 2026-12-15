@@ -1,0 +1,18 @@
+{
+  "id": "s13",
+  "id_asal": "s13",
+  "penyusun": "ATW",
+  "deskripsi": "minggu quest rekrutmen aktivis BNCC dan pendaftaran TFISC, Oktober 2026",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:116",
+  "tugas": [
+    {"id": 1, "nama": "Riset daftar perusahaan untuk sponsorship sebagai quest onboarding BNCC", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Susun ide konten pengenalan divisi dan konsep video pendek BNCC", "kategori": "TUL", "tenggat_hari": 2, "kepentingan": 2, "manfaat": 2, "durasi_menit": 75, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Kerjakan quest perencanaan proyek UI/UX LnT untuk divisi RnD BNCC", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Sesuaikan CV dan tulis motivation letter pendaftaran aktivis TFISC", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Isi formulir pendaftaran aktivis TFISC dengan pilihan divisi Health and Environment", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 25, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Kumpulkan seluruh berkas quest kandidat aktivis BNCC", "kategori": "ADM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [1, 2, 3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "s11",
+  "id_asal": "s11",
+  "penyusun": "ATW",
+  "deskripsi": "minggu pengerjaan web RangkulMap untuk lomba ITechnoCup, September 2026",
+  "kapasitas_harian_menit": 300,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:96",
+  "tugas": [
+    {"id": 1, "nama": "Generate layout awal antarmuka RangkulMap menggunakan Magic Patterns", "kategori": "PRA", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Rapikan komponen frontend RangkulMap dan integrasi peta interaktif", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Bangun API backend Express dan koneksi database MongoDB untuk RangkulMap", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 240, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Integrasikan fitur real-time Socket.io dan unggah gambar Cloudinary", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Uji coba alur aplikasi RangkulMap bersama teman tim sebelum submisi", "kategori": "KOM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [2, 4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Kumpulkan link repositori dan demo web RangkulMap untuk ITechnoCup", "kategori": "ADM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [5], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "s28",
+  "id_asal": "s08",
+  "penyusun": "KH",
+  "deskripsi": "minggu pengerjaan laporan studi kasus Scientific Computing, Juni 2026 (semester 2)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:84",
+  "tugas": [
+    {"id": 1, "nama": "Olah data produksi tas gudang dengan regresi eksponensial", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Hitung aproksimasi deret Taylor dan akar metode Newton-Raphson", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Hitung integral numerik menggunakan metode Simpson 1/3", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Tulis laporan analisis studi kasus Scientific Computing", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [1, 2, 3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Unggah laporan studi kasus Scientific Computing ke LMS", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Latihan soal persiapan ujian Scientific Computing", "kategori": "BEL", "tenggat_hari": 7, "kepentingan": 2, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "s04",
+  "id_asal": "s04",
+  "penyusun": "ATW",
+  "deskripsi": "minggu transisi semester 2 dan penyelesaian modul beasiswa coding, Februari 2026",
+  "kapasitas_harian_menit": 210,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:30",
+  "tugas": [
+    {"id": 1, "nama": "Cek rekap nilai dan total SKS semester 1 serta KRS semester 2", "kategori": "ADM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 1, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Selesaikan modul kelas Belajar Dasar AI di platform beasiswa", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 2, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Kerjakan latihan pemrograman dasar Kotlin untuk modul beasiswa", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 3, "durasi_menit": 150, "prasyarat": [2], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Buat proyek aplikasi Android sederhana untuk submission kelas pemula", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 240, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Kumpulkan proyek akhir kelas Android pemula sebelum tenggat", "kategori": "ADM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

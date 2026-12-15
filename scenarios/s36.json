@@ -1,0 +1,19 @@
+{
+  "id": "s36",
+  "id_asal": "s16",
+  "penyusun": "KH",
+  "deskripsi": "minggu pendaftaran lomba ICPC dan persiapan UTS Semester 3, Oktober 2026 (semester 3)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:178",
+  "tugas": [
+    {"id": 1, "nama": "Lengkapi administrasi pendaftaran tim lomba ICPC", "kategori": "ADM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 1, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Latihan soal dynamic programming dan greedy algorithm untuk ICPC dan UTS", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Pelajari First-Order Logic dan resolusi CNF untuk UTS Artificial Intelligence", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal recurrence relations dan Master Method untuk UTS ADA", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Pelajari protokol routing dan transport layer untuk UTS Computer Networks", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Cek jadwal ujian dan tata tertib UTS di portal akademik", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 1, "durasi_menit": 15, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 7, "nama": "Latihan soal query SQL dan relasional aljabar untuk UTS Database", "kategori": "BEL", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

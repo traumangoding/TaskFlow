@@ -1,0 +1,192 @@
+SKENARIO s01
+Penyusun: ATW
+Deskripsi: minggu persiapan bootcamp dan kuliah awal semester 1, Oktober 2025
+Kapasitas: 180*
+1 | Ikut sesi bootcamp dasar Algorithm and Programming | BEL | H+2* | 3* | 3* | 120* | -
+2 | Latihan soal dasar pemrograman C dengan stdio.h | BEL | H+3* | 3* | 3* | 90* | 1
+3 | Ikut sesi materi Discrete Mathematics dan Linear Algebra | BEL | H+4* | 2* | 3* | 120* | -
+4 | Latihan soal vektor dan matriks untuk kuis Aljabar Linier | BEL | H+5* | 3* | 3* | 90* | 3
+5 | Kerjakan tugas GSLC mata kuliah semester 1 di BINUSMAYA | PRA | H+6* | 2* | 2* | 75* | -
+6 | Unggah berkas submisi tugas kuliah ke portal BINUSMAYA | ADM | H+6* | 3* | 1* | 15* | 5
+SKENARIO s02
+Penyusun: ATW
+Deskripsi: minggu proyek sustainability dan survei semester 1, Desember 2025
+Kapasitas: 210*
+1 | Diskusi kelompok pembagian tugas proyek sustainability SDG 13 | KOM | H+1* | 2* | 2* | 45* | -
+2 | Susun rancangan survei user requirements untuk Binus Smart Lift Queue | TUL | H+3* | 3* | 3* | 90* | -
+3 | Ikut kegiatan penanaman 18 pohon untuk proyek kampus SDG 13 | PRA | H+4* | 3* | 2* | 180* | 1
+4 | Tulis laporan dokumentasi kegiatan proyek sustainability kelompok | TUL | H+6* | 3* | 2* | 120* | 3
+5 | Unggah laporan akhir proyek sustainability ke BINUSMAYA | ADM | H+7* | 3* | 1* | 15* | 4
+SKENARIO s03
+Penyusun: ATW
+Deskripsi: minggu persiapan UAS semester 1 dan administrasi awal tahun, Januari 2026
+Kapasitas: 270*
+1 | Bayar tagihan apartemen periode Januari | ADM | H+1 | 3* | 1* | 15* | -
+2 | Susun rangkuman rumus relasi, graf, tree, dan automata Matematika Diskrit | TUL | H+2* | 3* | 3* | 120* | -
+3 | Latihan soal kuis UAS Matematika Diskrit | BEL | H+3* | 3* | 3* | 120* | 2
+4 | Latihan soal koding C rekursi, sorting struct, dan binary search | BEL | H+4* | 3* | 3* | 150* | -
+5 | Latihan soal file processing baca file angka.txt dengan C standar | BEL | H+5* | 3* | 3* | 90* | 4
+6 | Latihan soal Statistika Dasar dan hitung deviasi populasi | BEL | H+6* | 3* | 3* | 105* | -
+SKENARIO s04
+Penyusun: ATW
+Deskripsi: minggu transisi semester 2 dan penyelesaian modul beasiswa coding, Februari 2026
+Kapasitas: 210*
+1 | Cek rekap nilai dan total SKS semester 1 serta KRS semester 2 | ADM | H+1* | 3* | 1* | 30* | -
+2 | Selesaikan modul kelas Belajar Dasar AI di platform beasiswa | BEL | H+3* | 2* | 3* | 120* | -
+3 | Kerjakan latihan pemrograman dasar Kotlin untuk modul beasiswa | PRA | H+4* | 2* | 3* | 150* | 2
+4 | Buat proyek aplikasi Android sederhana untuk submission kelas pemula | PRA | H+6* | 3* | 3* | 240* | 3
+5 | Kumpulkan proyek akhir kelas Android pemula sebelum tenggat | ADM | H+7 | 3* | 1* | 20* | 4
+SKENARIO s05
+Penyusun: ATW
+Deskripsi: minggu awal proyek HCI dan Character Building semester 2, Maret 2026
+Kapasitas: 240*
+1 | Diskusi kelompok penentuan topik proyek Character Building Pancasila | KOM | H+1* | 2* | 2* | 60* | -
+2 | Tulis proposal proyek Pancasila strategi reduksi sisa konsumsi | TUL | H+3* | 3* | 3* | 120* | 1
+3 | Rancang prototipe antarmuka kolaborasi kelompok multi-device di Figma | PRA | H+4* | 3* | 3* | 180* | -
+4 | Buat storyboard 6 panel masalah pembagian kerja kelompok di Canva | PRA | H+5* | 2* | 2* | 90* | 3
+5 | Susun draf rencana bisnis transportasi berbagi tumpangan City Cross | TUL | H+6* | 3* | 3* | 120* | -
+6 | Buat kuesioner survei validasi pengguna layanan City Cross | TUL | H+7* | 2* | 2* | 60* | 5
+SKENARIO s06
+Penyusun: ATW
+Deskripsi: minggu pengembangan prototipe City Cross dan persiapan kuis Struktur Data, Maret 2026
+Kapasitas: 240*
+1 | Desain tampilan prototipe aplikasi web City Cross di Figma | PRA | H+2* | 3* | 3* | 180* | -
+2 | Sebar dan rekap hasil survei kebutuhan pengguna City Cross | PRA | H+3* | 2* | 2* | 60* | -
+3 | Susun cheat sheet materi Double Linked List dan Binary Search Tree | TUL | H+4* | 3* | 3* | 120* | -
+4 | Latihan soal konversi ekspresi aritmatika dan Hashing Struktur Data | BEL | H+5* | 3* | 3* | 120* | 3
+5 | Latihan soal metode numerik Root Finding dan Gauss-Seidel | BEL | H+6* | 3* | 3* | 105* | -
+SKENARIO s07
+Penyusun: ATW
+Deskripsi: minggu proyek C HoloKron dan kegiatan pengabdian masyarakat, April 2026
+Kapasitas: 270*
+1 | Implementasi struktur data Linked List dan Hash Table untuk game HoloKron dalam C | PRA | H+2* | 3* | 3* | 210* | -
+2 | Perbaiki alur menu utama login, register, leaderboard, how to play, dan exit di HoloKron | PRA | H+3* | 3* | 3* | 120* | 1
+3 | Koordinasi dengan teman dan panitia untuk acara buka puasa bersama pengabdian masyarakat | KOM | H+4* | 2* | 2* | 45* | -
+4 | Ikut kegiatan sosial pengabdian masyarakat di yayasan bersama komunitas | PRA | H+5* | 3* | 2* | 240* | 3
+5 | Tulis laporan kegiatan wawancara dan pengabdian masyarakat komunitas | TUL | H+7* | 3* | 2* | 120* | 4
+SKENARIO s08
+Penyusun: ATW
+Deskripsi: minggu evaluasi usability BINUSMAYA dan proyek website HCI, Mei 2026
+Kapasitas: 270*
+1 | Susun instrumen survei Likert dan daftar pertanyaan wawancara usability BINUSMAYA | TUL | H+1* | 3* | 3* | 75* | -
+2 | Lakukan wawancara evaluasi usability portal BINUSMAYA dengan 4 teman mahasiswa | KOM | H+3* | 3* | 3* | 120* | 1
+3 | Olah data hasil survei Likert dan temuan wawancara kendala navigasi BINUSMAYA | PRA | H+4* | 3* | 3* | 90* | 2
+4 | Kumpulkan referensi aset karakter dan desain halaman website Clash of BaNG di Figma | PRA | H+5* | 3* | 3* | 150* | -
+5 | Coding 5 halaman website responsif Clash of BaNG dengan HTML, CSS, dan JavaScript | PRA | H+7* | 3* | 3* | 240* | 4
+6 | Konsultasi progres laporan penelitian proyek Civic Education dengan dosen | KOM | H+7* | 2* | 2* | 30* | -
+SKENARIO s09
+Penyusun: ATW
+Deskripsi: minggu UAS semester 2, artikel ilmiah proyek, dan pendaftaran asisten, Juni 2026
+Kapasitas: 300*
+1 | Tulis artikel ilmiah sebagai laporan akhir proyek Character Building | TUL | H+2* | 3* | 3* | 180* | -
+2 | Rekam dan edit video presentasi akhir proyek Character Building | PRA | H+3* | 3* | 2* | 120* | 1
+3 | Latihan soal integral Kalkulus dan regresi linear Scientific Computing untuk UAS | BEL | H+4* | 3* | 3* | 150* | -
+4 | Rapikan CV dan berkas pendaftaran seleksi asisten laboratorium | ADM | H+5* | 2* | 2* | 60* | -
+5 | Kirim berkas lamaran seleksi asisten laboratorium dan mentor beasiswa | ADM | H+6* | 3* | 1* | 20* | 4
+SKENARIO s10
+Penyusun: ATW
+Deskripsi: minggu lomba UI/UX TechFest HIMTI BINUS, Juli 2026
+Kapasitas: 270*
+1 | Riset kebutuhan pengguna lansia dan fitur utama aplikasi ElderCare+ | BEL | H+1* | 3* | 3* | 90* | -
+2 | Diskusi pembagian alur layar prototipe ElderCare+ bersama teman tim lomba | KOM | H+2* | 3* | 2* | 60* | 1
+3 | Buat wireframe dan desain antarmuka aplikasi ElderCare+ di Figma | PRA | H+4* | 3* | 3* | 240* | 2
+4 | Pasang interaksi komponen dan prototipe klik-alur ElderCare+ di Figma | PRA | H+5* | 3* | 3* | 150* | 3
+5 | Susun slide pitch deck presentasi lomba UI/UX ElderCare+ | TUL | H+6* | 3* | 3* | 120* | 4
+6 | Unggah berkas submisi prototipe dan deck lomba TechFest HIMTI | ADM | H+7* | 3* | 1* | 20* | 5
+SKENARIO s11
+Penyusun: ATW
+Deskripsi: minggu pengerjaan web RangkulMap untuk lomba ITechnoCup, September 2026
+Kapasitas: 300*
+1 | Generate layout awal antarmuka RangkulMap menggunakan Magic Patterns | PRA | H+1* | 3* | 3* | 90* | -
+2 | Rapikan komponen frontend RangkulMap dan integrasi peta interaktif | PRA | H+3* | 3* | 3* | 180* | 1
+3 | Bangun API backend Express dan koneksi database MongoDB untuk RangkulMap | PRA | H+4* | 3* | 3* | 240* | -
+4 | Integrasikan fitur real-time Socket.io dan unggah gambar Cloudinary | PRA | H+5* | 3* | 3* | 180* | 3
+5 | Uji coba alur aplikasi RangkulMap bersama teman tim sebelum submisi | KOM | H+6* | 3* | 2* | 60* | 2,4
+6 | Kumpulkan link repositori dan demo web RangkulMap untuk ITechnoCup | ADM | H+7* | 3* | 1* | 20* | 5
+SKENARIO s12
+Penyusun: ATW
+Deskripsi: minggu padat lomba JOINTS UGM LingoLens dan kompetisi pemrograman INC, Oktober 2026
+Kapasitas: 330*
+1 | Desain maskot bunglon LingoLens dan varian warna ekspresi di Figma | PRA | H+1* | 3* | 3* | 150* | -
+2 | Rancang layar aplikasi belajar bahasa LingoLens di Magic Patterns dan Figma | PRA | H+3* | 3* | 3* | 210* | 1
+3 | Kompilasi Team Reference Document (TRD) algoritma multi-bahasa di Overleaf LaTeX | TUL | H+4* | 3* | 3* | 180* | -
+4 | Latihan soal pemrograman kompetitif bersama teman tim jelang INC | KOM | H+5* | 3* | 3* | 180* | 3
+5 | Unggah berkas desain LingoLens untuk seleksi JOINTS UGM | ADM | H+5* | 3* | 1* | 20* | 2
+6 | Ikut babak penyisihan kompetisi pemrograman INC secara daring | PRA | H+7* | 3* | 3* | 300* | 4
+SKENARIO s13
+Penyusun: ATW
+Deskripsi: minggu quest rekrutmen aktivis BNCC dan pendaftaran TFISC, Oktober 2026
+Kapasitas: 240*
+1 | Riset daftar perusahaan untuk sponsorship sebagai quest onboarding BNCC | BEL | H+1* | 2* | 2* | 90* | -
+2 | Susun ide konten pengenalan divisi dan konsep video pendek BNCC | TUL | H+2* | 2* | 2* | 75* | -
+3 | Kerjakan quest perencanaan proyek UI/UX LnT untuk divisi RnD BNCC | PRA | H+4* | 3* | 3* | 150* | -
+4 | Sesuaikan CV dan tulis motivation letter pendaftaran aktivis TFISC | TUL | H+5* | 3* | 2* | 90* | -
+5 | Isi formulir pendaftaran aktivis TFISC dengan pilihan divisi Health and Environment | ADM | H+6* | 3* | 1* | 25* | 4
+6 | Kumpulkan seluruh berkas quest kandidat aktivis BNCC | ADM | H+7* | 3* | 1* | 20* | 1,2,3
+SKENARIO s14
+Penyusun: ATW
+Deskripsi: minggu perencanaan proyek TaskFlow AI dan tugas kuliah semester 3, Oktober 2026
+Kapasitas: 240*
+1 | Diskusi kelompok pembagian bab proposal PKM-AI TaskFlow AI | KOM | H+1* | 3* | 2* | 60* | -
+2 | Tulis dokumen rencana pengerjaan dan kerangka fitur TaskFlow AI | TUL | H+3* | 3* | 3* | 120* | 1
+3 | Kerjakan tugas latihan pemrograman berorientasi objek Java 17 di Eclipse | PRA | H+4* | 3* | 3* | 120* | -
+4 | Latihan soal normalisasi database dan query SQL untuk kuis Basis Data | BEL | H+5* | 3* | 3* | 90* | -
+5 | Kumpulkan tugas Java OOP dan rancangan awal TaskFlow AI | ADM | H+6* | 3* | 1* | 20* | 2,3
+SKENARIO s15
+Penyusun: ATW
+Deskripsi: minggu proyek arsitektur jaringan komputer lantai kampus, November 2026
+Kapasitas: 270*
+1 | Diskusi pembagian topologi jaringan lantai 4, 5, dan 6 bersama teman kelompok | KOM | H+1* | 3* | 2* | 60* | -
+2 | Rancang segmentasi VLAN dan diagram topologi extended star untuk tiga lantai | PRA | H+3* | 3* | 3* | 180* | 1
+3 | Susun slide presentasi arsitektur jaringan kampus di Canva | TUL | H+5* | 3* | 2* | 120* | 2
+4 | Latihan penyampaian materi presentasi jaringan bersama teman kelompok | KOM | H+6* | 2* | 2* | 60* | 3
+5 | Presentasikan proyek arsitektur jaringan komputer di kelas | KOM | H+7* | 3* | 3* | 90* | 4
+SKENARIO s16
+Penyusun: ATW
+Deskripsi: minggu persiapan wawancara aktivis TFISC dan mentor beasiswa SASC, November 2026
+Kapasitas: 210*
+1 | Pelajari program kerja divisi CP Health and Environment dan CP Education TFISC | BEL | H+2* | 3* | 2* | 60* | -
+2 | Susun poin jawaban wawancara seleksi aktivis TFISC dan komitmen waktu | TUL | H+3* | 3* | 2* | 75* | 1
+3 | Siapkan poin motivasi dan strategi pendampingan belajar untuk wawancara Mentor Beasiswa SASC | TUL | H+4* | 3* | 2* | 60* | -
+4 | Ikut sesi wawancara seleksi calon aktivis TFISC | KOM | H+5* | 3* | 2* | 45* | 2
+5 | Ikut sesi wawancara seleksi program Mentor Beasiswa SASC | KOM | H+6* | 3* | 2* | 45* | 3
+SKENARIO s17
+Penyusun: ATW
+Deskripsi: minggu proyek akhir Character Building Agama dan Mini SWOT semester 3, Desember 2026
+Kapasitas: 270*
+1 | Riset faktor internal dan eksternal untuk analisis SWOT perusahaan Grab dan kampus BINUS | BEL | H+1* | 3* | 3* | 90* | -
+2 | Susun dokumen proyek Mini SWOT Grab dan analisis strategis BINUS | TUL | H+3* | 3* | 3* | 150* | 1
+3 | Diskusi kelompok penyelarasan bab laporan akhir CB Agama tentang filantropi keagamaan | KOM | H+4* | 3* | 2* | 60* | -
+4 | Tulis bagian kajian teori pemberdayaan ekonomi dan keterkaitan SDG 1 serta SDG 10 | TUL | H+5* | 3* | 3* | 150* | 3
+5 | Rapikan format dan kumpulkan laporan akhir kelompok CB Agama | ADM | H+6* | 3* | 1* | 30* | 4
+SKENARIO s18
+Penyusun: ATW
+Deskripsi: minggu persiapan ujian Analisis Algoritma dan pembuatan slide graf, Desember 2026
+Kapasitas: 270*
+1 | Susun cheat sheet Analisis Algoritma materi Divide and Conquer, Amortized, dan Greedy | TUL | H+2* | 3* | 3* | 150* | -
+2 | Latihan soal analisis kompleksitas algoritma acak dan rekurensi | BEL | H+3* | 3* | 3* | 120* | 1
+3 | Buat diagram visual algoritma Dijkstra dan Traveling Salesperson Problem untuk slide | PRA | H+4* | 3* | 3* | 120* | -
+4 | Susun materi pengantar NP-completeness dan algoritma Christofides di slide presentasi | TUL | H+5* | 3* | 3* | 105* | 3
+5 | Desain prototipe website mini-project semester 3 di Figma | PRA | H+7* | 3* | 3* | 180* | -
+SKENARIO s19
+Penyusun: ATW
+Deskripsi: minggu padat BNCC EEO Rolling Week dan kepanitiaan seminar Agentic AI, Desember 2026
+Kapasitas: 300*
+1 | Diskusi kelompok EEO Rolling Week untuk konsep acara, rundown, dan pembagian tugas | KOM | H+1* | 3* | 2* | 90* | -
+2 | Susun berkas presentasi konsep acara EEO Rolling Week BNCC | TUL | H+3 | 3* | 2* | 120* | 1
+3 | Unggah file presentasi EEO Rolling Week sebelum tenggat Kamis malam | ADM | H+3 | 3* | 1* | 15* | 2
+4 | Cek pengumuman jadwal presentasi di grup aktivis BNCC Jumat pagi | ADM | H+4 | 2* | 1* | 10* | 3
+5 | Presentasi kelompok EEO Rolling Week di sesi evaluasi akhir pekan | KOM | H+5 | 3* | 3* | 90* | 4
+6 | Buat Event Card bersama kelompok dan latihan membawakan acara sebagai MC BNCConnect | PRA | H+6* | 2* | 2* | 90* | -
+7 | Kumpulkan link Google Drive dan SPK format PDF EEO Rolling Week via Google Forms | ADM | H+6 | 3* | 1* | 20* | 5
+SKENARIO s20
+Penyusun: ATW
+Deskripsi: minggu divisi Media Partner seminar Agentic AI dan penyelesaian PKM-AI TaskFlow AI, Desember 2026
+Kapasitas: 240*
+1 | Hubungi calon media partner untuk publikasi seminar Agentic AI BNCC | KOM | H+2* | 3* | 2* | 90* | -
+2 | Pantau konfirmasi kerja sama dan jadwal unggah poster media partner seminar | KOM | H+4* | 2* | 2* | 45* | 1
+3 | Finalisasi dokumen rencana pengerjaan dan draf PKM-AI TaskFlow AI kelompok | TUL | H+5* | 3* | 3* | 150* | -
+4 | Simpan cadangan file PDF rencana pengerjaan TaskFlow AI sebelum terhapus otomatis | ADM | H+5 | 3* | 1* | 15* | 3
+5 | Kumpulkan berkas akhir PKM-AI TaskFlow AI ke sistem pengumpulan | ADM | H+6* | 3* | 1* | 20* | 4
+ * Jumlah skenario yang berhasil disusun: 20 skenario (s01 hingga s20), seluruhnya disusun dari tugas nyata perkuliahan, proyek, lomba, dan organisasi sepanjang semester 1 hingga semester 3.
+ * Skenario yang tugasnya paling banyak berupa perkiraan (*): s01, s05, s08, s10, s11, s12, dan s13 (masing-masing memiliki 6 tugas yang seluruh nilai tenggat relatif H+, kepentingan, manfaat belajar, dan durasinya berupa perkiraan—total 24 kolom * per skenario, karena riwayat percakapan mencatat daftar tugasnya tanpa tanggal tenggat harian spesifik seperti yang tercatat pada s19, s03, s04, atau s20).

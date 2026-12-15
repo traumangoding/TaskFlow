@@ -1,0 +1,18 @@
+{
+  "id": "s22",
+  "id_asal": "s02",
+  "penyusun": "KH",
+  "deskripsi": "minggu pengerjaan tugas reverse-engineering Systems Analysis and Design, akhir November 2025 (semester 1)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:14",
+  "tugas": [
+    {"id": 1, "nama": "Analisis alur pemesanan aplikasi belanja dan pesan-antar makanan", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 3, "durasi_menit": 75, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Diskusi pembagian diagram dan laporan SAD bersama teman kelompok", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Gambar Use Case dan Activity Diagram alur sistem", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1, 2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Gambar Class dan Sequence Diagram alur transaksi", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [2, 3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Tulis laporan analisis dan perancangan sistem", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [3, 4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Unggah laporan dan berkas diagram SAD ke portal kuliah", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [5], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

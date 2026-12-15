@@ -1,0 +1,18 @@
+{
+  "id": "s40",
+  "id_asal": "s20",
+  "penyusun": "KH",
+  "deskripsi": "minggu penyusunan dan pengiriman proposal serta surat resmi PKM sebagai Ketua Program Kerja, awal Desember 2026 (semester 3)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:232",
+  "tugas": [
+    {"id": 1, "nama": "Rapat koordinasi konsep kegiatan PKM bersama teman panitia", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Tulis draf proposal kegiatan pengabdian kepada masyarakat", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Tulis draf surat resmi permohonan izin dan kerja sama ke pihak sekolah", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Revisi proposal dan surat resmi setelah pengecekan bersama panitia", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 75, "prasyarat": [2, 3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Kirim surat resmi dan proposal kegiatan PKM ke pihak sekolah", "kategori": "KOM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 2, "durasi_menit": 30, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Tulis slide presentasi rencana kegiatan PKM untuk briefing", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

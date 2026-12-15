@@ -1,0 +1,17 @@
+{
+  "id": "s02",
+  "id_asal": "s02",
+  "penyusun": "ATW",
+  "deskripsi": "minggu proyek sustainability dan survei semester 1, Desember 2025",
+  "kapasitas_harian_menit": 210,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:11",
+  "tugas": [
+    {"id": 1, "nama": "Diskusi kelompok pembagian tugas proyek sustainability SDG 13", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Susun rancangan survei user requirements untuk Binus Smart Lift Queue", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Ikut kegiatan penanaman 18 pohon untuk proyek kampus SDG 13", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 180, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Tulis laporan dokumentasi kegiatan proyek sustainability kelompok", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 2, "durasi_menit": 120, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Unggah laporan akhir proyek sustainability ke BINUSMAYA", "kategori": "ADM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

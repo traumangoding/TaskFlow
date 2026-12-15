@@ -1,0 +1,258 @@
+
+SKENARIO s01
+Penyusun: KH
+Deskripsi: minggu wawancara panitia HIMTI dan tugas coding C, November 2025 (semester 1)
+Kapasitas:
+
+1 | Siapkan jawaban wawancara panitia HIMTI divisi Care dan Design | BEL | H+1 | 3* | 2* | 60* | -
+2 | Ikut sesi wawancara seleksi panitia HIMTI | KOM | H+2 | 3* | 2* | 45* | 1
+3 | Latihan soal Algoritma dan Pemrograman bahasa C | BEL | H+3 | 2* | 3* | 90* | -
+4 | Coding program C latihan file processing dan sorting | PRA | H+5 | 3* | 3* | 120* | 3
+5 | Kumpulkan tugas coding Algoritma dan Pemrograman ke LMS | ADM | H+5 | 3* | 1* | 15* | 4
+6 | Tonton video tutorial materi limit Kalkulus | BEL | H+6 | 2* | 2* | 60* | -
+
+SKENARIO s02
+Penyusun: KH
+Deskripsi: minggu pengerjaan tugas reverse-engineering Systems Analysis and Design, akhir November 2025 (semester 1)
+Kapasitas:
+
+1 | Analisis alur pemesanan aplikasi belanja dan pesan-antar makanan | BEL | H+1 | 2* | 3* | 75* | -
+2 | Diskusi pembagian diagram dan laporan SAD bersama teman kelompok | KOM | H+2 | 2* | 2* | 45* | 1
+3 | Gambar Use Case dan Activity Diagram alur sistem | PRA | H+4 | 3* | 3* | 120* | 1,2
+4 | Gambar Class dan Sequence Diagram alur transaksi | PRA | H+5 | 3* | 3* | 120* | 2,3
+5 | Tulis laporan analisis dan perancangan sistem | TUL | H+6 | 3* | 3* | 150* | 3,4
+6 | Unggah laporan dan berkas diagram SAD ke portal kuliah | ADM | H+6 | 3* | 1* | 15* | 5
+
+SKENARIO s03
+Penyusun: KH
+Deskripsi: minggu kegiatan PKM penanaman pohon dan pengerjaan AOL bahasa C, Desember 2025 (semester 1)
+Kapasitas:
+
+1 | Koordinasi teknis kegiatan tanam pohon bersama teman panitia | KOM | H+1 | 2* | 2* | 45* | -
+2 | Ikut kegiatan lapangan penanaman pohon mangga di lokasi mitra | PRA | H+2 | 3* | 2* | 180* | 1
+3 | Tulis ringkasan dan dokumentasi kegiatan PKM lingkungan | TUL | H+4 | 2* | 2* | 60* | 2
+4 | Coding proyek AOL Algoritma dan Pemrograman bahasa C | PRA | H+6 | 3* | 3* | 180* | -
+5 | Unggah kode sumber dan laporan AOL bahasa C | ADM | H+6 | 3* | 1* | 20* | 4
+6 | Latihan soal responsi Matematika Diskrit | BEL | H+7 | 2* | 3* | 90* | -
+
+SKENARIO s04
+Penyusun: KH
+Deskripsi: minggu persiapan UAS Semester 1, Januari 2026 (semester 1)
+Kapasitas:
+
+1 | Tonton video pembahasan materi UAS Statistik Dasar | BEL | H+2 | 3* | 3* | 90* | -
+2 | Latihan soal perhitungan Statistik menggunakan kalkulator | BEL | H+3 | 3* | 3* | 120* | 1
+3 | Tonton video materi matriks ruang vektor Aljabar Linear | BEL | H+4 | 2* | 3* | 75* | -
+4 | Latihan soal Matematika Diskrit untuk persiapan ujian | BEL | H+5 | 3* | 3* | 90* | -
+5 | Cek jadwal ujian akhir semester dan ruang kelas di portal akademik | ADM | H+6 | 3* | 1* | 15* | -
+
+SKENARIO s05
+Penyusun: KH
+Deskripsi: minggu pendaftaran panitia HISHOT dan TECHFEST serta latihan Mandarin, Maret 2026 (semester 2)
+Kapasitas:
+
+1 | Daftar panitia divisi Seminar dan Workshop acara HISHOT | ADM | H+1 | 2* | 1* | 30* | -
+2 | Daftar panitia acara TECHFEST kampus | ADM | H+1 | 2* | 1* | 30* | -
+3 | Siapkan jawaban studi kasus dan prioritas kerja untuk wawancara panitia | BEL | H+3 | 3* | 2* | 60* | 1,2
+4 | Ikut wawancara seleksi panitia acara kampus | KOM | H+4 | 3* | 2* | 45* | 3
+5 | Hafalkan kosakata dan pinyin bahasa Mandarin | BEL | H+5 | 2* | 3* | 60* | -
+6 | Latihan soal menyusun kalimat dan reading comprehension Mandarin | BEL | H+6 | 2* | 3* | 75* | 5
+
+SKENARIO s06
+Penyusun: KH
+Deskripsi: minggu pengerjaan proyek CB Kewarganegaraan (artikel dan video PBL), April 2026 (semester 2)
+Kapasitas:
+
+1 | Diskusi pembagian tugas artikel dan video CB Kewarganegaraan bersama teman kelompok | KOM | H+1 | 2* | 2* | 45* | -
+2 | Siapkan poin jawaban untuk wawancara tugas CB Kewarganegaraan | BEL | H+2 | 3* | 2* | 45* | 1
+3 | Ikut sesi wawancara tugas CB Kewarganegaraan | KOM | H+3 | 3* | 2* | 40* | 2
+4 | Tulis draf artikel Project-Based Learning CB Kewarganegaraan | TUL | H+5 | 3* | 3* | 150* | 1,3
+5 | Edit video proyek CB Kewarganegaraan di aplikasi CapCut | PRA | H+6 | 3* | 3* | 120* | 1
+6 | Kumpulkan berkas artikel dan tautan video CB Kewarganegaraan | ADM | H+6 | 3* | 1* | 15* | 4,5
+
+SKENARIO s07
+Penyusun: KH
+Deskripsi: minggu perancangan UI/UX dan branding platform sewa barang, Mei 2026 (semester 2)
+Kapasitas:
+
+1 | Baca referensi alur peminjaman dan sewa kostum antar pengguna | BEL | H+1 | 2* | 2* | 60* | -
+2 | Desain identitas visual dan palet warna platform sewa | PRA | H+3 | 2* | 3* | 90* | 1
+3 | Buat wireframe dan prototype interaktif di Figma | PRA | H+5 | 3* | 3* | 150* | 2
+4 | Diskusi evaluasi desain prototype bersama teman tim | KOM | H+6 | 2* | 2* | 45* | 3
+5 | Tulis ringkasan konsep UI/UX untuk dokumentasi proyek | TUL | H+7 | 2* | 2* | 60* | 3
+
+SKENARIO s08
+Penyusun: KH
+Deskripsi: minggu pengerjaan laporan studi kasus Scientific Computing, Juni 2026 (semester 2)
+Kapasitas:
+
+1 | Olah data produksi tas gudang dengan regresi eksponensial | PRA | H+2 | 3* | 3* | 90* | -
+2 | Hitung aproksimasi deret Taylor dan akar metode Newton-Raphson | PRA | H+3 | 3* | 3* | 120* | 1
+3 | Hitung integral numerik menggunakan metode Simpson 1/3 | PRA | H+4 | 3* | 3* | 90* | 1
+4 | Tulis laporan analisis studi kasus Scientific Computing | TUL | H+6 | 3* | 3* | 150* | 1,2,3
+5 | Unggah laporan studi kasus Scientific Computing ke LMS | ADM | H+6 | 3* | 1* | 15* | 4
+6 | Latihan soal persiapan ujian Scientific Computing | BEL | H+7 | 2* | 3* | 90* | -
+
+SKENARIO s09
+Penyusun: KH
+Deskripsi: minggu penyelesaian proyek website storefront brand kosmetik, Juni 2026 (semester 2)
+Kapasitas:
+
+1 | Finalisasi desain tampilan multi-halaman website di Figma | PRA | H+1 | 3* | 3* | 90* | -
+2 | Coding halaman HTML dan styling CSS eksternal responsif | PRA | H+3 | 3* | 3* | 180* | 1
+3 | Coding validasi formulir interaktif menggunakan JavaScript | PRA | H+4 | 3* | 3* | 120* | 2
+4 | Uji tampilan responsif lintas ukuran layar dan perbaiki bug | PRA | H+5 | 2* | 3* | 75* | 2,3
+5 | Unggah arsip kode proyek website ke portal pengumpulan | ADM | H+6 | 3* | 1* | 15* | 4
+6 | Latihan presentasi demo website untuk penilaian kelas | BEL | H+7 | 2* | 2* | 45* | 4
+
+SKENARIO s10
+Penyusun: KH
+Deskripsi: minggu rekrutmen panitia PKM HIMTI dan latihan OOP Java, awal Juli 2026 (libur semester)
+Kapasitas:
+
+1 | Daftar open recruitment panitia PKM HIMTI | ADM | H+1 | 3* | 1* | 20* | -
+2 | Siapkan jawaban wawancara kepanitiaan PKM HIMTI | BEL | H+2 | 3* | 2* | 45* | 1
+3 | Ikut sesi wawancara seleksi panitia PKM HIMTI | KOM | H+3 | 3* | 2* | 40* | 2
+4 | Latihan ngoding konsep Object-Oriented Programming di Java | BEL | H+5 | 2* | 3* | 120* | -
+5 | Catat jadwal latihan fisik hybrid dan rencana asupan nutrisi harian | ADM | H+6 | 1* | 1* | 30* | -
+
+SKENARIO s11
+Penyusun: KH
+Deskripsi: minggu persiapan kampanye pre-order dana usaha PKM HIMTI, awal Agustus 2026 (libur semester)
+Kapasitas:
+
+1 | Rapat koordinasi persiapan acara PKM bersama teman panitia | KOM | H+1 | 3* | 2* | 60* | -
+2 | Tulis copywriting promosi pre-order snack dan lanyard PKM | TUL | H+2 | 3* | 2* | 60* | 1
+3 | Desain poster promosi pre-order snack dan lanyard | PRA | H+3 | 3* | 3* | 120* | 2
+4 | Hubungi teman koordinator tiap kampus untuk konfirmasi kontak pemesanan | KOM | H+3 | 2* | 2* | 30* | 1
+5 | Tulis revisi pembagian jobdesc panitia menjelang hari acara | TUL | H+5 | 2* | 2* | 45* | 1
+6 | Siapkan lembar rekap data pesanan pre-order | ADM | H+6 | 2* | 1* | 30* | 4
+
+SKENARIO s12
+Penyusun: KH
+Deskripsi: minggu puncak pre-order dana usaha dan pelaksanaan workshop PKM HIMTI, pertengahan Agustus 2026
+Kapasitas:
+
+1 | Balas pesan pembeli dan catat pesanan pre-order snack dan lanyard | KOM | H+2 | 3* | 1* | 60* | -
+2 | Hitung total pesanan dan surplus dana usaha pre-order PKM | PRA | H+3 | 3* | 2* | 60* | 1
+3 | Koordinasi kebutuhan logistik bersama teman divisi perlengkapan | KOM | H+4 | 3* | 2* | 45* | -
+4 | Ikut briefing teknis pelaksanaan workshop Python bersama panitia | KOM | H+5 | 3* | 2* | 60* | 3
+5 | Jalankan tugas panitia pada hari pelaksanaan kegiatan PKM | PRA | H+6 | 3* | 2* | 240* | 3,4
+6 | Tulis laporan ringkas dana usaha dan perlengkapan kegiatan PKM | TUL | H+7 | 2* | 2* | 60* | 2,5
+
+SKENARIO s13
+Penyusun: KH
+Deskripsi: minggu awal kuliah Semester 3 dan seleksi awal tim ICPC, awal September 2026 (semester 3)
+Kapasitas:
+
+1 | Cek jadwal kuliah dan silabus mata kuliah Semester 3 di LMS | ADM | H+1 | 2* | 1* | 25* | -
+2 | Daftar seleksi open recruitment tim pemrograman kompetitif ICPC | ADM | H+2 | 3* | 1* | 20* | -
+3 | Latihan soal algoritma dasar dan analisis kompleksitas waktu | BEL | H+4 | 3* | 3* | 120* | 2
+4 | Baca materi pengantar intelligent agents dan search algorithms | BEL | H+5 | 2* | 3* | 75* | 1
+5 | Baca materi model lapisan jaringan OSI dan TCP/IP | BEL | H+6 | 2* | 3* | 75* | 1
+
+SKENARIO s14
+Penyusun: KH
+Deskripsi: minggu pembuatan video edukasi AI untuk tugas BINUS CSP, September 2026 (semester 3)
+Kapasitas:
+
+1 | Riset materi informasi umum Artificial Intelligence untuk konten video | BEL | H+1 | 3* | 3* | 75* | -
+2 | Tulis naskah dan alur adegan video Reels edukasi AI | TUL | H+2 | 3* | 2* | 60* | 1
+3 | Edit video Reels edukasi AI di CapCut dengan keyframe dan transisi | PRA | H+4 | 3* | 3* | 150* | 2
+4 | Minta masukan teman terkait alur dan kejelasan video | KOM | H+5 | 2* | 2* | 30* | 3
+5 | Unggah video Reels tugas kolaborasi BINUS CSP | ADM | H+6 | 3* | 1* | 20* | 3,4
+6 | Kerjakan latihan materi mandiri GSLC di portal kuliah | BEL | H+7 | 2* | 2* | 60* | -
+
+SKENARIO s15
+Penyusun: KH
+Deskripsi: minggu kuis Database Systems dan hitungan subnetting Computer Networks, akhir September 2026 (semester 3)
+Kapasitas:
+
+1 | Latihan query SQL (DDL, DML, JOIN, UNION, VIEW) di XAMPP MySQL | PRA | H+2 | 3* | 3* | 120* | -
+2 | Pelajari materi aljabar relasional dan REGEXP untuk persiapan kuis | BEL | H+3 | 3* | 3* | 90* | 1
+3 | Ikut kuis mata kuliah Database Systems | PRA | H+4 | 3* | 2* | 60* | 1,2
+4 | Kerjakan hitungan subnetting FLSM dan VLSM untuk tugas jaringan | PRA | H+5 | 3* | 3* | 120* | -
+5 | Diskusi pengecekan hasil hitungan subnetting bersama teman sekelas | KOM | H+6 | 2* | 2* | 45* | 4
+6 | Unggah lembar jawaban hitungan subnetting ke LMS | ADM | H+6 | 3* | 1* | 15* | 4,5
+
+SKENARIO s16
+Penyusun: KH
+Deskripsi: minggu pendaftaran lomba ICPC dan persiapan UTS Semester 3, Oktober 2026 (semester 3)
+Kapasitas:
+
+1 | Lengkapi administrasi pendaftaran tim lomba ICPC | ADM | H+1 | 3* | 1* | 30* | -
+2 | Latihan soal dynamic programming dan greedy algorithm untuk ICPC dan UTS | BEL | H+3 | 3* | 3* | 150* | 1
+3 | Pelajari First-Order Logic dan resolusi CNF untuk UTS Artificial Intelligence | BEL | H+4 | 3* | 3* | 120* | -
+4 | Latihan soal recurrence relations dan Master Method untuk UTS ADA | BEL | H+5 | 3* | 3* | 120* | -
+5 | Pelajari protokol routing dan transport layer untuk UTS Computer Networks | BEL | H+6 | 3* | 3* | 120* | -
+6 | Cek jadwal ujian dan tata tertib UTS di portal akademik | ADM | H+6 | 2* | 1* | 15* | -
+7 | Latihan soal query SQL dan relasional aljabar untuk UTS Database | BEL | H+7 | 3* | 3* | 90* | -
+
+SKENARIO s17
+Penyusun: KH
+Deskripsi: minggu tugas kelompok Computer Networks, Computational Physics, dan seminar blockchain, akhir Oktober 2026 (semester 3)
+Kapasitas:
+
+1 | Diskusi pembagian kerja tugas kelompok Computer Networks bersama teman | KOM | H+1 | 2* | 2* | 45* | -
+2 | Kerjakan bagian analisis teknis jaringan untuk tugas kelompok | PRA | H+3 | 3* | 3* | 120* | 1
+3 | Tulis bagian laporan kelompok Computer Networks | TUL | H+4 | 3* | 2* | 90* | 2
+4 | Olah data dan perhitungan tugas kelompok Computational Physics | PRA | H+5 | 3* | 3* | 120* | -
+5 | Tulis laporan hasil perhitungan Computational Physics | TUL | H+6 | 3* | 2* | 90* | 4
+6 | Ikut seminar topik blockchain sebagai peserta | BEL | H+6 | 1* | 2* | 90* | -
+7 | Unggah laporan kelompok Computer Networks dan Computational Physics | ADM | H+7 | 3* | 1* | 20* | 3,5
+
+SKENARIO s18
+Penyusun: KH
+Deskripsi: minggu padat proyek AOL AI, Database, dan HCI serta lomba hackathon, November 2026 (semester 3)
+Kapasitas:
+
+1 | Diskusi pembagian modul proyek AOL dan hackathon bersama teman kelompok | KOM | H+1 | 3* | 2* | 60* | -
+2 | Rancang model Bayesian network dan Hidden Markov Model untuk AOL AI | PRA | H+2 | 3* | 3* | 120* | 1
+3 | Coding dan uji coba program proyek AOL Artificial Intelligence | PRA | H+4 | 3* | 3* | 180* | 2
+4 | Rancang skema tabel dan query kompleks untuk proyek AOL Database | PRA | H+4 | 3* | 3* | 150* | 1
+5 | Buat prototype antarmuka aplikasi untuk proyek AOL HCI di Figma | PRA | H+5 | 3* | 3* | 150* | 1
+6 | Tulis dokumentasi laporan proyek AOL Database | TUL | H+6 | 3* | 2* | 90* | 4
+7 | Tulis laporan evaluasi desain untuk proyek AOL HCI | TUL | H+6 | 3* | 2* | 90* | 5
+8 | Coding bagian fitur prototipe tim untuk lomba hackathon | PRA | H+7 | 2* | 3* | 180* | 1
+9 | Unggah seluruh berkas proyek AOL AI, Database, dan HCI ke LMS | ADM | H+7 | 3* | 1* | 30* | 3,6,7
+10 | Latihan presentasi demo proyek AOL bersama teman kelompok | BEL | H+7 | 2* | 2* | 60* | 3,6,7
+
+SKENARIO s19
+Penyusun: KH
+Deskripsi: minggu seleksi volunteer TFISC dan tugas lapangan usher mobilisasi, akhir November 2026 (semester 3)
+Kapasitas:
+
+1 | Daftar volunteer TFISC divisi Community Program Health and Environment | ADM | H+1 | 2* | 1* | 25* | -
+2 | Siapkan jawaban wawancara seleksi volunteer organisasi TFISC | BEL | H+2 | 3* | 2* | 45* | 1
+3 | Ikut sesi wawancara seleksi volunteer TFISC | KOM | H+3 | 3* | 2* | 40* | 2
+4 | Ikut briefing teknis petugas volunteer usher mobilisasi acara kampus | KOM | H+4 | 2* | 2* | 45* | -
+5 | Jalankan tugas volunteer usher mobilisasi saat acara berlangsung | PRA | H+5 | 3* | 2* | 180* | 4
+6 | Kerjakan tugas GSLC dan cek pengumuman tugas di portal kuliah | ADM | H+6 | 2* | 2* | 60* | -
+
+SKENARIO s20
+Penyusun: KH
+Deskripsi: minggu penyusunan dan pengiriman proposal serta surat resmi PKM sebagai Ketua Program Kerja, awal Desember 2026 (semester 3)
+Kapasitas:
+
+1 | Rapat koordinasi konsep kegiatan PKM bersama teman panitia | KOM | H+1 | 3* | 2* | 60* | -
+2 | Tulis draf proposal kegiatan pengabdian kepada masyarakat | TUL | H+3 | 3* | 3* | 180* | 1
+3 | Tulis draf surat resmi permohonan izin dan kerja sama ke pihak sekolah | TUL | H+3 | 3* | 2* | 90* | 1
+4 | Revisi proposal dan surat resmi setelah pengecekan bersama panitia | TUL | H+4 | 3* | 2* | 75* | 2,3
+5 | Kirim surat resmi dan proposal kegiatan PKM ke pihak sekolah | KOM | H+5 | 3* | 2* | 30* | 4
+6 | Tulis slide presentasi rencana kegiatan PKM untuk briefing | TUL | H+6 | 2* | 2* | 60* | 4
+
+SKENARIO s21
+Penyusun: KH
+Deskripsi: minggu pelaksanaan acara PKM dan persiapan UAS Semester 3, pertengahan Desember 2026 (semester 3)
+Kapasitas:
+
+1 | Koordinasi akhir jadwal dan perlengkapan acara PKM bersama teman panitia | KOM | H+1 | 3* | 2* | 60* | -
+2 | Jalankan acara pengabdian kepada masyarakat sebagai ketua program kerja | PRA | H+2 | 3* | 3* | 240* | 1
+3 | Tulis catatan evaluasi hasil pelaksanaan kegiatan PKM | TUL | H+3 | 2* | 2* | 60* | 2
+4 | Latihan presentasi akhir proyek mata kuliah Semester 3 | BEL | H+4 | 3* | 2* | 60* | -
+5 | Pelajari rangkuman materi Artificial Intelligence dan Algorithm Design untuk UAS | BEL | H+6 | 3* | 3* | 150* | -
+6 | Pelajari rangkuman materi Database Systems dan Computer Networks untuk UAS | BEL | H+7 | 3* | 3* | 150* | -
+7 | Cek jadwal lengkap UAS Semester 3 di portal akademik | ADM | H+7 | 3* | 1* | 15* | -
+
+Jumlah skenario yang berhasil disusun adalah **21 skenario** (`s01` sampai `s21`), seluruhnya dirangkai dari riwayat tugas kuliah, kepanitiaan, organisasi, dan kompetisi nyata kamu dari semester 1 hingga semester 3. Skenario yang tugasnya paling banyak berupa perkiraan (`*`) adalah **SKENARIO s18**, karena memuat 10 tugas sekaligus dalam satu periode padat (total 30 nilai perkiraan `*` untuk kolom kepentingan, manfaat belajar, dan durasi).
+

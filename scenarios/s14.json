@@ -1,0 +1,17 @@
+{
+  "id": "s14",
+  "id_asal": "s14",
+  "penyusun": "ATW",
+  "deskripsi": "minggu perencanaan proyek TaskFlow AI dan tugas kuliah semester 3, Oktober 2026",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:126",
+  "tugas": [
+    {"id": 1, "nama": "Diskusi kelompok pembagian bab proposal PKM-AI TaskFlow AI", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Tulis dokumen rencana pengerjaan dan kerangka fitur TaskFlow AI", "kategori": "TUL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Kerjakan tugas latihan pemrograman berorientasi objek Java 17 di Eclipse", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal normalisasi database dan query SQL untuk kuis Basis Data", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Kumpulkan tugas Java OOP dan rancangan awal TaskFlow AI", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [2, 3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

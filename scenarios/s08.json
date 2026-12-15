@@ -1,0 +1,18 @@
+{
+  "id": "s08",
+  "id_asal": "s08",
+  "penyusun": "ATW",
+  "deskripsi": "minggu evaluasi usability BINUSMAYA dan proyek website HCI, Mei 2026",
+  "kapasitas_harian_menit": 270,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:67",
+  "tugas": [
+    {"id": 1, "nama": "Susun instrumen survei Likert dan daftar pertanyaan wawancara usability BINUSMAYA", "kategori": "TUL", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 3, "durasi_menit": 75, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Lakukan wawancara evaluasi usability portal BINUSMAYA dengan 4 teman mahasiswa", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Olah data hasil survei Likert dan temuan wawancara kendala navigasi BINUSMAYA", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [2], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Kumpulkan referensi aset karakter dan desain halaman website Clash of BaNG di Figma", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Coding 5 halaman website responsif Clash of BaNG dengan HTML, CSS, dan JavaScript", "kategori": "PRA", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 3, "durasi_menit": 240, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Konsultasi progres laporan penelitian proyek Civic Education dengan dosen", "kategori": "KOM", "tenggat_hari": 7, "kepentingan": 2, "manfaat": 2, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

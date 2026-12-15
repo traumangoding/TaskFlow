@@ -1,0 +1,6 @@
+metrik,jenis,n,rata_baseline,sd_baseline,rata_penjadwal,sd_penjadwal,rata_selisih,sd_selisih,shapiro_p,uji,statistik,p,d_z,total_baseline,total_penjadwal,p_holm,signifikan
+perpindahan_kategori,utama,50,2.38,0.9452350965527582,2.58,0.9495433918790781,-0.2,0.8571428571428572,6.270204218196343e-05,Wilcoxon,118.0,0.11454629909871833,-0.23333333333333334,,,0.22909259819743666,False
+tugas_terlambat,utama,50,0.0,0.0,0.02,0.1414213562373095,-0.02,0.1414213562373095,1.127410019987875e-15,Wilcoxon,0.0,0.31731050786291415,-0.1414213562373095,,,0.31731050786291415,False
+perpindahan_kategori_prediksi,deskriptif,50,2.16,1.0567566862232531,2.18,0.9409070742900065,,,,,,,,108.0,109.0,,
+pelanggaran_prasyarat,deskriptif,50,0.76,1.0214035960982557,0.0,0.0,,,,,,,,38.0,0.0,,
+sesi_tidak_terjadwal,deskriptif,50,0.0,0.0,0.0,0.0,,,,,,,,0.0,0.0,,

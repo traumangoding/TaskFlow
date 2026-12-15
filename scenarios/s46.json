@@ -1,0 +1,19 @@
+{
+  "id": "s46",
+  "id_asal": "s04",
+  "penyusun": "MEDT",
+  "deskripsi": "Akhir Semester 2 — pengerjaan proyek Scientific Computing dan prototipe web e-commerce (Mei–Juni 2026)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/MEDT.txt:38",
+  "tugas": [
+    {"id": 1, "nama": "Implementasi kode metode Gauss-Seidel dan regresi kuadrat terkecil eksponensial", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 2, "nama": "Implementasi kode metode Newton-Raphson dan integrasi numerik", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 3, "nama": "Tulis laporan teknis hasil komputasi numerik Scientific Computing", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [1, 2], "perkiraan": ["durasi_menit"]},
+    {"id": 4, "nama": "Desain mockup 5 halaman web e-commerce kecantikan di Figma", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 5, "nama": "Coding halaman web dengan filter kategori, validasi form JS, dan akordion FAQ", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 240, "prasyarat": [4], "perkiraan": ["durasi_menit"]},
+    {"id": 6, "nama": "Survei lapangan ke toko pakaian bekas di area Alam Sutera untuk data tambahan", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 7, "nama": "Kumpulkan berkas proyek akhir dan laporan ke portal kampus", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [3, 5], "perkiraan": ["durasi_menit"]}
+  ]
+}

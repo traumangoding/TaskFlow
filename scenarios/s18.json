@@ -1,0 +1,17 @@
+{
+  "id": "s18",
+  "id_asal": "s18",
+  "penyusun": "ATW",
+  "deskripsi": "minggu persiapan ujian Analisis Algoritma dan pembuatan slide graf, Desember 2026",
+  "kapasitas_harian_menit": 270,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:162",
+  "tugas": [
+    {"id": 1, "nama": "Susun cheat sheet Analisis Algoritma materi Divide and Conquer, Amortized, dan Greedy", "kategori": "TUL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Latihan soal analisis kompleksitas algoritma acak dan rekurensi", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Buat diagram visual algoritma Dijkstra dan Traveling Salesperson Problem untuk slide", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Susun materi pengantar NP-completeness dan algoritma Christofides di slide presentasi", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 105, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Desain prototipe website mini-project semester 3 di Figma", "kategori": "PRA", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

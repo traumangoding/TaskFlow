@@ -1,0 +1,18 @@
+{
+  "id": "s39",
+  "id_asal": "s19",
+  "penyusun": "KH",
+  "deskripsi": "minggu seleksi volunteer TFISC dan tugas lapangan usher mobilisasi, akhir November 2026 (semester 3)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:220",
+  "tugas": [
+    {"id": 1, "nama": "Daftar volunteer TFISC divisi Community Program Health and Environment", "kategori": "ADM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 1, "durasi_menit": 25, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Siapkan jawaban wawancara seleksi volunteer organisasi TFISC", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 45, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Ikut sesi wawancara seleksi volunteer TFISC", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 40, "prasyarat": [2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Ikut briefing teknis petugas volunteer usher mobilisasi acara kampus", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Jalankan tugas volunteer usher mobilisasi saat acara berlangsung", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 2, "durasi_menit": 180, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Kerjakan tugas GSLC dan cek pengumuman tugas di portal kuliah", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

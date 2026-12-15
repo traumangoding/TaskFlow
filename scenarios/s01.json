@@ -1,0 +1,18 @@
+{
+  "id": "s01",
+  "id_asal": "s01",
+  "penyusun": "ATW",
+  "deskripsi": "minggu persiapan bootcamp dan kuliah awal semester 1, Oktober 2025",
+  "kapasitas_harian_menit": 180,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:1",
+  "tugas": [
+    {"id": 1, "nama": "Ikut sesi bootcamp dasar Algorithm and Programming", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Latihan soal dasar pemrograman C dengan stdio.h", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Ikut sesi materi Discrete Mathematics dan Linear Algebra", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal vektor dan matriks untuk kuis Aljabar Linier", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Kerjakan tugas GSLC mata kuliah semester 1 di BINUSMAYA", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 75, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Unggah berkas submisi tugas kuliah ke portal BINUSMAYA", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [5], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

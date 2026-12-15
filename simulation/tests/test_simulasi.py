@@ -83,3 +83,23 @@ def test_simulasi_skenario_contoh(tmp_path):
     assert (pj.nilai == 0).all()
     analisis.main(["--masukan", str(tmp_path / "simulasi.csv"), "--keluaran", str(tmp_path)])
     assert (tmp_path / "analisis.csv").exists() and (tmp_path / "grafik_selisih.png").exists()
+
+
+def test_konversi_teks_skenario():
+    from simulation.konversi_skenario import periksa_tambahan, urai
+    teks = """SKENARIO s07
+Penyusun: XY
+Deskripsi: uji
+Kapasitas:
+
+1 | baca bab dua | BEL | H+2* | 3 | 2* | 60* | -
+2 | tulis ringkasan | TUL | H+1 | 2 | 2 | 45 | 1, 3
+3 | unggah | ADM | H+3 | 3 | 1 | 10 | -
+"""
+    (sk,) = urai(teks, "uji")
+    assert sk["id_asal"] == "s07" and sk["kapasitas_harian_menit"] == 240 and sk["kapasitas_bawaan"]
+    t1, t2, _ = sk["tugas"]
+    assert t1["tenggat_hari"] == 2 and t1["perkiraan"] == ["tenggat_hari", "manfaat", "durasi_menit"]
+    assert t2["prasyarat"] == [1, 3] and t2["perkiraan"] == []
+    catatan = periksa_tambahan(sk)
+    assert len(catatan) == 2  # tugas 2 (H+1) bergantung pada 1 (H+2) dan 3 (H+3)

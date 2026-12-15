@@ -1,0 +1,18 @@
+{
+  "id": "s26",
+  "id_asal": "s06",
+  "penyusun": "KH",
+  "deskripsi": "minggu pengerjaan proyek CB Kewarganegaraan (artikel dan video PBL), April 2026 (semester 2)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:61",
+  "tugas": [
+    {"id": 1, "nama": "Diskusi pembagian tugas artikel dan video CB Kewarganegaraan bersama teman kelompok", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Siapkan poin jawaban untuk wawancara tugas CB Kewarganegaraan", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 45, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Ikut sesi wawancara tugas CB Kewarganegaraan", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 40, "prasyarat": [2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Tulis draf artikel Project-Based Learning CB Kewarganegaraan", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [1, 3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Edit video proyek CB Kewarganegaraan di aplikasi CapCut", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Kumpulkan berkas artikel dan tautan video CB Kewarganegaraan", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [4, 5], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "s10",
+  "id_asal": "s10",
+  "penyusun": "ATW",
+  "deskripsi": "minggu lomba UI/UX TechFest HIMTI BINUS, Juli 2026",
+  "kapasitas_harian_menit": 270,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:86",
+  "tugas": [
+    {"id": 1, "nama": "Riset kebutuhan pengguna lansia dan fitur utama aplikasi ElderCare+", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Diskusi pembagian alur layar prototipe ElderCare+ bersama teman tim lomba", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Buat wireframe dan desain antarmuka aplikasi ElderCare+ di Figma", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 240, "prasyarat": [2], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Pasang interaksi komponen dan prototipe klik-alur ElderCare+ di Figma", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Susun slide pitch deck presentasi lomba UI/UX ElderCare+", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Unggah berkas submisi prototipe dan deck lomba TechFest HIMTI", "kategori": "ADM", "tenggat_hari": 7, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [5], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

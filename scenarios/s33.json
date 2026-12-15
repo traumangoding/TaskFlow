@@ -1,0 +1,17 @@
+{
+  "id": "s33",
+  "id_asal": "s13",
+  "penyusun": "KH",
+  "deskripsi": "minggu awal kuliah Semester 3 dan seleksi awal tim ICPC, awal September 2026 (semester 3)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:143",
+  "tugas": [
+    {"id": 1, "nama": "Cek jadwal kuliah dan silabus mata kuliah Semester 3 di LMS", "kategori": "ADM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 1, "durasi_menit": 25, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Daftar seleksi open recruitment tim pemrograman kompetitif ICPC", "kategori": "ADM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Latihan soal algoritma dasar dan analisis kompleksitas waktu", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Baca materi pengantar intelligent agents dan search algorithms", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 2, "manfaat": 3, "durasi_menit": 75, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Baca materi model lapisan jaringan OSI dan TCP/IP", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 3, "durasi_menit": 75, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

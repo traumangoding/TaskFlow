@@ -1,0 +1,17 @@
+{
+  "id": "s06",
+  "id_asal": "s06",
+  "penyusun": "ATW",
+  "deskripsi": "minggu pengembangan prototipe City Cross dan persiapan kuis Struktur Data, Maret 2026",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:49",
+  "tugas": [
+    {"id": 1, "nama": "Desain tampilan prototipe aplikasi web City Cross di Figma", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Sebar dan rekap hasil survei kebutuhan pengguna City Cross", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Susun cheat sheet materi Double Linked List dan Binary Search Tree", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal konversi ekspresi aritmatika dan Hashing Struktur Data", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [3], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Latihan soal metode numerik Root Finding dan Gauss-Seidel", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 105, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

@@ -39,3 +39,31 @@ Periksa sebelum menjalankan simulasi:
 ```bash
 python -m simulation.simulate --cek
 ```
+
+## Skenario penelitian s01–s50 (dari teks penyusun)
+
+Teks asli dari tiap penyusun disimpan apa adanya di `sumber/` (ATW, KH, S, MEDT) sebagai bukti asal-usul.
+JSON dibuat ulang dengan:
+
+```bash
+python -m simulation.konversi_skenario
+```
+
+| Nomor baru | Penyusun | Nomor asli |
+|---|---|---|
+| s01–s20 | ATW | s01–s20 |
+| s21–s41 | KH | s01–s21 |
+| s42 | S | s01 |
+| s43–s50 | MEDT | s01–s08 |
+
+Kolom tambahan (diabaikan simulasi, untuk pelaporan):
+
+| Kolom | Isi |
+|---|---|
+| `id_asal`, `sumber` | Nomor skenario asli dan baris di berkas sumber |
+| `kapasitas_perkiraan` | Kapasitas ditandai `*` oleh penyusun |
+| `kapasitas_bawaan` | Kapasitas dikosongkan penyusun, diisi 240 (A3) |
+| `perkiraan` (per tugas) | Kolom yang ditandai `*` (perkiraan, bukan catatan nyata) |
+
+`tinjau_kategori.csv` berisi tugas yang kategorinya berbeda dengan prediksi model atau tidak
+konsisten antarpenyusun. Tim mengisi `kategori_final`; kategori di JSON tidak diubah sebelum itu.

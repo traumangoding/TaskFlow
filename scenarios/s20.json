@@ -1,0 +1,17 @@
+{
+  "id": "s20",
+  "id_asal": "s20",
+  "penyusun": "ATW",
+  "deskripsi": "minggu divisi Media Partner seminar Agentic AI dan penyelesaian PKM-AI TaskFlow AI, Desember 2026",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": true,
+  "kapasitas_bawaan": false,
+  "sumber": "sumber/ATW.txt:182",
+  "tugas": [
+    {"id": 1, "nama": "Hubungi calon media partner untuk publikasi seminar Agentic AI BNCC", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Pantau konfirmasi kerja sama dan jadwal unggah poster media partner seminar", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Finalisasi dokumen rencana pengerjaan dan draf PKM-AI TaskFlow AI kelompok", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 150, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Simpan cadangan file PDF rencana pengerjaan TaskFlow AI sebelum terhapus otomatis", "kategori": "ADM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Kumpulkan berkas akhir PKM-AI TaskFlow AI ke sistem pengumpulan", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

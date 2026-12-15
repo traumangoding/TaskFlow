@@ -1,0 +1,18 @@
+{
+  "id": "s32",
+  "id_asal": "s12",
+  "penyusun": "KH",
+  "deskripsi": "minggu puncak pre-order dana usaha dan pelaksanaan workshop PKM HIMTI, pertengahan Agustus 2026",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:131",
+  "tugas": [
+    {"id": 1, "nama": "Balas pesan pembeli dan catat pesanan pre-order snack dan lanyard", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 1, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Hitung total pesanan dan surplus dana usaha pre-order PKM", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Koordinasi kebutuhan logistik bersama teman divisi perlengkapan", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Ikut briefing teknis pelaksanaan workshop Python bersama panitia", "kategori": "KOM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Jalankan tugas panitia pada hari pelaksanaan kegiatan PKM", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 2, "durasi_menit": 240, "prasyarat": [3, 4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 6, "nama": "Tulis laporan ringkas dana usaha dan perlengkapan kegiatan PKM", "kategori": "TUL", "tenggat_hari": 7, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [2, 5], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}

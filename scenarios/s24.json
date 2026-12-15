@@ -1,0 +1,17 @@
+{
+  "id": "s24",
+  "id_asal": "s04",
+  "penyusun": "KH",
+  "deskripsi": "minggu persiapan UAS Semester 1, Januari 2026 (semester 1)",
+  "kapasitas_harian_menit": 240,
+  "kapasitas_perkiraan": false,
+  "kapasitas_bawaan": true,
+  "sumber": "sumber/KH.txt:38",
+  "tugas": [
+    {"id": 1, "nama": "Tonton video pembahasan materi UAS Statistik Dasar", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Latihan soal perhitungan Statistik menggunakan kalkulator", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 3, "nama": "Tonton video materi matriks ruang vektor Aljabar Linear", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 3, "durasi_menit": 75, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Latihan soal Matematika Diskrit untuk persiapan ujian", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Cek jadwal ujian akhir semester dan ruang kelas di portal akademik", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
+  ]
+}
