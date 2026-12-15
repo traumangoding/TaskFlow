@@ -40,7 +40,7 @@ async function tambah(page, { nama, menit, tenggat, prasyarat = [], kategori }) 
   await page.locator('.modal').waitFor({ state: 'detached' })
 }
 
-const page = await halamanBaru({ viewport: { width: 1200, height: 900 } })
+const page = await halamanBaru({ viewport: { width: 1200, height: 900 }, deviceScaleFactor: Number(process.env.SKALA || 1) })
 await page.goto(`${URL}/#/tugas`)
 await page.getByText('Belum ada tugas').waitFor()
 await foto(page, '01_kosong')
