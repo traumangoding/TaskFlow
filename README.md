@@ -42,6 +42,15 @@ python -m ml.evaluate   # evaluasi SEKALI pada test.csv
 Hasil (label pedoman v0.3, 15 Desember 2026): regresi logistik terpilih (pra-pemrosesan penuh, TF-IDF kata), akurasi CV 0,870, akurasi uji 0,879; SVM linear sebagai pembanding, uji 0,900. Riwayat putaran dan hasil v0.2 (`results/arsip_v02/`) di `docs/hasil_model.md` bagian 5; draf artikel di `docs/draf_artikel_klasifikasi.md`.
 Muat model dari akar repositori: `joblib.load("models/taskflow_app.joblib").predict(["bikin laporan praktikum"])`.
 
+## Frontend (React)
+
+```bash
+cd frontend && npm install && npm run dev   # http://localhost:5173 (backend harus berjalan di :8000)
+```
+
+Halaman Tugas, Jadwal, dan Pengaturan sudah tersambung ke API. Tampilannya masih sementara
+sampai desain Figma final; rincian dan cara menyesuaikannya di `frontend/README.md`.
+
 ## Backend (FastAPI + MySQL)
 
 Siapkan basis data sekali (MySQL 8 atau MariaDB 10.6+):
