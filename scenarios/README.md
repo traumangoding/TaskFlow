@@ -66,4 +66,5 @@ Kolom tambahan (diabaikan simulasi, untuk pelaporan):
 | `perkiraan` (per tugas) | Kolom yang ditandai `*` (perkiraan, bukan catatan nyata) |
 
 `tinjau_kategori.csv` berisi tugas yang kategorinya berbeda dengan prediksi model atau tidak
-konsisten antarpenyusun. Tim mengisi `kategori_final`; kategori di JSON tidak diubah sebelum itu.
+konsisten antarpenyusun. Tim mengisi `kategori_final` (sudah diisi 15 Desember 2026); pengonversi
+memakai kategori itu dan menyimpan kategori asli penyusun di `kategori_penyusun`.

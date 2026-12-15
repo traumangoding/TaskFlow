@@ -8,10 +8,13 @@ Aturan:
 - Tanda * pada nilai berarti perkiraan. Tanda dibuang dari angka, lalu nama kolomnya
   dicatat di "perkiraan" (per tugas) dan "kapasitas_perkiraan" (per skenario).
 - Kapasitas kosong -> 240 menit (nilai bawaan spesifikasi A3) dan dicatat "kapasitas_bawaan": true.
+- Bila scenarios/tinjau_kategori.csv berisi kategori_final (keputusan tim), kategori itu dipakai;
+  kategori asli penyusun disimpan di "kategori_penyusun".
 - Nomor skenario diberi ulang berurutan antarpenyusun (urutan berkas: URUTAN di bawah)
   agar tidak bertabrakan; nomor asli disimpan di "id_asal".
 """
 import argparse
+import csv
 import json
 import os
 import re
@@ -80,10 +83,26 @@ def periksa_tambahan(sk: dict) -> list[str]:
     return cat
 
 
+def baca_keputusan(path: str) -> dict[tuple[str, int], str]:
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return {(r["skenario"], int(r["tugas"])): r["kategori_final"].strip().upper()
+                for r in csv.DictReader(f) if r.get("kategori_final", "").strip()}
+
+
+def terapkan_keputusan(sk_id: str, tugas: list[dict], keputusan: dict) -> None:
+    for t in tugas:
+        baru = keputusan.get((sk_id, t["id"]))
+        if baru and baru != t["kategori"]:
+            t["kategori_penyusun"], t["kategori"] = t["kategori"], baru
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sumber", default="scenarios/sumber")
     ap.add_argument("--keluaran", default="scenarios")
+    ap.add_argument("--tinjau", default="scenarios/tinjau_kategori.csv")
     ap.add_argument("--cek", action="store_true")
     a = ap.parse_args()
 
@@ -93,9 +112,11 @@ def main():
         if os.path.exists(p):
             semua += urai(open(p, encoding="utf-8").read(), f"sumber/{nama}.txt")
 
+    keputusan = baca_keputusan(a.tinjau)
     peta = []
     for i, sk in enumerate(semua, 1):
         sk_id = f"s{i:02d}"
+        terapkan_keputusan(sk_id, sk["tugas"], keputusan)
         d = {"id": sk_id, "id_asal": sk["id_asal"], "penyusun": sk["penyusun"], "deskripsi": sk["deskripsi"],
              "kapasitas_harian_menit": sk["kapasitas_harian_menit"],
              "kapasitas_perkiraan": sk.get("kapasitas_perkiraan", False),

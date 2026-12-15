@@ -10,8 +10,8 @@
   "tugas": [
     {"id": 1, "nama": "diskusi proyek AI kelompok bersama teman", "kategori": "KOM", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
     {"id": 2, "nama": "susun materi presentasi proyek AI", "kategori": "TUL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [1], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
-    {"id": 3, "nama": "kerjakan tugas teori graf", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 100, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
-    {"id": 4, "nama": "rancang konsep acara dan maskot organisasi", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]},
-    {"id": 5, "nama": "buat materi promosi acara organisasi", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 110, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"]}
+    {"id": 3, "nama": "kerjakan tugas teori graf", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 100, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "PRA"},
+    {"id": 4, "nama": "rancang konsep acara dan maskot organisasi", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "TUL"},
+    {"id": 5, "nama": "buat materi promosi acara organisasi", "kategori": "TUL", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 110, "prasyarat": [4], "perkiraan": ["tenggat_hari", "kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "PRA"}
   ]
 }

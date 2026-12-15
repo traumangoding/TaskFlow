@@ -12,7 +12,7 @@
     {"id": 2, "nama": "Hitung total pesanan dan surplus dana usaha pre-order PKM", "kategori": "PRA", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 3, "nama": "Koordinasi kebutuhan logistik bersama teman divisi perlengkapan", "kategori": "KOM", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 4, "nama": "Ikut briefing teknis pelaksanaan workshop Python bersama panitia", "kategori": "KOM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
-    {"id": 5, "nama": "Jalankan tugas panitia pada hari pelaksanaan kegiatan PKM", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 2, "durasi_menit": 240, "prasyarat": [3, 4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 5, "nama": "Jalankan tugas panitia pada hari pelaksanaan kegiatan PKM", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 2, "durasi_menit": 240, "prasyarat": [3, 4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "PRA"},
     {"id": 6, "nama": "Tulis laporan ringkas dana usaha dan perlengkapan kegiatan PKM", "kategori": "TUL", "tenggat_hari": 7, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [2, 5], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
   ]
 }

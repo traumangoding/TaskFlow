@@ -13,7 +13,7 @@
     {"id": 3, "nama": "Coding fitur flashcard kosakata interaktif yang terhubung dengan deteksi objek", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [2], "perkiraan": ["durasi_menit"]},
     {"id": 4, "nama": "Push kode ke repositori GitHub dan atur deployment aplikasi di Railway", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [3], "perkiraan": ["durasi_menit"]},
     {"id": 5, "nama": "Kirim pesan eskalasi ke layanan bantuan kampus soal prioritas draf registrasi peminatan", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 1, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["durasi_menit"]},
-    {"id": 6, "nama": "Kerjakan tugas mata kuliah Basic Statistic kelas LM01", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["durasi_menit"]},
+    {"id": 6, "nama": "Kerjakan tugas mata kuliah Basic Statistic kelas LM01", "kategori": "BEL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["durasi_menit"], "kategori_penyusun": "PRA"},
     {"id": 7, "nama": "Belanja kebutuhan harian dan pesan isi ulang galon air minum", "kategori": "ADM", "tenggat_hari": 3, "kepentingan": 1, "manfaat": 1, "durasi_menit": 30, "prasyarat": [], "perkiraan": ["durasi_menit"]}
   ]
 }

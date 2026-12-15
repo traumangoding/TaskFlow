@@ -11,7 +11,7 @@
     {"id": 1, "nama": "Siapkan jawaban wawancara panitia HIMTI divisi Care dan Design", "kategori": "BEL", "tenggat_hari": 1, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 2, "nama": "Ikut sesi wawancara seleksi panitia HIMTI", "kategori": "KOM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 45, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 3, "nama": "Latihan soal Algoritma dan Pemrograman bahasa C", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 2, "manfaat": 3, "durasi_menit": 90, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
-    {"id": 4, "nama": "Coding program C latihan file processing dan sorting", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 4, "nama": "Coding program C latihan file processing dan sorting", "kategori": "BEL", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [3], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "PRA"},
     {"id": 5, "nama": "Kumpulkan tugas coding Algoritma dan Pemrograman ke LMS", "kategori": "ADM", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 1, "durasi_menit": 15, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 6, "nama": "Tonton video tutorial materi limit Kalkulus", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]}
   ]

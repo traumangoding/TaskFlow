@@ -9,7 +9,7 @@
   "sumber": "sumber/MEDT.txt:14",
   "tugas": [
     {"id": 1, "nama": "Diskusi ide konsep bisnis marketplace sewa kostum peer-to-peer", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["durasi_menit"]},
-    {"id": 2, "nama": "Susun fitur utama prototipe seperti Virtual Try-On dan Size Prediction", "kategori": "TUL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["durasi_menit"]},
+    {"id": 2, "nama": "Susun fitur utama prototipe seperti Virtual Try-On dan Size Prediction", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["durasi_menit"], "kategori_penyusun": "TUL"},
     {"id": 3, "nama": "Desain komponen UI dan Auto Layout di Figma untuk aplikasi sewa kostum", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [2], "perkiraan": ["durasi_menit"]},
     {"id": 4, "nama": "Buat varian komponen dan overlay scroll interaktif di Figma", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [3], "perkiraan": ["durasi_menit"]},
     {"id": 5, "nama": "Eksplorasi generasi UI pakai Uizard, Relume, dan v0 untuk referensi tampilan", "kategori": "BEL", "tenggat_hari": 6, "kepentingan": 1, "manfaat": 2, "durasi_menit": 60, "prasyarat": [], "perkiraan": ["durasi_menit"]},

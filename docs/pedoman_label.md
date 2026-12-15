@@ -1,6 +1,6 @@
 # Pedoman Pelabelan TaskFlow AI
 
-Versi 0.2 (7 Desember 2026). Disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda; dipakai untuk dataset final.
+Versi 0.3 (15 Desember 2026). Versi 0.2 (7 Desember 2026) disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda dan dipakai untuk dataset final; v0.3 mengubah aturan diagram (lihat Riwayat perubahan).
 
 ## Prinsip
 
@@ -19,15 +19,15 @@ Contoh: tonton pembahasan latihan soal olimpiade | baca bab tentang teori produk
 
 ### TUL: Menulis dan menyusun dokumen
 
-Menghasilkan tulisan atau dokumen: laporan, makalah, proposal, esai, slide presentasi, notulen, surat.
+Menghasilkan tulisan atau dokumen: laporan, makalah, proposal, esai, slide presentasi, notulen, surat. Diagram **tidak** termasuk di sini walaupun nanti dimasukkan ke laporan (lihat PRA).
 
-Contoh: susun ringkasan dokumen hukum untuk tugas kewarganegaraan | tulis user story untuk fitur login | bikin diagram alir proses bisnis | tulis surat lamaran magang untuk perusahaan teknologi | susun proposal penelitian dosen pembimbing | bikin laporan kegiatan magang mingguan | buat laporan pertanggungjawaban kegiatan
+Contoh: susun ringkasan dokumen hukum untuk tugas kewarganegaraan | tulis user story untuk fitur login | susun timeline proyek | tulis surat lamaran magang untuk perusahaan teknologi | susun proposal penelitian dosen pembimbing | bikin laporan kegiatan magang mingguan | buat laporan pertanggungjawaban kegiatan
 
 ### PRA: Praktik dan pengerjaan teknis
 
-Mengerjakan sesuatu yang hasilnya berupa karya, hitungan, atau kerja praktik, bukan tulisan: soal hitungan yang dikumpulkan, olah data, coding, desain, praktikum, eksperimen.
+Mengerjakan sesuatu yang hasilnya berupa karya, hitungan, atau kerja praktik, bukan tulisan: soal hitungan yang dikumpulkan, olah data, coding, desain, praktikum, eksperimen, membuat diagram dan rancangan (UML, ERD, flowchart, diagram alir, wireframe, mockup).
 
-Contoh: jalankan eksperimen pendulum di laboratorium | atur kabel LAN di laboratorium | bangun anggaran kas untuk simulasi bisnis | coba tiga variasi palet warna untuk poster | beri anotasi pada gambar dataset | retouch foto potret di lightroom | merge cabang fitur ke main | rancang topologi jaringan kantor kecil
+Contoh: gambar diagram use case sistem perpustakaan | jalankan eksperimen pendulum di laboratorium | atur kabel LAN di laboratorium | bangun anggaran kas untuk simulasi bisnis | coba tiga variasi palet warna untuk poster | beri anotasi pada gambar dataset | retouch foto potret di lightroom | merge cabang fitur ke main | rancang topologi jaringan kantor kecil
 
 ### KOM: Komunikasi dan kolaborasi
 
@@ -56,6 +56,8 @@ Contoh: isi saldo kartu transportasi | daftar sidang skripsi lewat sistem | klai
 | "kirim proposal ke dosen", "minta tanda tangan dosen" | KOM | Ada tujuan interaksi dengan orang tertentu |
 | "zoom kelas online", "ikut seminar" | BEL | Menghadiri kuliah atau acara belajar |
 | "ikut rapat panitia" | KOM | Berinteraksi dengan orang |
+| "gambar diagram use case untuk laporan", "susun diagram erd", "buat flowchart proses bisnis", "gambar wireframe" | PRA | Membuat diagram adalah pekerjaan rancangan teknis, walaupun hasilnya ditempel di laporan atau slide (v0.3) |
+| "pelajari diagram uml use case", "kuasai pemetaan ER diagram ke tabel" | BEL | Mempelajari diagram, bukan membuatnya |
 | Tugas pribadi tanpa kategori jelas ("beli bensin", "minum vitamin") | ADM | Urusan rutin |
 
 Sepuluh kalimat yang pernah ditaruh di kategori berbeda oleh anggota tim dipakai sebagai dasar aturan di atas. (Berkas `catatan_pembersihan.md` yang dirujuk versi sebelumnya belum ada di repositori; tambahkan bila masih disimpan.)
@@ -65,7 +67,7 @@ Sepuluh kalimat yang pernah ditaruh di kategori berbeda oleh anggota tim dipakai
 Ditemukan saat memeriksa data terhadap pedoman ini. Kategori di bawah adalah pengelompokan berkas sumber (`kategori_asal`), bukan label resmi.
 
 1. **Latihan bicara sendirian.** 16 kalimat di kelompok Komunikasi berbentuk latihan, misalnya "berlatih bicara di depan cermin sebelum presentasi", "latihan menjawab pertanyaan tentang kelemahan diri", "rekam video perkenalan diri untuk seleksi". Contoh KOM di atas memuat dua kalimat seperti ini, padahal aturan abu-abu menyebut "latihan ... → BEL" dan definisi KOM mensyaratkan interaksi dengan orang. Usulan: latihan sendirian → BEL; latihan bersama orang lain ("latihan debat dengan tim", "simulasi wawancara bersama teman") → KOM.
-2. **Diagram, flowchart, wireframe.** 11 kalimat di kelompok Menulis ("susun diagram erd untuk tugas basis data", "buat flowchart proses bisnis di draw io", "bikin rancangan wireframe low fidelity di kertas"), sedangkan aturan abu-abu menaruh "bikin storyboard animasi" di PRA. Usulan: diagram/rancangan yang menjadi bagian dokumen atau laporan → TUL; rancangan yang langsung dipakai untuk membangun karya (desain antarmuka, skema yang lalu dikodekan) → PRA. Apa pun keputusannya, tulis contohnya di tabel abu-abu.
+2. **Diagram, flowchart, wireframe.** 11 kalimat di kelompok Menulis ("susun diagram erd untuk tugas basis data", "buat flowchart proses bisnis di draw io", "bikin rancangan wireframe low fidelity di kertas"), sedangkan aturan abu-abu menaruh "bikin storyboard animasi" di PRA. Usulan: diagram/rancangan yang menjadi bagian dokumen atau laporan → TUL; rancangan yang langsung dipakai untuk membangun karya (desain antarmuka, skema yang lalu dikodekan) → PRA. Apa pun keputusannya, tulis contohnya di tabel abu-abu. **Diganti di v0.3: semua pembuatan diagram → PRA**, tanpa melihat apakah diagram itu masuk ke dokumen.
 3. **Kirim/kumpulkan.** Aturan sekarang sudah membedakan "kumpulkan tugas / unggah berkas" (ADM) dan "kirim ... ke orang tertentu" (KOM). Pastikan kedua pelabel memahaminya: ada 12 kalimat ADM dan 11 kalimat KOM yang diawali kirim/kumpul/unggah.
 
 Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
@@ -92,3 +94,9 @@ Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 - **Urusan tugas divisi** (cek jobdesc, tukar jadwal piket, perbarui status di trello) dan **pelaporan ke lembaga** (lapor rekening ke bagian keuangan, lapor nilai ke pemberi beasiswa) → ADM.
 - **Kalimat tidak jelas** ("tanggal 1 volun mobilisasi") → ADM.
 
+## Riwayat perubahan
+
+| Versi | Tanggal | Perubahan |
+|---|---|---|
+| 0.2 | 7 Desember 2026 | Aturan dari percobaan 50 kalimat dan diskusi 57 kalimat; ketiga pertanyaan terbuka diputuskan. Dipakai untuk melabeli `tasks_labeled.csv`. |
+| 0.3 | 15 Desember 2026 | Keputusan tim saat meninjau kategori skenario simulasi: **membuat diagram (UML, ERD, flowchart, diagram alir, wireframe) → PRA**, juga bila diagram itu bagian dari laporan (sebelumnya TUL). Contoh "bikin diagram alir proses bisnis" dipindah dari TUL ke PRA. Mempelajari diagram tetap BEL. |

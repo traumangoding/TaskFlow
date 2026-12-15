@@ -1,71 +1,71 @@
 skenario,penyusun,id_asal,tugas,nama,kategori_penyusun,prediksi_model,catatan,kategori_final
-s01,ATW,s01,5,Kerjakan tugas GSLC mata kuliah semester 1 di BINUSMAYA,PRA,ADM,"GSLC: PRA di sini, ADM di s39#6 (KH) - samakan",
-s02,ATW,s02,3,Ikut kegiatan penanaman 18 pohon untuk proyek kampus SDG 13,PRA,TUL,kegiatan lapangan: PRA? (bukan kategori belajar/tulis/kom/adm yang jelas),
-s02,ATW,s02,5,Unggah laporan akhir proyek sustainability ke BINUSMAYA,ADM,TUL,,
-s04,ATW,s04,3,Kerjakan latihan pemrograman dasar Kotlin untuk modul beasiswa,PRA,BEL,,
-s05,ATW,s05,4,Buat storyboard 6 panel masalah pembagian kerja kelompok di Canva,PRA,KOM,,
-s06,ATW,s06,3,Susun cheat sheet materi Double Linked List dan Binary Search Tree,TUL,PRA,,
-s07,ATW,s07,4,Ikut kegiatan sosial pengabdian masyarakat di yayasan bersama komunitas,PRA,KOM,kegiatan lapangan: PRA?,
-s10,ATW,s10,1,Riset kebutuhan pengguna lansia dan fitur utama aplikasi ElderCare+,BEL,PRA,,
-s11,ATW,s11,6,Kumpulkan link repositori dan demo web RangkulMap untuk ITechnoCup,ADM,PRA,,
-s12,ATW,s12,3,Kompilasi Team Reference Document (TRD) algoritma multi-bahasa di Overleaf LaTeX,TUL,PRA,,
-s12,ATW,s12,4,Latihan soal pemrograman kompetitif bersama teman tim jelang INC,KOM,KOM,"latihan soal bersama teman: KOM di sini, BEL di s38#10 - samakan",
-s12,ATW,s12,6,Ikut babak penyisihan kompetisi pemrograman INC secara daring,PRA,BEL,,
-s13,ATW,s13,1,Riset daftar perusahaan untuk sponsorship sebagai quest onboarding BNCC,BEL,TUL,,
-s13,ATW,s13,3,Kerjakan quest perencanaan proyek UI/UX LnT untuk divisi RnD BNCC,PRA,TUL,,
-s14,ATW,s14,3,Kerjakan tugas latihan pemrograman berorientasi objek Java 17 di Eclipse,PRA,BEL,,
-s15,ATW,s15,4,Latihan penyampaian materi presentasi jaringan bersama teman kelompok,KOM,KOM,"latihan presentasi bersama teman: KOM di sini, BEL di s38#10 - samakan",
-s16,ATW,s16,3,Siapkan poin motivasi dan strategi pendampingan belajar untuk wawancara Mentor Beasiswa SASC,TUL,BEL,,
-s17,ATW,s17,4,Tulis bagian kajian teori pemberdayaan ekonomi dan keterkaitan SDG 1 serta SDG 10,TUL,BEL,,
-s17,ATW,s17,5,Rapikan format dan kumpulkan laporan akhir kelompok CB Agama,ADM,TUL,,
-s18,ATW,s18,1,"Susun cheat sheet Analisis Algoritma materi Divide and Conquer, Amortized, dan Greedy",TUL,BEL,,
-s18,ATW,s18,3,Buat diagram visual algoritma Dijkstra dan Traveling Salesperson Problem untuk slide,PRA,PRA,diagram untuk slide: PRA; periksa pedoman,
-s19,ATW,s19,4,Cek pengumuman jadwal presentasi di grup aktivis BNCC Jumat pagi,ADM,KOM,cek pengumuman di grup: ADM atau KOM?,
-s19,ATW,s19,6,Buat Event Card bersama kelompok dan latihan membawakan acara sebagai MC BNCConnect,PRA,KOM,,
-s20,ATW,s20,2,Pantau konfirmasi kerja sama dan jadwal unggah poster media partner seminar,KOM,ADM,,
-s21,KH,s01,1,Siapkan jawaban wawancara panitia HIMTI divisi Care dan Design,BEL,TUL,,
-s21,KH,s01,4,Coding program C latihan file processing dan sorting,PRA,BEL,,
-s22,KH,s02,1,Analisis alur pemesanan aplikasi belanja dan pesan-antar makanan,BEL,ADM,,
-s22,KH,s02,3,Gambar Use Case dan Activity Diagram alur sistem,PRA,PRA,diagram UML: PRA; pedoman v0.2 'diagram bagian dokumen -> TUL' - periksa,
-s22,KH,s02,4,Gambar Class dan Sequence Diagram alur transaksi,PRA,PRA,diagram UML: PRA; periksa pedoman,
-s23,KH,s03,2,Ikut kegiatan lapangan penanaman pohon mangga di lokasi mitra,PRA,KOM,kegiatan lapangan: PRA?,
-s23,KH,s03,4,Coding proyek AOL Algoritma dan Pemrograman bahasa C,PRA,BEL,,
-s23,KH,s03,5,Unggah kode sumber dan laporan AOL bahasa C,ADM,TUL,,
-s25,KH,s05,1,Daftar panitia divisi Seminar dan Workshop acara HISHOT,ADM,KOM,,
-s25,KH,s05,2,Daftar panitia acara TECHFEST kampus,ADM,KOM,,
-s25,KH,s05,3,Siapkan jawaban studi kasus dan prioritas kerja untuk wawancara panitia,BEL,KOM,,
-s26,KH,s06,2,Siapkan poin jawaban untuk wawancara tugas CB Kewarganegaraan,BEL,TUL,,
-s28,KH,s08,5,Unggah laporan studi kasus Scientific Computing ke LMS,ADM,KOM,,
-s29,KH,s09,5,Unggah arsip kode proyek website ke portal pengumpulan,ADM,PRA,,
-s30,KH,s10,1,Daftar open recruitment panitia PKM HIMTI,ADM,KOM,,
-s31,KH,s11,6,Siapkan lembar rekap data pesanan pre-order,ADM,PRA,,
-s32,KH,s12,1,Balas pesan pembeli dan catat pesanan pre-order snack dan lanyard,KOM,ADM,,
-s32,KH,s12,4,Ikut briefing teknis pelaksanaan workshop Python bersama panitia,KOM,BEL,,
-s32,KH,s12,5,Jalankan tugas panitia pada hari pelaksanaan kegiatan PKM,PRA,KOM,jalankan tugas panitia: PRA?,
-s33,KH,s13,2,Daftar seleksi open recruitment tim pemrograman kompetitif ICPC,ADM,KOM,,
-s34,KH,s14,5,Unggah video Reels tugas kolaborasi BINUS CSP,ADM,PRA,,
-s35,KH,s15,1,"Latihan query SQL (DDL, DML, JOIN, UNION, VIEW) di XAMPP MySQL",PRA,BEL,,
-s35,KH,s15,3,Ikut kuis mata kuliah Database Systems,PRA,BEL,ikut kuis: PRA atau BEL?,
-s35,KH,s15,6,Unggah lembar jawaban hitungan subnetting ke LMS,ADM,PRA,,
-s36,KH,s16,1,Lengkapi administrasi pendaftaran tim lomba ICPC,ADM,KOM,,
-s37,KH,s17,7,Unggah laporan kelompok Computer Networks dan Computational Physics,ADM,BEL,,
-s38,KH,s18,10,Latihan presentasi demo proyek AOL bersama teman kelompok,BEL,KOM,"latihan bersama teman: BEL di sini, KOM di s12#4/s15#4 - samakan",
-s39,KH,s19,1,Daftar volunteer TFISC divisi Community Program Health and Environment,ADM,PRA,,
-s39,KH,s19,6,Kerjakan tugas GSLC dan cek pengumuman tugas di portal kuliah,ADM,ADM,"GSLC: ADM di sini, PRA di s01#5 (ATW) - samakan",
-s40,KH,s20,5,Kirim surat resmi dan proposal kegiatan PKM ke pihak sekolah,KOM,ADM,,
-s41,KH,s21,2,Jalankan acara pengabdian kepada masyarakat sebagai ketua program kerja,PRA,KOM,jalankan acara pengabdian: PRA?,
-s42,S,s01,3,kerjakan tugas teori graf,PRA,BEL,,
-s42,S,s01,4,rancang konsep acara dan maskot organisasi,TUL,PRA,rancang konsep acara dan maskot: TUL? (desain -> PRA menurut pedoman?),
-s42,S,s01,5,buat materi promosi acara organisasi,PRA,TUL,,
-s43,MEDT,s01,3,Wawancara staf kebersihan kantin soal sampah makanan,KOM,ADM,,
-s43,MEDT,s01,5,Buat diagram Activity dan Use Case alur pesan tiket bioskop,PRA,TUL,diagram UML: PRA; periksa pedoman,
-s43,MEDT,s01,6,Buat diagram Sequence alur pesan tiket bioskop,PRA,TUL,diagram UML: PRA; periksa pedoman,
-s44,MEDT,s02,1,Diskusi ide konsep bisnis marketplace sewa kostum peer-to-peer,KOM,BEL,,
-s44,MEDT,s02,2,Susun fitur utama prototipe seperti Virtual Try-On dan Size Prediction,TUL,PRA,,
-s44,MEDT,s02,5,"Eksplorasi generasi UI pakai Uizard, Relume, dan v0 untuk referensi tampilan",BEL,PRA,,
-s46,MEDT,s04,6,Survei lapangan ke toko pakaian bekas di area Alam Sutera untuk data tambahan,KOM,PRA,,
-s47,MEDT,s05,1,Lengkapi profil pendaftaran dan verifikasi anggota tim untuk kompetisi COMPFEST 18,ADM,KOM,,
-s48,MEDT,s06,6,Kerjakan tugas mata kuliah Basic Statistic kelas LM01,PRA,BEL,,
-s49,MEDT,s07,3,Diskusi ide aplikasi peminjaman alat warga berbasis QR code untuk kelurahan,KOM,ADM,,
-s50,MEDT,s08,5,Kerjakan bagian proyek mini onboarding organisasi divisi Kesehatan & Lingkungan,PRA,KOM,,
-s50,MEDT,s08,6,Analisis pengelolaan sampah pedagang kaki lima di sekitar area kampus,TUL,ADM,,
+s01,ATW,s01,5,Kerjakan tugas GSLC mata kuliah semester 1 di BINUSMAYA,PRA,ADM,"GSLC: PRA di sini, ADM di s39#6 (KH) - samakan",ADM
+s02,ATW,s02,3,Ikut kegiatan penanaman 18 pohon untuk proyek kampus SDG 13,PRA,TUL,kegiatan lapangan: PRA? (bukan kategori belajar/tulis/kom/adm yang jelas),ADM
+s02,ATW,s02,5,Unggah laporan akhir proyek sustainability ke BINUSMAYA,ADM,TUL,,ADM
+s04,ATW,s04,3,Kerjakan latihan pemrograman dasar Kotlin untuk modul beasiswa,PRA,BEL,,BEL
+s05,ATW,s05,4,Buat storyboard 6 panel masalah pembagian kerja kelompok di Canva,PRA,KOM,,PRA
+s06,ATW,s06,3,Susun cheat sheet materi Double Linked List dan Binary Search Tree,TUL,PRA,,TUL
+s07,ATW,s07,4,Ikut kegiatan sosial pengabdian masyarakat di yayasan bersama komunitas,PRA,KOM,kegiatan lapangan: PRA?,ADM
+s10,ATW,s10,1,Riset kebutuhan pengguna lansia dan fitur utama aplikasi ElderCare+,BEL,PRA,,BEL
+s11,ATW,s11,6,Kumpulkan link repositori dan demo web RangkulMap untuk ITechnoCup,ADM,PRA,,ADM
+s12,ATW,s12,3,Kompilasi Team Reference Document (TRD) algoritma multi-bahasa di Overleaf LaTeX,TUL,PRA,,TUL
+s12,ATW,s12,4,Latihan soal pemrograman kompetitif bersama teman tim jelang INC,KOM,KOM,"latihan soal bersama teman: KOM di sini, BEL di s38#10 - samakan",BEL
+s12,ATW,s12,6,Ikut babak penyisihan kompetisi pemrograman INC secara daring,PRA,BEL,,ADM
+s13,ATW,s13,1,Riset daftar perusahaan untuk sponsorship sebagai quest onboarding BNCC,BEL,TUL,,BEL
+s13,ATW,s13,3,Kerjakan quest perencanaan proyek UI/UX LnT untuk divisi RnD BNCC,PRA,TUL,,PRA
+s14,ATW,s14,3,Kerjakan tugas latihan pemrograman berorientasi objek Java 17 di Eclipse,PRA,BEL,,BEL
+s15,ATW,s15,4,Latihan penyampaian materi presentasi jaringan bersama teman kelompok,KOM,KOM,"latihan presentasi bersama teman: KOM di sini, BEL di s38#10 - samakan",BEL
+s16,ATW,s16,3,Siapkan poin motivasi dan strategi pendampingan belajar untuk wawancara Mentor Beasiswa SASC,TUL,BEL,,BEL
+s17,ATW,s17,4,Tulis bagian kajian teori pemberdayaan ekonomi dan keterkaitan SDG 1 serta SDG 10,TUL,BEL,,TUL
+s17,ATW,s17,5,Rapikan format dan kumpulkan laporan akhir kelompok CB Agama,ADM,TUL,,ADM
+s18,ATW,s18,1,"Susun cheat sheet Analisis Algoritma materi Divide and Conquer, Amortized, dan Greedy",TUL,BEL,,TUL
+s18,ATW,s18,3,Buat diagram visual algoritma Dijkstra dan Traveling Salesperson Problem untuk slide,PRA,PRA,diagram untuk slide: PRA; periksa pedoman,PRA
+s19,ATW,s19,4,Cek pengumuman jadwal presentasi di grup aktivis BNCC Jumat pagi,ADM,KOM,cek pengumuman di grup: ADM atau KOM?,KOM
+s19,ATW,s19,6,Buat Event Card bersama kelompok dan latihan membawakan acara sebagai MC BNCConnect,PRA,KOM,,TUL
+s20,ATW,s20,2,Pantau konfirmasi kerja sama dan jadwal unggah poster media partner seminar,KOM,ADM,,KOM
+s21,KH,s01,1,Siapkan jawaban wawancara panitia HIMTI divisi Care dan Design,BEL,TUL,,BEL
+s21,KH,s01,4,Coding program C latihan file processing dan sorting,PRA,BEL,,BEL
+s22,KH,s02,1,Analisis alur pemesanan aplikasi belanja dan pesan-antar makanan,BEL,ADM,,BEL
+s22,KH,s02,3,Gambar Use Case dan Activity Diagram alur sistem,PRA,PRA,diagram UML: PRA; pedoman v0.2 'diagram bagian dokumen -> TUL' - periksa,PRA
+s22,KH,s02,4,Gambar Class dan Sequence Diagram alur transaksi,PRA,PRA,diagram UML: PRA; periksa pedoman,PRA
+s23,KH,s03,2,Ikut kegiatan lapangan penanaman pohon mangga di lokasi mitra,PRA,KOM,kegiatan lapangan: PRA?,ADM
+s23,KH,s03,4,Coding proyek AOL Algoritma dan Pemrograman bahasa C,PRA,BEL,,PRA
+s23,KH,s03,5,Unggah kode sumber dan laporan AOL bahasa C,ADM,TUL,,ADM
+s25,KH,s05,1,Daftar panitia divisi Seminar dan Workshop acara HISHOT,ADM,KOM,,ADM
+s25,KH,s05,2,Daftar panitia acara TECHFEST kampus,ADM,KOM,,ADM
+s25,KH,s05,3,Siapkan jawaban studi kasus dan prioritas kerja untuk wawancara panitia,BEL,KOM,,BEL
+s26,KH,s06,2,Siapkan poin jawaban untuk wawancara tugas CB Kewarganegaraan,BEL,TUL,,BEL
+s28,KH,s08,5,Unggah laporan studi kasus Scientific Computing ke LMS,ADM,KOM,,ADM
+s29,KH,s09,5,Unggah arsip kode proyek website ke portal pengumpulan,ADM,PRA,,ADM
+s30,KH,s10,1,Daftar open recruitment panitia PKM HIMTI,ADM,KOM,,ADM
+s31,KH,s11,6,Siapkan lembar rekap data pesanan pre-order,ADM,PRA,,PRA
+s32,KH,s12,1,Balas pesan pembeli dan catat pesanan pre-order snack dan lanyard,KOM,ADM,,KOM
+s32,KH,s12,4,Ikut briefing teknis pelaksanaan workshop Python bersama panitia,KOM,BEL,,KOM
+s32,KH,s12,5,Jalankan tugas panitia pada hari pelaksanaan kegiatan PKM,PRA,KOM,jalankan tugas panitia: PRA?,ADM
+s33,KH,s13,2,Daftar seleksi open recruitment tim pemrograman kompetitif ICPC,ADM,KOM,,ADM
+s34,KH,s14,5,Unggah video Reels tugas kolaborasi BINUS CSP,ADM,PRA,,ADM
+s35,KH,s15,1,"Latihan query SQL (DDL, DML, JOIN, UNION, VIEW) di XAMPP MySQL",PRA,BEL,,BEL
+s35,KH,s15,3,Ikut kuis mata kuliah Database Systems,PRA,BEL,ikut kuis: PRA atau BEL?,PRA
+s35,KH,s15,6,Unggah lembar jawaban hitungan subnetting ke LMS,ADM,PRA,,ADM
+s36,KH,s16,1,Lengkapi administrasi pendaftaran tim lomba ICPC,ADM,KOM,,ADM
+s37,KH,s17,7,Unggah laporan kelompok Computer Networks dan Computational Physics,ADM,BEL,,ADM
+s38,KH,s18,10,Latihan presentasi demo proyek AOL bersama teman kelompok,BEL,KOM,"latihan bersama teman: BEL di sini, KOM di s12#4/s15#4 - samakan",BEL
+s39,KH,s19,1,Daftar volunteer TFISC divisi Community Program Health and Environment,ADM,PRA,,ADM
+s39,KH,s19,6,Kerjakan tugas GSLC dan cek pengumuman tugas di portal kuliah,ADM,ADM,"GSLC: ADM di sini, PRA di s01#5 (ATW) - samakan",ADM
+s40,KH,s20,5,Kirim surat resmi dan proposal kegiatan PKM ke pihak sekolah,KOM,ADM,,KOM
+s41,KH,s21,2,Jalankan acara pengabdian kepada masyarakat sebagai ketua program kerja,PRA,KOM,jalankan acara pengabdian: PRA?,ADM
+s42,S,s01,3,kerjakan tugas teori graf,PRA,BEL,,BEL
+s42,S,s01,4,rancang konsep acara dan maskot organisasi,TUL,PRA,rancang konsep acara dan maskot: TUL? (desain -> PRA menurut pedoman?),PRA
+s42,S,s01,5,buat materi promosi acara organisasi,PRA,TUL,,TUL
+s43,MEDT,s01,3,Wawancara staf kebersihan kantin soal sampah makanan,KOM,ADM,,KOM
+s43,MEDT,s01,5,Buat diagram Activity dan Use Case alur pesan tiket bioskop,PRA,TUL,diagram UML: PRA; periksa pedoman,PRA
+s43,MEDT,s01,6,Buat diagram Sequence alur pesan tiket bioskop,PRA,TUL,diagram UML: PRA; periksa pedoman,PRA
+s44,MEDT,s02,1,Diskusi ide konsep bisnis marketplace sewa kostum peer-to-peer,KOM,BEL,,KOM
+s44,MEDT,s02,2,Susun fitur utama prototipe seperti Virtual Try-On dan Size Prediction,TUL,PRA,,PRA
+s44,MEDT,s02,5,"Eksplorasi generasi UI pakai Uizard, Relume, dan v0 untuk referensi tampilan",BEL,PRA,,BEL
+s46,MEDT,s04,6,Survei lapangan ke toko pakaian bekas di area Alam Sutera untuk data tambahan,KOM,PRA,,KOM
+s47,MEDT,s05,1,Lengkapi profil pendaftaran dan verifikasi anggota tim untuk kompetisi COMPFEST 18,ADM,KOM,,ADM
+s48,MEDT,s06,6,Kerjakan tugas mata kuliah Basic Statistic kelas LM01,PRA,BEL,,BEL
+s49,MEDT,s07,3,Diskusi ide aplikasi peminjaman alat warga berbasis QR code untuk kelurahan,KOM,ADM,,KOM
+s50,MEDT,s08,5,Kerjakan bagian proyek mini onboarding organisasi divisi Kesehatan & Lingkungan,PRA,KOM,,PRA
+s50,MEDT,s08,6,Analisis pengelolaan sampah pedagang kaki lima di sekitar area kampus,TUL,ADM,,BEL

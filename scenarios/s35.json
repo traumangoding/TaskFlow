@@ -8,7 +8,7 @@
   "kapasitas_bawaan": true,
   "sumber": "sumber/KH.txt:166",
   "tugas": [
-    {"id": 1, "nama": "Latihan query SQL (DDL, DML, JOIN, UNION, VIEW) di XAMPP MySQL", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 1, "nama": "Latihan query SQL (DDL, DML, JOIN, UNION, VIEW) di XAMPP MySQL", "kategori": "BEL", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "PRA"},
     {"id": 2, "nama": "Pelajari materi aljabar relasional dan REGEXP untuk persiapan kuis", "kategori": "BEL", "tenggat_hari": 3, "kepentingan": 3, "manfaat": 3, "durasi_menit": 90, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 3, "nama": "Ikut kuis mata kuliah Database Systems", "kategori": "PRA", "tenggat_hari": 4, "kepentingan": 3, "manfaat": 2, "durasi_menit": 60, "prasyarat": [1, 2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 4, "nama": "Kerjakan hitungan subnetting FLSM dan VLSM untuk tugas jaringan", "kategori": "PRA", "tenggat_hari": 5, "kepentingan": 3, "manfaat": 3, "durasi_menit": 120, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},

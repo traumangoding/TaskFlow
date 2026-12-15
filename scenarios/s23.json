@@ -9,7 +9,7 @@
   "sumber": "sumber/KH.txt:26",
   "tugas": [
     {"id": 1, "nama": "Koordinasi teknis kegiatan tanam pohon bersama teman panitia", "kategori": "KOM", "tenggat_hari": 1, "kepentingan": 2, "manfaat": 2, "durasi_menit": 45, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
-    {"id": 2, "nama": "Ikut kegiatan lapangan penanaman pohon mangga di lokasi mitra", "kategori": "PRA", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 180, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
+    {"id": 2, "nama": "Ikut kegiatan lapangan penanaman pohon mangga di lokasi mitra", "kategori": "ADM", "tenggat_hari": 2, "kepentingan": 3, "manfaat": 2, "durasi_menit": 180, "prasyarat": [1], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"], "kategori_penyusun": "PRA"},
     {"id": 3, "nama": "Tulis ringkasan dan dokumentasi kegiatan PKM lingkungan", "kategori": "TUL", "tenggat_hari": 4, "kepentingan": 2, "manfaat": 2, "durasi_menit": 60, "prasyarat": [2], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 4, "nama": "Coding proyek AOL Algoritma dan Pemrograman bahasa C", "kategori": "PRA", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 3, "durasi_menit": 180, "prasyarat": [], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
     {"id": 5, "nama": "Unggah kode sumber dan laporan AOL bahasa C", "kategori": "ADM", "tenggat_hari": 6, "kepentingan": 3, "manfaat": 1, "durasi_menit": 20, "prasyarat": [4], "perkiraan": ["kepentingan", "manfaat", "durasi_menit"]},
