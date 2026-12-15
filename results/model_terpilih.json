@@ -1,9 +1,9 @@
 {
-  "model": "regresi_logistik",
-  "akurasi_cv": 0.8653,
-  "f1_makro_cv": 0.8635,
+  "model": "svm_linear",
+  "akurasi_cv": 0.868,
+  "f1_makro_cv": 0.8664,
   "parameter": {
-    "clf__C": 3.0,
+    "clf__C": 1.0,
     "preprocess": "ringan",
     "tfidf": "kata+karakter, sublinear_tf"
   },

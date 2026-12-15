@@ -1,0 +1,41 @@
+params,mean_test_akurasi,std_test_akurasi,mean_test_f1_makro
+"{""clf__alpha"": 1.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata""}",0.8423,0.0164,0.8393
+"{""clf__alpha"": 1.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata, sublinear_tf""}",0.8423,0.0164,0.8393
+"{""clf__alpha"": 0.3, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter""}",0.8423,0.0152,0.8408
+"{""clf__alpha"": 0.3, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8423,0.0165,0.8407
+"{""clf__alpha"": 0.3, ""preprocess"": ""ringan"", ""tfidf"": ""kata, sublinear_tf""}",0.8417,0.0174,0.8392
+"{""clf__alpha"": 0.5, ""preprocess"": ""ringan"", ""tfidf"": ""kata""}",0.841,0.0156,0.8385
+"{""clf__alpha"": 0.3, ""preprocess"": ""ringan"", ""tfidf"": ""kata""}",0.841,0.0183,0.8385
+"{""clf__alpha"": 0.5, ""preprocess"": ""ringan"", ""tfidf"": ""kata, sublinear_tf""}",0.8404,0.0145,0.8378
+"{""clf__alpha"": 0.5, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter""}",0.8397,0.0153,0.8374
+"{""clf__alpha"": 0.5, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8377,0.0162,0.8356
+"{""clf__alpha"": 0.1, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter""}",0.8364,0.0127,0.8348
+"{""clf__alpha"": 1.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter""}",0.8357,0.0197,0.8331
+"{""clf__alpha"": 0.1, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8351,0.0145,0.8335
+"{""clf__alpha"": 1.0, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8344,0.0192,0.8318
+"{""clf__alpha"": 0.05, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter""}",0.8325,0.0104,0.8309
+"{""clf__alpha"": 0.05, ""preprocess"": ""ringan"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8311,0.0119,0.8296
+"{""clf__alpha"": 1.0, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata, sublinear_tf""}",0.8226,0.0082,0.819
+"{""clf__alpha"": 0.3, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata, sublinear_tf""}",0.8226,0.0181,0.8202
+"{""clf__alpha"": 0.3, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata""}",0.8226,0.0181,0.8202
+"{""clf__alpha"": 1.0, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata""}",0.8219,0.0078,0.8183
+"{""clf__alpha"": 0.5, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata""}",0.8219,0.0157,0.8187
+"{""clf__alpha"": 0.1, ""preprocess"": ""ringan"", ""tfidf"": ""kata""}",0.8219,0.0232,0.82
+"{""clf__alpha"": 0.1, ""preprocess"": ""ringan"", ""tfidf"": ""kata, sublinear_tf""}",0.8213,0.0235,0.8194
+"{""clf__alpha"": 0.5, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata, sublinear_tf""}",0.8213,0.0153,0.818
+"{""clf__alpha"": 1.0, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter""}",0.8206,0.0157,0.8172
+"{""clf__alpha"": 1.0, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.82,0.0179,0.8167
+"{""clf__alpha"": 0.3, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter""}",0.8173,0.0176,0.8149
+"{""clf__alpha"": 0.05, ""preprocess"": ""ringan"", ""tfidf"": ""kata""}",0.8167,0.0195,0.815
+"{""clf__alpha"": 0.05, ""preprocess"": ""ringan"", ""tfidf"": ""kata, sublinear_tf""}",0.816,0.0189,0.8143
+"{""clf__alpha"": 0.3, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8154,0.018,0.8129
+"{""clf__alpha"": 0.5, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8141,0.0184,0.8111
+"{""clf__alpha"": 0.1, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata, sublinear_tf""}",0.8134,0.0197,0.8115
+"{""clf__alpha"": 0.5, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter""}",0.8134,0.0182,0.8102
+"{""clf__alpha"": 0.1, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata""}",0.8121,0.0185,0.8103
+"{""clf__alpha"": 0.1, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8121,0.0239,0.8104
+"{""clf__alpha"": 0.1, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter""}",0.8108,0.0249,0.809
+"{""clf__alpha"": 0.05, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata, sublinear_tf""}",0.8068,0.0233,0.8054
+"{""clf__alpha"": 0.05, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata""}",0.8062,0.0233,0.8048
+"{""clf__alpha"": 0.05, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter, sublinear_tf""}",0.8029,0.0201,0.8011
+"{""clf__alpha"": 0.05, ""preprocess"": ""penuh (stopword+stemming)"", ""tfidf"": ""kata+karakter""}",0.8022,0.0202,0.8004

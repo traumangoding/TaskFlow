@@ -21,6 +21,7 @@ Semua skrip dijalankan dari akar repositori. Pasang dulu: `pip install -r requir
 | 7. Diskusikan kalimat berbeda, isi kolom `label_final` dan `alasan` | A1, A2, K | `data/interim/kalimat_berbeda.csv` | Semua baris berbeda punya `label_final` |
 | 8. Gabungkan + cek Gerbang 1 | A1 | `python scripts/03_buat_tasks_labeled.py` | `data/processed/tasks_labeled.csv` |
 | 9. Bagi 80:20 berstrata, SEKALI | A1 | `python scripts/04_bagi_data.py` | `train.csv`, `test.csv` |
+| 10. Revisi label pedoman v0.3 (pembagian tidak berubah) | A1 | `python scripts/06_revisi_label.py` | 16 label di `tasks_labeled.csv`, `train.csv`, `test.csv` diganti sesuai `data/interim/revisi_label_v03.csv` |
 
 ### Alat pelabelan
 
@@ -38,7 +39,7 @@ python -m ml.train      # CV + GridSearchCV pada train.csv, simpan models/taskfl
 python -m ml.evaluate   # evaluasi SEKALI pada test.csv
 ```
 
-Hasil: regresi logistik (TF-IDF kata + karakter, pra-pemrosesan ringan), akurasi CV 0,865, akurasi uji 0,895. Rincian di `docs/hasil_model.md`.
+Hasil (label pedoman v0.3, 15 Desember 2026): SVM linear (TF-IDF kata + karakter, pra-pemrosesan ringan), akurasi CV 0,868, akurasi uji 0,908. Hasil v0.2 (regresi logistik, uji 0,895) diarsipkan di `results/arsip_v02/`. Rincian di `docs/hasil_model.md`.
 Muat model dari akar repositori: `joblib.load("models/taskflow_clf.joblib").predict(["bikin laporan praktikum"])`.
 
 ## Backend (FastAPI + MySQL)

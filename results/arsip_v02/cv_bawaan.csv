@@ -1,0 +1,3 @@
+model,akurasi_cv,akurasi_sd,f1_makro_cv,f1_makro_sd
+naive_bayes,0.8219,0.0078,0.8183,0.0099
+svm_linear,0.8463,0.0154,0.843,0.0169

@@ -1,0 +1,17 @@
+id,kalimat,label_lama,label_baru,aturan_v03
+t0091,bikin diagram alir proses bisnis,TUL,PRA,membuat diagram -> PRA
+t0167,susun flowchart alur sistem informasi,TUL,PRA,membuat diagram -> PRA
+t0515,gambar diagram use case untuk laporan,TUL,PRA,membuat diagram -> PRA
+t0872,susun diagram erd untuk tugas basis data,TUL,PRA,membuat diagram -> PRA
+t0899,buat flowchart proses bisnis di draw io,TUL,PRA,membuat diagram -> PRA
+t1815,susun use case diagram sistem perpustakaan,TUL,PRA,membuat diagram -> PRA
+t0763,latihan debat mosi ekonomi dengan tim,KOM,BEL,latihan bersama orang lain -> BEL
+t1092,latihan menjawab pertanyaan sidang dengan teman,KOM,BEL,latihan bersama orang lain -> BEL
+t1731,simulasi wawancara bersama teman dekat,KOM,BEL,latihan bersama orang lain -> BEL
+t1886,latihan peran mc dengan tim acara,KOM,BEL,latihan bersama orang lain -> BEL
+t1470,latih kompak dengan tim paduan suara kampus,KOM,BEL,latihan bersama orang lain -> BEL
+t1759,latihan wawancara dengan simulasi HRD,KOM,BEL,latihan bersama orang lain -> BEL
+t1542,latihan negosiasi untuk simulasi bisnis,KOM,BEL,latihan bersama orang lain -> BEL
+t0643,jadi relawan registrasi di acara donor darah,KOM,ADM,menjalankan tugas relawan/panitia di kegiatan -> ADM
+t1779,volunteer usher mobilisasi,KOM,ADM,menjalankan tugas relawan/panitia di kegiatan -> ADM
+t1105,bantu panitia mengatur barisan peserta,KOM,ADM,menjalankan tugas relawan/panitia di kegiatan -> ADM

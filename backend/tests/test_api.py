@@ -19,7 +19,8 @@ def test_health(client):
 def test_classify(client):
     r = client.post("/classify", json={"teks": "bayar ukt semester ini"}).json()
     assert r["kategori"] == "ADM"
-    assert abs(sum(r["probabilitas"].values()) - 1) < 1e-3
+    if r["probabilitas"] is not None:  # SVM linear tidak punya predict_proba -> null
+        assert abs(sum(r["probabilitas"].values()) - 1) < 1e-3
 
 
 def test_buat_dan_daftar_tugas_dengan_kategori(client):

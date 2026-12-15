@@ -1,5 +1,7 @@
 # Hasil model klasifikasi (Minggu 2)
 
+> **Pembaruan 15 Desember 2026:** label direvisi ke pedoman v0.3 dan model dilatih ulang. Hasil yang berlaku ada di **bagian 5**. Bagian 1–4 adalah hasil versi v0.2; berkasnya diarsipkan di `results/arsip_v02/`.
+
 Data: `train.csv` 1.522 kalimat untuk pelatihan dan pemilihan model; `test.csv` 381 kalimat, dipakai **satu kali** setelah model dipilih (7 Desember 2026).
 Validasi silang: 5-lipatan berstrata, `random_state=42`. Versi pustaka di `requirements.txt`.
 
@@ -75,3 +77,38 @@ Gambar matriks kebingungan: `results/matriks_kebingungan_regresi_logistik.png` (
 
 Kata berbobot tertinggi per kategori (`results/kata_berbobot.csv`): BEL baca, pelajari, tonton, latihan · TUL tulis, susun, laporan · PRA hitung, data, uji, rancang · KOM tim, teman, kepada, hubungi, rapat, grup, dosen · ADM beli, ambil, cek, bayar, isi, belanja, kos.
 Bobot fitur ini menunjukkan model memang bertumpu pada kata kerja utama, sejalan dengan prinsip pedoman. Satu pengecualian: kata "dosen" dan "teman" menarik prediksi ke KOM walaupun kata kerjanya administratif.
+
+## 5. Revisi label pedoman v0.3 dan pelatihan ulang (15 Desember 2026)
+
+**Alasan.** Saat meninjau kategori skenario simulasi, tim mengubah empat aturan pedoman (lihat Riwayat perubahan di `docs/pedoman_label.md`): membuat diagram → PRA, latihan bersama orang lain → BEL, cek pengumuman → ADM, menjalankan tugas di kegiatan lapangan atau kepanitiaan → ADM. Agar dataset konsisten dengan pedoman, 16 kalimat dilabel ulang (`data/interim/revisi_label_v03.csv`; 13 di data latih, 3 di data uji). Revisi ini berasal dari keputusan aturan, **bukan** dari melihat kesalahan model. Pembagian latih/uji tidak berubah.
+
+**Prosedur.** `python scripts/06_revisi_label.py`, lalu `python -m ml.train` (aturan pemilihan sama: akurasi CV tertinggi), lalu `python -m ml.evaluate --paksa`. Data uji kini dipakai **dua kali** (v0.2 dan v0.3); keduanya dilaporkan.
+
+### CV 5-lipatan setelah GridSearchCV (`results/cv_gridsearch.csv`)
+
+| Model | Akurasi CV | F1 makro CV | Parameter terbaik |
+|---|---|---|---|
+| Multinomial NB | 0,847 ± 0,015 | 0,846 | alpha=0,3; ringan; kata + karakter |
+| **SVM linear (terpilih)** | **0,868 ± 0,022** | **0,866** | C=1,0; ringan; kata + karakter, sublinear_tf |
+| Regresi logistik | 0,867 ± 0,022 | 0,866 | C=3,0; ringan; kata + karakter |
+
+Model terpilih berganti dari regresi logistik ke SVM linear karena aturan pemilihan (akurasi CV tertinggi). Selisihnya 0,0007, jauh di bawah simpangan baku antarlipatan, jadi keduanya praktis setara.
+
+### Data uji (`results/evaluasi_test.csv`)
+
+| Model | Akurasi | Presisi makro | Recall makro | F1 makro | Akurasi v0.2 (pembanding) |
+|---|---|---|---|---|---|
+| Multinomial NB | 0,861 | 0,861 | 0,862 | 0,859 | 0,890 |
+| **SVM linear (terpilih)** | **0,908** | **0,906** | **0,909** | **0,907** | 0,906 |
+| Regresi logistik | 0,898 | 0,896 | 0,898 | 0,896 | 0,895 |
+
+Per kategori, model terpilih (`results/laporan_per_kategori.csv`): BEL F1 0,960 · TUL 0,883 · PRA 0,874 · KOM 0,913 · ADM 0,903. Salah prediksi 35 dari 381 (`results/salah_prediksi.csv`).
+
+**Pemeriksaan kepekaan (apakah revisi label uji menaikkan skor?).** Model SVM v0.3 pada label uji lama (v0.2) mendapat 0,911, pada label baru 0,908. Model SVM v0.2 mendapat 0,906 pada label lama dan 0,903 pada label baru. Revisi tiga label uji hanya menggeser skor sekitar satu kalimat dan tidak menguntungkan model baru. Dari tiga kalimat uji yang dilabel ulang, model baru salah pada dua ("buat flowchart proses bisnis di draw io" → TUL, "latih kompak dengan tim paduan suara kampus" → KOM) dan benar pada satu ("volunteer usher mobilisasi" → ADM).
+
+**Naive Bayes turun** (0,890 → 0,861) karena GridSearch memilih pengaturan lain (alpha 0,3 dengan fitur karakter). NB tidak dipilih di kedua versi, jadi ini tidak memengaruhi aplikasi.
+
+**Akibat untuk aplikasi.** SVM linear tidak menghasilkan probabilitas. `POST /classify` tetap mengembalikan kategori, tetapi `probabilitas` bernilai `null`, sehingga antarmuka tidak bisa menampilkan tingkat keyakinan kecuali model dikalibrasi atau regresi logistik dipakai untuk aplikasi.
+
+**Yang ditulis di Metode:** label direvisi satu kali setelah evaluasi pertama karena perubahan pedoman (bukan karena kesalahan model), data uji dipakai dua kali, dan hasil kedua versi dilaporkan beserta pemeriksaan kepekaan di atas.
+

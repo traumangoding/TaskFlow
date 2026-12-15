@@ -170,7 +170,7 @@ t0254,bersihkan kamar kos,ADM
 t0211,urus kartu BPJS yang akan kedaluwarsa,ADM
 t0816,latihan debat untuk lomba antar kampus,BEL
 t0415,cetak surat keterangan aktif kuliah,ADM
-t1779,volunteer usher mobilisasi,KOM
+t1779,volunteer usher mobilisasi,ADM
 t1829,baca tulisan tentang kebijakan moneter bank sentral,BEL
 t1238,tulis permohonan peminjaman ruangan secara resmi,TUL
 t1610,baca kumpulan soal latihan statistika inferensial,BEL
@@ -309,7 +309,7 @@ t0676,tulis script presentasi lima menit,TUL
 t1395,tonton tutorial after effects untuk pemula,BEL
 t0699,hubungkan aplikasi ke basis data cloud,PRA
 t0525,baca tentang analisis rantai nilai Porter,BEL
-t1470,latih kompak dengan tim paduan suara kampus,KOM
+t1470,latih kompak dengan tim paduan suara kampus,BEL
 t0997,baca referensi tentang rantai pasok global,BEL
 t0831,samakan persepsi tema acara dengan divisi desain,KOM
 t0640,simak tutorial sql join dari kanal youtube,BEL
@@ -328,7 +328,7 @@ t0429,pelajari prinsip dasar enkripsi simetris,BEL
 t1880,pasang autentikasi JWT pada API,PRA
 t1072,hubungkan front end dengan back end,PRA
 t0244,ambil jatah makan di kantin beasiswa,ADM
-t0899,buat flowchart proses bisnis di draw io,TUL
+t0899,buat flowchart proses bisnis di draw io,PRA
 t0322,cutting stiker untuk proyek branding,PRA
 t0723,sampaikan kendala proyek ke ketua tim,KOM
 t1457,minum vitamin setiap pagi,ADM

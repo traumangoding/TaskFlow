@@ -1,6 +1,6 @@
 # Pedoman Pelabelan TaskFlow AI
 
-Versi 0.3 (15 Desember 2026). Versi 0.2 (7 Desember 2026) disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda dan dipakai untuk dataset final; v0.3 mengubah aturan diagram (lihat Riwayat perubahan).
+Versi 0.3 (15 Desember 2026). Versi 0.2 (7 Desember 2026) disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda dan dipakai untuk dataset final; v0.3 mengubah aturan diagram, latihan bersama orang lain, cek pengumuman, dan kegiatan lapangan/kepanitiaan (lihat Riwayat perubahan).
 
 ## Prinsip
 
@@ -15,7 +15,7 @@ Versi 0.3 (15 Desember 2026). Versi 0.2 (7 Desember 2026) disepakati setelah per
 
 Memahami materi atau menyiapkan diri (membaca, menonton, menghafal, latihan untuk persiapan, ikut seminar). Tidak menghasilkan produk yang dikumpulkan.
 
-Contoh: tonton pembahasan latihan soal olimpiade | baca bab tentang teori produksi mikroekonomi | pelajari konsep normalisasi basis data | pelajari teori warna untuk poster | ulang materi hukum Newton sebelum kuis | pelajari model OSI layer per layer | latihan menulis kueri mongodb | baca panduan APA untuk sitasi
+Contoh: tonton pembahasan latihan soal olimpiade | latihan debat mosi ekonomi dengan tim | baca bab tentang teori produksi mikroekonomi | pelajari konsep normalisasi basis data | pelajari teori warna untuk poster | ulang materi hukum Newton sebelum kuis | pelajari model OSI layer per layer | latihan menulis kueri mongodb | baca panduan APA untuk sitasi
 
 ### TUL: Menulis dan menyusun dokumen
 
@@ -33,11 +33,11 @@ Contoh: gambar diagram use case sistem perpustakaan | jalankan eksperimen pendul
 
 Berinteraksi dengan orang lain: menghubungi, membalas pesan atau email, rapat, diskusi, konsultasi, presentasi lisan.
 
-Contoh: bagi tugas dan tenggat di papan kanban | cek kesiapan pembicara tiga hari sebelum acara | buat janji temu dengan dosen penguji | simulasi wawancara bersama teman dekat | latihan menjawab pertanyaan tentang kelemahan diri | ikut kumpul perdana divisi acara | buat grup chat baru untuk proyek akhir | berlatih bicara di depan cermin sebelum presentasi
+Contoh: bagi tugas dan tenggat di papan kanban | cek kesiapan pembicara tiga hari sebelum acara | buat janji temu dengan dosen penguji | tanya panitia soal dress code acara | ikut kumpul perdana divisi acara | buat grup chat baru untuk proyek akhir | pimpin rapat koordinasi panitia
 
 ### ADM: Administrasi dan urusan rutin
 
-Urusan prosedural akademik atau pribadi: KRS, pembayaran, pendaftaran, berkas, perpanjangan, belanja, membersihkan, merawat barang.
+Urusan prosedural akademik atau pribadi: KRS, pembayaran, pendaftaran, berkas, perpanjangan, belanja, membersihkan, merawat barang, mengecek pengumuman, dan menjalankan tugas di kegiatan lapangan, sosial, pengabdian, atau kepanitiaan (v0.3).
 
 Contoh: isi saldo kartu transportasi | daftar sidang skripsi lewat sistem | klaim diskon mahasiswa pada platform belajar | cek nilai semester di portal kampus | verifikasi data nilai di portal akademik | cairkan uang beasiswa di bank | mengisi survei evaluasi dosen di portal | perpanjang stnk sepeda motor
 
@@ -58,6 +58,10 @@ Contoh: isi saldo kartu transportasi | daftar sidang skripsi lewat sistem | klai
 | "ikut rapat panitia" | KOM | Berinteraksi dengan orang |
 | "gambar diagram use case untuk laporan", "susun diagram erd", "buat flowchart proses bisnis", "gambar wireframe" | PRA | Membuat diagram adalah pekerjaan rancangan teknis, walaupun hasilnya ditempel di laporan atau slide (v0.3) |
 | "pelajari diagram uml use case", "kuasai pemetaan ER diagram ke tabel" | BEL | Mempelajari diagram, bukan membuatnya |
+| "latihan debat dengan tim", "simulasi wawancara bersama teman", "latihan presentasi bersama kelompok" | BEL | Tujuannya persiapan diri; kehadiran orang lain tidak mengubah kategori (v0.3) |
+| "bantu teman latihan presentasi", "ajak teman simulasi sidang" | KOM | Kata kerja utamanya membantu atau mengajak orang, bukan berlatih |
+| "cek pengumuman jadwal ujian", "cek pengumuman di grup angkatan" | ADM | Mengecek informasi rutin, di papan maupun di grup chat (v0.3) |
+| "ikut kegiatan penanaman pohon", "ikut pengabdian masyarakat", "jalankan tugas panitia saat acara", "jadi relawan registrasi" | ADM | Menjalankan tugas di kegiatan lapangan, sosial, atau kepanitiaan (v0.3). Rapat, koordinasi, dan menghubungi panitia tetap KOM; hanya hadir sebagai peserta acara tetap KOM |
 | Tugas pribadi tanpa kategori jelas ("beli bensin", "minum vitamin") | ADM | Urusan rutin |
 
 Sepuluh kalimat yang pernah ditaruh di kategori berbeda oleh anggota tim dipakai sebagai dasar aturan di atas. (Berkas `catatan_pembersihan.md` yang dirujuk versi sebelumnya belum ada di repositori; tambahkan bila masih disimpan.)
@@ -66,7 +70,7 @@ Sepuluh kalimat yang pernah ditaruh di kategori berbeda oleh anggota tim dipakai
 
 Ditemukan saat memeriksa data terhadap pedoman ini. Kategori di bawah adalah pengelompokan berkas sumber (`kategori_asal`), bukan label resmi.
 
-1. **Latihan bicara sendirian.** 16 kalimat di kelompok Komunikasi berbentuk latihan, misalnya "berlatih bicara di depan cermin sebelum presentasi", "latihan menjawab pertanyaan tentang kelemahan diri", "rekam video perkenalan diri untuk seleksi". Contoh KOM di atas memuat dua kalimat seperti ini, padahal aturan abu-abu menyebut "latihan ... → BEL" dan definisi KOM mensyaratkan interaksi dengan orang. Usulan: latihan sendirian → BEL; latihan bersama orang lain ("latihan debat dengan tim", "simulasi wawancara bersama teman") → KOM.
+1. **Latihan bicara sendirian.** 16 kalimat di kelompok Komunikasi berbentuk latihan, misalnya "berlatih bicara di depan cermin sebelum presentasi", "latihan menjawab pertanyaan tentang kelemahan diri", "rekam video perkenalan diri untuk seleksi". Contoh KOM di atas memuat dua kalimat seperti ini, padahal aturan abu-abu menyebut "latihan ... → BEL" dan definisi KOM mensyaratkan interaksi dengan orang. Usulan: latihan sendirian → BEL; latihan bersama orang lain ("latihan debat dengan tim", "simulasi wawancara bersama teman") → KOM. **Diganti di v0.3: semua latihan → BEL, juga bila bersama orang lain.**
 2. **Diagram, flowchart, wireframe.** 11 kalimat di kelompok Menulis ("susun diagram erd untuk tugas basis data", "buat flowchart proses bisnis di draw io", "bikin rancangan wireframe low fidelity di kertas"), sedangkan aturan abu-abu menaruh "bikin storyboard animasi" di PRA. Usulan: diagram/rancangan yang menjadi bagian dokumen atau laporan → TUL; rancangan yang langsung dipakai untuk membangun karya (desain antarmuka, skema yang lalu dikodekan) → PRA. Apa pun keputusannya, tulis contohnya di tabel abu-abu. **Diganti di v0.3: semua pembuatan diagram → PRA**, tanpa melihat apakah diagram itu masuk ke dokumen.
 3. **Kirim/kumpulkan.** Aturan sekarang sudah membedakan "kumpulkan tugas / unggah berkas" (ADM) dan "kirim ... ke orang tertentu" (KOM). Pastikan kedua pelabel memahaminya: ada 12 kalimat ADM dan 11 kalimat KOM yang diawali kirim/kumpul/unggah.
 
@@ -74,7 +78,7 @@ Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 
 **Aturan dari percobaan 50 kalimat (κ = 0,67; lihat `docs/hasil_percobaan_50.md`). Disepakati di v0.2, kecuali bagian mencatat yang diperjelas di bawah.**
 
-- Semua kalimat berawalan **latihan** (soal, menghitung, menulis kueri, ngoding) → BEL, kecuali latihan bersama orang lain (lihat pertanyaan terbuka 1). Hitungan yang dikerjakan untuk dikumpulkan atau dipakai ("hitung harga pokok produksi bulan ini") → PRA.
+- Semua kalimat berawalan **latihan** (soal, menghitung, menulis kueri, ngoding) → BEL, termasuk latihan bersama orang lain (v0.3; lihat pertanyaan terbuka 1). Hitungan yang dikerjakan untuk dikumpulkan atau dipakai ("hitung harga pokok produksi bulan ini") → PRA.
 - **Mencatat atau menandai materi** untuk dipahami sendiri ("tandai poin penting di slide", "catat poin penting dari webinar") → BEL. Menulis catatan untuk orang lain (notulen) → TUL.
 - **Bertanya atau berdiskusi langsung** ("ajukan pertanyaan di sesi q and a", "tanya penjelasan produk di stand", "bimbing adik asuh") → KOM, walaupun berlangsung di acara belajar. Hanya hadir dan menyimak → BEL.
 - **Membandingkan atau menganalisis konsep** ("bandingkan metode sorting") → BEL bila tidak disebut hasil kerja; PRA bila ada uji/eksperimen ("uji kecepatan merge sort dan quick sort di kode"); TUL bila hasilnya dokumen ("tulis perbandingan ...").
@@ -99,4 +103,4 @@ Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 | Versi | Tanggal | Perubahan |
 |---|---|---|
 | 0.2 | 7 Desember 2026 | Aturan dari percobaan 50 kalimat dan diskusi 57 kalimat; ketiga pertanyaan terbuka diputuskan. Dipakai untuk melabeli `tasks_labeled.csv`. |
-| 0.3 | 15 Desember 2026 | Keputusan tim saat meninjau kategori skenario simulasi: **membuat diagram (UML, ERD, flowchart, diagram alir, wireframe) → PRA**, juga bila diagram itu bagian dari laporan (sebelumnya TUL). Contoh "bikin diagram alir proses bisnis" dipindah dari TUL ke PRA. Mempelajari diagram tetap BEL. |
+| 0.3 | 15 Desember 2026 | Keputusan tim saat meninjau kategori skenario simulasi. (1) **Membuat diagram** (UML, ERD, flowchart, diagram alir, wireframe) → PRA, juga bila diagram itu bagian dari laporan (sebelumnya TUL). (2) **Latihan bersama orang lain** → BEL (sebelumnya KOM). (3) **Cek pengumuman**, juga di grup chat → ADM. (4) **Menjalankan tugas di kegiatan lapangan, sosial, pengabdian, atau kepanitiaan** → ADM (aturan baru). Contoh kategori disesuaikan. 16 kalimat dataset dilabel ulang (`data/interim/revisi_label_v03.csv`, 13 latih, 3 uji) dan model dilatih ulang. |
