@@ -24,7 +24,7 @@ METODE = {"penjadwal": susun_jadwal, "baseline": schedule_baseline}
 
 def prediksi_kategori(skenario_list):
     import joblib
-    model = joblib.load(os.environ.get("MODEL_PATH", "models/taskflow_clf.joblib"))
+    model = joblib.load(os.environ.get("MODEL_PATH", "models/taskflow_app.joblib"))
     nama = [t.nama for sk in skenario_list for t in sk.tugas]
     pred = iter(model.predict(nama)) if nama else iter([])
     return {(sk.id, t.id): str(next(pred)) for sk in skenario_list for t in sk.tugas}

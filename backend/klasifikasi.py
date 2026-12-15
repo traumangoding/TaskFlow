@@ -3,7 +3,7 @@ import os
 
 import joblib
 
-MODEL_PATH = os.environ.get("MODEL_PATH", "models/taskflow_clf.joblib")
+MODEL_PATH = os.environ.get("MODEL_PATH", "models/taskflow_app.joblib")
 _model = None
 
 

@@ -8,7 +8,8 @@ Pemakaian (dari akar repositori): python -m ml.train
    fitur (TF-IDF kata 1-2 gram; atau kata + karakter 2-5 gram) ikut disetel lewat CV.
 3. Model terbaik dipilih dari akurasi CV (bukan skor uji), dilatih ulang pada seluruh train.csv.
 Keluaran: results/cv_bawaan.csv, results/cv_gridsearch.csv, results/model_terpilih.json,
-models/kandidat_<nama>.joblib, models/taskflow_clf.joblib
+models/kandidat_<nama>.joblib, models/taskflow_clf.joblib (model penelitian terpilih),
+models/taskflow_app.joblib (model aplikasi: regresi logistik, karena punya probabilitas)
 """
 import json
 import os
@@ -77,6 +78,9 @@ def ringkas(params):
     return out
 
 
+MODEL_APLIKASI = "regresi_logistik"
+
+
 def main():
     df = pd.read_csv("data/processed/train.csv", encoding="utf-8-sig")
     X, y = df["kalimat"], df["label_final"]
@@ -123,6 +127,11 @@ def main():
             "parameter": json.loads(pilih.parameter_terbaik),
             "alasan": "akurasi CV 5-lipatan tertinggi pada train.csv (seri -> F1 makro); data uji tidak dipakai",
             "versi": {"scikit-learn": sklearn.__version__, "pandas": pd.__version__}, "random_state": SEED}
+    # Model aplikasi: regresi logistik (keputusan tim 15 Des 2026). Akurasinya praktis setara dengan
+    # model terpilih, dan hanya model ini yang memberi probabilitas untuk ditampilkan di antarmuka.
+    joblib.dump(terbaik[MODEL_APLIKASI], "models/taskflow_app.joblib")
+    info["model_aplikasi"] = {"model": MODEL_APLIKASI, "berkas": "models/taskflow_app.joblib",
+                              "alasan": "punya predict_proba untuk tingkat keyakinan di antarmuka"}
     json.dump(info, open("results/model_terpilih.json", "w"), indent=2)
     print(f"\nModel terpilih: {pilih.model} (akurasi CV {pilih.akurasi_cv:.4f}) -> models/taskflow_clf.joblib")
 

@@ -1,20 +1,27 @@
 ﻿id,kalimat,label_final,prediksi
 t0947,tambahkan nomor halaman dan daftar isi otomatis,TUL,ADM
 t0023,backup file kuliah ke cloud,PRA,ADM
+t0967,cocokkan saldo kas dengan bukti transaksi,PRA,ADM
 t1805,tulis skrip migrasi tabel,PRA,TUL
 t1754,latih keterampilan stop motion untuk tugas animasi,BEL,PRA
+t0378,catat deadline tugas di planner,ADM,TUL
+t1725,packing barang bawaan pulang,ADM,KOM
 t1204,tulis ulang nomor telepon darurat di dompet,ADM,TUL
+t1909,susun daftar target belajar tiga bulan ke depan,ADM,TUL
 t1757,format ulang tabel hasil di lampiran,TUL,PRA
 t1762,kumpulin karya ke google drive kelas,ADM,KOM
+t1332,jelaskan model bisnis kepada juri secara singkat,KOM,TUL
 t0881,kerjakan proyek akhir mata kuliah pbo,PRA,TUL
+t0027,dengarkan rekaman penjelasan dosen soal basis data,BEL,KOM
+t1883,sisihkan waktu istirahat sebelum rapat,ADM,KOM
 t0590,siapkan materi sharing untuk anggota komunitas,TUL,KOM
 t0453,bangun stan pameran untuk acara fakultas,PRA,KOM
-t1382,rapihin portofolio desain,PRA,TUL
 t1418,selesaikan konflik pada pull request,PRA,KOM
 t1529,cadangkan data proyek ke hard disk eksternal,ADM,PRA
 t1856,pantau respons peserta pada kuesioner,PRA,KOM
-t1220,potong rekaman wawancara menjadi klip pendek,PRA,ADM
 t0574,verifikasi saldo kas dengan bukti transaksi,PRA,ADM
+t1821,jelaskan fitur aplikasi kepada calon pengguna,KOM,PRA
+t0079,susun jurnal penyesuaian di software akuntansi,PRA,TUL
 t1380,selesaikan bagian metodologi penelitian,TUL,KOM
 t0251,buat file readme untuk repositori tugas,TUL,PRA
 t1264,cetak ulang tiga halaman yang tinta pudar,ADM,PRA
@@ -22,15 +29,19 @@ t0285,kerja kelompok analisis laporan keuangan,KOM,TUL
 t1785,setor tugas fisik ke loker dosen,ADM,KOM
 t0014,perbaiki resleting tas yang rusak,ADM,PRA
 t0033,tulis unit test untuk modul kalkulator,TUL,PRA
+t0986,buat deskripsi tugas untuk anggota tim,TUL,KOM
 t1289,buat lembar kerja budget bulanan pribadi,ADM,TUL
+t0224,kenali gaya penulisan akademik yang baik,BEL,TUL
+t0767,bereskan meja belajar,ADM,BEL
 t0587,uji coba produk contoh kepada lima responden,KOM,PRA
 t0471,simulasi presentasi lengkap dengan timer,BEL,KOM
-t1470,latih kompak dengan tim paduan suara kampus,BEL,KOM
+t1718,cek overfitting pada hasil pelatihan,PRA,BEL
+t1415,cermati contoh jurnal penyesuaian,BEL,PRA
+t1324,rapikan kabel di bawah meja belajar,ADM,BEL
 t0402,ngumpulin jawaban fisika,ADM,BEL
 t0899,buat flowchart proses bisnis di draw io,PRA,TUL
-t0015,balas surel dari bagian keuangan,KOM,ADM
-t0766,cetak lembar presensi untuk kegiatan organisasi,ADM,TUL
+t1692,ambil sampel foto outdoor untuk tugas portofolio,PRA,ADM
 t1561,susun catatan rumus penting di satu halaman,BEL,TUL
+t0949,siapkan ringkasan bab teori portofolio,TUL,BEL
 t1721,cek tata bahasa artikel opini kampus,TUL,ADM
 t0770,buat mind map ringkasan bab sembilan,BEL,TUL
-t1396,selesaikan soal kasus pajak penghasilan karyawan,PRA,BEL

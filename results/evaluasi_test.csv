@@ -1,4 +1,4 @@
 model,terpilih,akurasi,presisi_makro,recall_makro,f1_makro
-naive_bayes,False,0.8609,0.8605,0.8623,0.8591
-regresi_logistik,False,0.8976,0.8955,0.8978,0.8963
-svm_linear,True,0.9081,0.9059,0.9085,0.9065
+naive_bayes,False,0.8635,0.8634,0.8641,0.8618
+regresi_logistik,True,0.8793,0.8777,0.88,0.8776
+svm_linear,False,0.9003,0.8982,0.9009,0.8989

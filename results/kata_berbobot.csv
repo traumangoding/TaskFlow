@@ -1,6 +1,6 @@
 ﻿kategori,kata_teratas
-ADM,"kata__beli, kata__ambil, kata__bayar, kata__urus, kata__belanja, kata__atur ulang, kata__isi, kata__ganti, kata__kos, kata__kumpulkan tugas"
-BEL,"kata__baca, kata__pelajari, kata__latihan, kata__tonton, karakter__ baca, karakter__baca , karakter__baca, karakter__aca , karakter__ca , kata__materi"
-KOM,"kata__tim, kata__kerja kelompok, kata__ke, kata__rapat, kata__grup, kata__kepada, kata__hubungi, kata__ajak, kata__soal, kata__teman"
-PRA,"kata__hitung, kata__data, kata__uji, kata__dengan, kata__rancang, kata__pada, kata__buku besar, kata__olah, kata__buat, kata__agar"
-TUL,"kata__tulis, kata__susun, kata__buat, kata__ketik, karakter__tul, karakter__lis , kata__desain presentasi, karakter__ tul, karakter__tulis, karakter__tuli"
+ADM,"daftar, beli, jadwal, ambil, belanja, bayar, minggu, cek, kos, bulan"
+BEL,"ajar, baca, latih, tonton, hafal, materi, konsep, soal, tutorial, akuntansi"
+KOM,"tim, hubung, dosen, tanya, teman, rapat, grup, acara, anggota, bantu"
+PRA,"data, hitung, coba, rancang, buat, error, gambar, warna, sederhana, ukur"
+TUL,"tulis, susun, buat, lapor, ketik, naskah, dokumen, giat, ringkas, catat"

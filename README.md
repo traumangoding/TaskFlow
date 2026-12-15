@@ -21,7 +21,7 @@ Semua skrip dijalankan dari akar repositori. Pasang dulu: `pip install -r requir
 | 7. Diskusikan kalimat berbeda, isi kolom `label_final` dan `alasan` | A1, A2, K | `data/interim/kalimat_berbeda.csv` | Semua baris berbeda punya `label_final` |
 | 8. Gabungkan + cek Gerbang 1 | A1 | `python scripts/03_buat_tasks_labeled.py` | `data/processed/tasks_labeled.csv` |
 | 9. Bagi 80:20 berstrata, SEKALI | A1 | `python scripts/04_bagi_data.py` | `train.csv`, `test.csv` |
-| 10. Revisi label pedoman v0.3 (pembagian tidak berubah) | A1 | `python scripts/06_revisi_label.py` | 16 label di `tasks_labeled.csv`, `train.csv`, `test.csv` diganti sesuai `data/interim/revisi_label_v03.csv` |
+| 10. Revisi label pedoman v0.3 (pembagian tidak berubah) | A1 | `python scripts/06_revisi_label.py` | 18 label di `tasks_labeled.csv`, `train.csv`, `test.csv` diganti sesuai `data/interim/revisi_label_v03.csv` |
 
 ### Alat pelabelan
 
@@ -35,12 +35,12 @@ Bila repositori ini dibagikan ke pelabel, ingat bahwa `kunci_sementara.csv` ikut
 
 ```bash
 python -m pytest ml/tests -q
-python -m ml.train      # CV + GridSearchCV pada train.csv, simpan models/taskflow_clf.joblib
+python -m ml.train      # CV + GridSearchCV pada train.csv, simpan models/taskflow_clf.joblib (terpilih) dan models/taskflow_app.joblib (aplikasi)
 python -m ml.evaluate   # evaluasi SEKALI pada test.csv
 ```
 
-Hasil (label pedoman v0.3, 15 Desember 2026): SVM linear (TF-IDF kata + karakter, pra-pemrosesan ringan), akurasi CV 0,868, akurasi uji 0,908. Hasil v0.2 (regresi logistik, uji 0,895) diarsipkan di `results/arsip_v02/`. Rincian di `docs/hasil_model.md`.
-Muat model dari akar repositori: `joblib.load("models/taskflow_clf.joblib").predict(["bikin laporan praktikum"])`.
+Hasil (label pedoman v0.3, 15 Desember 2026): regresi logistik terpilih (pra-pemrosesan penuh, TF-IDF kata), akurasi CV 0,870, akurasi uji 0,879; SVM linear sebagai pembanding, uji 0,900. Riwayat putaran dan hasil v0.2 (`results/arsip_v02/`) di `docs/hasil_model.md` bagian 5; draf artikel di `docs/draf_artikel_klasifikasi.md`.
+Muat model dari akar repositori: `joblib.load("models/taskflow_app.joblib").predict(["bikin laporan praktikum"])`.
 
 ## Backend (FastAPI + MySQL)
 
@@ -51,7 +51,7 @@ mysql -u root -p < backend/schema.sql
 mysql -u root -p -e "CREATE USER 'taskflow'@'localhost' IDENTIFIED BY 'ganti_sandi'; GRANT ALL ON taskflow.* TO 'taskflow'@'localhost';"
 ```
 
-Jalankan dari akar repositori (model dimuat dari `models/taskflow_clf.joblib`):
+Jalankan dari akar repositori (model dimuat dari `models/taskflow_app.joblib`, regresi logistik dengan probabilitas):
 
 ```bash
 export DATABASE_URL="mysql+pymysql://taskflow:ganti_sandi@localhost/taskflow?charset=utf8mb4"

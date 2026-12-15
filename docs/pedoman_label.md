@@ -1,6 +1,6 @@
 # Pedoman Pelabelan TaskFlow AI
 
-Versi 0.3 (15 Desember 2026). Versi 0.2 (7 Desember 2026) disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda dan dipakai untuk dataset final; v0.3 mengubah aturan diagram, latihan bersama orang lain, cek pengumuman, dan kegiatan lapangan/kepanitiaan (lihat Riwayat perubahan).
+Versi 0.3 (15 Desember 2026). Versi 0.2 (7 Desember 2026) disepakati setelah percobaan 50 kalimat dan diskusi 57 kalimat berbeda dan dipakai untuk dataset final; v0.3 mengubah aturan diagram, latihan bersama orang lain, cek pengumuman, kegiatan lapangan/kepanitiaan, dan briefing (lihat Riwayat perubahan).
 
 ## Prinsip
 
@@ -55,7 +55,7 @@ Contoh: isi saldo kartu transportasi | daftar sidang skripsi lewat sistem | klai
 | "kirim proposal", "download template laporan keuangan" | ADM | Pengumpulan atau pengurusan berkas |
 | "kirim proposal ke dosen", "minta tanda tangan dosen" | KOM | Ada tujuan interaksi dengan orang tertentu |
 | "zoom kelas online", "ikut seminar" | BEL | Menghadiri kuliah atau acara belajar |
-| "ikut rapat panitia" | KOM | Berinteraksi dengan orang |
+| "ikut rapat panitia", "ikut briefing sebelum acara" | KOM | Berinteraksi dengan orang (briefing: v0.3) |
 | "gambar diagram use case untuk laporan", "susun diagram erd", "buat flowchart proses bisnis", "gambar wireframe" | PRA | Membuat diagram adalah pekerjaan rancangan teknis, walaupun hasilnya ditempel di laporan atau slide (v0.3) |
 | "pelajari diagram uml use case", "kuasai pemetaan ER diagram ke tabel" | BEL | Mempelajari diagram, bukan membuatnya |
 | "latihan debat dengan tim", "simulasi wawancara bersama teman", "latihan presentasi bersama kelompok" | BEL | Tujuannya persiapan diri; kehadiran orang lain tidak mengubah kategori (v0.3) |
@@ -91,7 +91,7 @@ Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 - **Mencatat**: menandai materi untuk dipahami → BEL; menghasilkan catatan/ringkasan sebagai berkas ("ketik ulang catatan kuliah", "siapkan ringkasan bab", "bikin catatan perbaikan setelah bimbingan") → TUL.
 - **Latihan dan simulasi tanpa keterangan bersama orang lain** ("latihan debat untuk lomba", "simulasikan sesi tanya jawab sidang", "selesaikan soal coding di leetcode", "kerjakan soal latihan integral") → BEL.
 - **Kerja teknis berpasangan atau meninjau kode** ("pair programming", "tinjau kode teman", "uji coba produk dengan teman") → PRA; kata kerja utamanya pengerjaan teknis. Tetapi bila kalimat menonjolkan kerja kelompok atau menguji ke responden ("kerja kelompok proyek branding", "uji coba produk kepada lima responden") → KOM.
-- **Hadir di acara bersama orang** (sesi live organisasi, acara pelepasan) → KOM; **menyimak informasi** (briefing) → BEL.
+- **Hadir di acara bersama orang** (sesi live organisasi, acara pelepasan) → KOM; **menyimak informasi** (mis. menonton siaran informasi) → BEL. **Ikut briefing atau pengarahan bersama tim/panitia → KOM** (v0.3; sebelumnya BEL).
 - **Keuangan pribadi** (hitung/evaluasi anggaran, spreadsheet budget pribadi) → ADM. **Laporan dan tabel keuangan untuk tugas** (laporan laba rugi, laporan perubahan modal, tabel rasio dalam laporan) → TUL. **Hitungan akuntansi untuk tugas** ("hitung harga pokok produksi") → PRA.
 - **Jadwal, timeline, dan tabel perencanaan** ("susun timeline proyek", "tabel jadwal produksi") → TUL.
 - **Poster ilmiah, journey map, flowchart algoritma** → PRA (karya desain atau rancangan teknis).
@@ -103,4 +103,4 @@ Aturan tambahan dicatat di bawah ini setelah pelabelan percobaan:
 | Versi | Tanggal | Perubahan |
 |---|---|---|
 | 0.2 | 7 Desember 2026 | Aturan dari percobaan 50 kalimat dan diskusi 57 kalimat; ketiga pertanyaan terbuka diputuskan. Dipakai untuk melabeli `tasks_labeled.csv`. |
-| 0.3 | 15 Desember 2026 | Keputusan tim saat meninjau kategori skenario simulasi. (1) **Membuat diagram** (UML, ERD, flowchart, diagram alir, wireframe) → PRA, juga bila diagram itu bagian dari laporan (sebelumnya TUL). (2) **Latihan bersama orang lain** → BEL (sebelumnya KOM). (3) **Cek pengumuman**, juga di grup chat → ADM. (4) **Menjalankan tugas di kegiatan lapangan, sosial, pengabdian, atau kepanitiaan** → ADM (aturan baru). Contoh kategori disesuaikan. 16 kalimat dataset dilabel ulang (`data/interim/revisi_label_v03.csv`, 13 latih, 3 uji) dan model dilatih ulang. |
+| 0.3 | 15 Desember 2026 | Keputusan tim saat meninjau kategori skenario simulasi. (1) **Membuat diagram** (UML, ERD, flowchart, diagram alir, wireframe) → PRA, juga bila diagram itu bagian dari laporan (sebelumnya TUL). (2) **Latihan bersama orang lain** → BEL (sebelumnya KOM). (3) **Cek pengumuman**, juga di grup chat → ADM. (4) **Menjalankan tugas di kegiatan lapangan, sosial, pengabdian, atau kepanitiaan** → ADM (aturan baru). (5) **Ikut briefing atau pengarahan** → KOM (sebelumnya BEL). Contoh kategori disesuaikan. 18 kalimat dataset dilabel ulang (`data/interim/revisi_label_v03.csv`, 15 latih, 3 uji) dan model dilatih ulang. |
