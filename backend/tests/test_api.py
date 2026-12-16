@@ -146,3 +146,30 @@ def test_cari_siklus_murni():
     assert sorted(cari_siklus({1: {2}, 2: {3}, 3: {1}})) == [1, 2, 3]
     assert cari_siklus({1: {1}}) == [1]
     assert cari_siklus({}) is None
+
+
+def test_endpoint_juga_tersedia_di_awalan_api(client):
+    assert client.get("/api/health").json()["status"] == "ok"
+    r = client.post("/api/classify", json={"teks": "bayar ukt semester ini"})
+    assert r.status_code == 200 and r.json()["kategori"] == "ADM"
+    assert client.get("/api/tasks").json() == client.get("/tasks").json()
+
+
+def test_frontend_disajikan_tanpa_menutupi_api(tmp_path):
+    from fastapi import FastAPI
+    from fastapi.testclient import TestClient
+
+    from backend.main import pasang_frontend
+
+    app = FastAPI()
+
+    @app.get("/api/health")
+    def health():
+        return {"status": "ok"}
+
+    assert pasang_frontend(app, str(tmp_path)) is False  # belum ada build
+    (tmp_path / "index.html").write_text("<!doctype html><title>TaskFlow AI</title>")
+    assert pasang_frontend(app, str(tmp_path)) is True
+    c = TestClient(app)
+    assert "TaskFlow AI" in c.get("/").text
+    assert c.get("/api/health").json() == {"status": "ok"}

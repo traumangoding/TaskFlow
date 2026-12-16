@@ -1,0 +1,15 @@
+.git
+**/__pycache__
+**/node_modules
+frontend/dist
+data
+results
+scenarios
+simulation
+scripts
+docs
+tools
+models/kandidat_*
+models/taskflow_clf.joblib
+*.db
+.env

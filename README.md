@@ -51,6 +51,14 @@ cd frontend && npm install && npm run dev   # http://localhost:5173 (backend har
 Halaman Tugas, Jadwal, dan Pengaturan sudah tersambung ke API. Tampilannya masih sementara
 sampai desain Figma final; rincian dan cara menyesuaikannya di `frontend/README.md`.
 
+## Pemasangan purwarupa dan uji kebergunaan
+
+- **Satu server untuk semuanya:** backend menyajikan frontend hasil build di `/` dan API di `/api`.
+  Pasang dengan `Dockerfile` (layanan PaaS) atau `docker compose up -d --build` (VPS, termasuk MySQL).
+  Rinciannya ada di `docs/panduan_pemasangan.md`.
+- **Uji kebergunaan (SUS):** protokol, kartu skenario, butir SUS, dan lembar pengamatan ada di
+  `docs/uji_kebergunaan.md`. Skor dihitung dengan `python -m simulation.sus`.
+
 ## Backend (FastAPI + MySQL)
 
 Siapkan basis data sekali (MySQL 8 atau MariaDB 10.6+):

@@ -1,0 +1,34 @@
+# Menjalankan aplikasi lengkap (aplikasi + MySQL) di satu mesin, mis. VPS:
+#   cp .env.contoh .env   # lalu ganti sandi di .env
+#   docker compose up -d --build
+# Aplikasi terbuka di http://<alamat-mesin>:8000
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?isi MYSQL_ROOT_PASSWORD di .env}
+      MYSQL_USER: taskflow
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?isi MYSQL_PASSWORD di .env}
+      MYSQL_DATABASE: taskflow
+    volumes:
+      - data_mysql:/var/lib/mysql
+      - ./backend/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${MYSQL_ROOT_PASSWORD}"]
+      interval: 5s
+      retries: 30
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: mysql+pymysql://taskflow:${MYSQL_PASSWORD}@db/taskflow?charset=utf8mb4
+    ports:
+      - "${PORT_APLIKASI:-8000}:8000"
+
+volumes:
+  data_mysql:
