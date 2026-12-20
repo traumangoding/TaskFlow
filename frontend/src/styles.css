@@ -46,11 +46,14 @@
   --tinggi-ketuk: 44px;
 
   --permukaan-kartu: #fffdf9;
-  --bingkai-kartu: inset 0 -2px 0 rgb(176 138 90 / 10%), 0 1px 2px rgb(92 64 30 / 8%), 0 14px 32px -10px rgb(120 86 40 / 22%);
-  /* Bingkai aplikasi: pasir hangat dari palet kertas, makin pekat ke bawah */
-  --bingkai-latar: linear-gradient(170deg, #e9dfcf 0%, #dccdb4 55%, #cfbc9d 100%);
+  --bingkai-kartu: inset 0 -2px 0 rgb(var(--rona-bayangan) / 8%), 0 1px 2px rgb(var(--rona-bayangan) / 8%), 0 14px 32px -10px rgb(var(--rona-bayangan) / 22%);
+  /* Bingkai aplikasi: biru periwinkle (permintaan tim), makin pekat ke bawah.
+     Versi pasir sebelumnya: linear-gradient(170deg, #e9dfcf, #dccdb4 55%, #cfbc9d), rona 92 64 30, latar #f2eee7 */
+  --latar-luar: #dfe6f6;
+  --rona-bayangan: 38 58 128;
+  --bingkai-latar: linear-gradient(165deg, #a9bdf0 0%, #8ea6e6 50%, #7088d4 100%);
   --bingkai-garis: rgb(255 255 255 / 65%);
-  --panel-latar: rgb(255 255 255 / 30%);
+  --panel-latar: rgb(255 255 255 / 26%);
   --panel-garis: rgb(255 255 255 / 60%);
   --pil-latar: rgb(255 255 255 / 52%);
   --gerak-cepat: 140ms;
@@ -63,14 +66,14 @@ body {
   margin: 0;
   font: 500 var(--ukuran-dasar) / 1.5 var(--huruf);
   color: var(--teks);
-  background: var(--latar);
+  background: var(--latar-luar);
 }
 .aplikasi { padding: 20px; min-height: 100vh; }
 .bingkai {
   max-width: 1360px; margin: 0 auto; min-height: calc(100vh - 40px); padding: 0 28px 32px;
   border-radius: 36px; background: var(--bingkai-latar);
   border: 1.5px solid var(--bingkai-garis);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 30px 60px -30px rgb(92 64 30 / 35%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 30px 60px -30px rgb(var(--rona-bayangan) / 35%);
 }
 h1 { font-size: 2rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 4px; }
 h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 8px; }
@@ -110,7 +113,7 @@ button, label:has(input), select, a { cursor: pointer; -webkit-tap-highlight-col
 /* Bar bersegmen (lihat Tabung.jsx). Datar: celah 2px, ujung membulat, tanpa kilap. */
 .tabung {
   display: flex; gap: 2px; flex: none; overflow: hidden;
-  background: rgb(92 64 30 / 9%); border-radius: 999px;
+  background: rgb(var(--rona-bayangan) / 9%); border-radius: 999px;
 }
 .segmen {
   flex: 0 1 auto; min-width: 0; min-height: 0; background: var(--kat); border-radius: 999px;
@@ -136,7 +139,7 @@ button, label:has(input), select, a { cursor: pointer; -webkit-tap-highlight-col
   justify-self: start; display: inline-flex; align-items: center; min-height: var(--tinggi-ketuk); padding: 0 20px; margin: 0;
   border-radius: 999px; background: var(--pil-latar); border: 1.5px solid var(--panel-garis);
   -webkit-backdrop-filter: var(--kaca-blur); backdrop-filter: var(--kaca-blur);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 6px 16px -8px rgb(92 64 30 / 30%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 6px 16px -8px rgb(var(--rona-bayangan) / 30%);
 }
 .merek { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; text-decoration: none; color: var(--teks); background: #fffdf9; }
 .tanggal-kini { justify-self: end; font-size: 0.875rem; font-weight: 600; color: #3d3830; text-transform: capitalize; }
@@ -147,10 +150,10 @@ button, label:has(input), select, a { cursor: pointer; -webkit-tap-highlight-col
 }
 .kepala .navigasi.kaca {
   background: var(--pil-latar); border: 1.5px solid var(--panel-garis);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 6px 16px -8px rgb(92 64 30 / 30%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 6px 16px -8px rgb(var(--rona-bayangan) / 30%);
 }
 .navigasi a:hover { background: rgb(255 255 255 / 55%); }
-.navigasi a[aria-current='page'] { background: #fffdf9; color: var(--teks); font-weight: 700; box-shadow: 0 2px 6px rgb(92 64 30 / 18%); }
+.navigasi a[aria-current='page'] { background: #fffdf9; color: var(--teks); font-weight: 700; box-shadow: 0 2px 6px rgb(var(--rona-bayangan) / 18%); }
 .isi { max-width: 1240px; margin: 0 auto; }
 /* Panel halaman: lapisan tembus pandang di atas bingkai, kartu putih di dalamnya */
 .isi > section {
