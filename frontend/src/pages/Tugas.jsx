@@ -136,7 +136,7 @@ export default function HalamanTugas() {
         <Kosong judul="Tidak ada tugas yang cocok dengan saringan" />
       ) : (
         <>
-          <p className="redup catatan-cairan">Isi tabung = perkiraan durasi, dibanding tugas terpanjang yang tampil.</p>
+          <p className="redup catatan-cairan">Panjang bar = perkiraan durasi, dibanding tugas terpanjang yang tampil.</p>
           <ul className="daftar-tugas">
             {tampil.map((t) => {
               const sisa = sisaHari(t.tenggat)

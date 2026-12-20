@@ -35,31 +35,35 @@ export default function App() {
   }, [aktif])
 
   const { Komponen } = HALAMAN.find((h) => h.kunci === aktif)
+  const hariIni = new Date().toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long' })
 
   return (
     <div className="aplikasi">
-      <header className="kepala kaca">
-        <a className="merek" href="#/tugas">
-          TaskFlow
-        </a>
-        {/* Satu navigasi: di layar lebar menempel di atas, di HP menjadi bilah kaca di bawah. */}
-        <nav className="navigasi kaca" aria-label="Halaman">
-          {HALAMAN.map((h) => (
-            <a key={h.kunci} href={`#/${h.kunci}`} aria-current={aktif === h.kunci ? 'page' : undefined}>
-              <Ikon nama={h.kunci} />
-              <span>{h.label}</span>
-            </a>
-          ))}
-        </nav>
-      </header>
-      {serverMati && (
-        <div className="pita-galat" role="alert">
-          Server tidak dapat dihubungi. Data tidak bisa dimuat atau disimpan sampai server tersambung lagi.
-        </div>
-      )}
-      <main className="isi">
-        <Komponen key={`${aktif}-${versiSesi}`} onSesiBaru={() => setVersiSesi((v) => v + 1)} />
-      </main>
+      <div className="bingkai">
+        <header className="kepala">
+          <a className="merek pil-kepala" href="#/jadwal">
+            TaskFlow
+          </a>
+          {/* Satu navigasi: di layar lebar menempel di atas, di HP menjadi bilah kaca di bawah. */}
+          <nav className="navigasi kaca" aria-label="Halaman">
+            {HALAMAN.map((h) => (
+              <a key={h.kunci} href={`#/${h.kunci}`} aria-current={aktif === h.kunci ? 'page' : undefined}>
+                <Ikon nama={h.kunci} />
+                <span>{h.label}</span>
+              </a>
+            ))}
+          </nav>
+          <p className="tanggal-kini pil-kepala">{hariIni}</p>
+        </header>
+        {serverMati && (
+          <div className="pita-galat" role="alert">
+            Server tidak dapat dihubungi. Data tidak bisa dimuat atau disimpan sampai server tersambung lagi.
+          </div>
+        )}
+        <main className="isi">
+          <Komponen key={`${aktif}-${versiSesi}`} onSesiBaru={() => setVersiSesi((v) => v + 1)} />
+        </main>
+      </div>
     </div>
   )
 }

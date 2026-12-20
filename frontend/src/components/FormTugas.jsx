@@ -187,7 +187,7 @@ export default function FormTugas({ awal, semuaTugas, onBatal, onSimpan }) {
               )
             })}
           </div>
-          {prediksi?.probabilitas && <small className="redup">Isi tabung = peluang menurut model.</small>}
+          {prediksi?.probabilitas && <small className="redup">Panjang bar = peluang menurut model.</small>}
           {dikoreksi && (
             <small className="info-koreksi">
               Kamu mengganti tebakan AI.{' '}

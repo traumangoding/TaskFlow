@@ -45,7 +45,12 @@ function StripMinggu({ mulai, petaHari, kapasitas, hariIni }) {
 
 /** Lapisan cairan satu hari: satu lapisan per blok, sesuai urutan jadwal. */
 function lapisanHari(h) {
-  return (h?.blok ?? []).map((b) => ({ kategori: b.kategori, nilai: b.durasi_menit }))
+  return (h?.blok ?? []).map((b) => ({
+    kategori: b.kategori,
+    nilai: b.durasi_menit,
+    label: formatMenit(b.durasi_menit),
+    judul: `${PETA_KATEGORI[b.kategori]?.nama ?? b.kategori}: ${formatMenit(b.durasi_menit)} (${b.sesi.map((x) => x.nama).join(', ')})`,
+  }))
 }
 
 function KartuHari({ h, kapasitas, hariIni, fokus = false }) {
@@ -60,7 +65,10 @@ function KartuHari({ h, kapasitas, hariIni, fokus = false }) {
           {h.terpakai_menit} / {kapasitas} mnt
         </span>
       </header>
-      <Tabung isi={lapisanHari(h)} maks={kapasitas} className="tabung-hari" />
+      <Tabung isi={lapisanHari(h)} maks={kapasitas} tebal={fokus} className="tabung-hari" />
+      {fokus && h.terpakai_menit < kapasitas && (
+        <p className="sisa-kapasitas">Sisa {formatMenit(kapasitas - h.terpakai_menit)} belum terisi</p>
+      )}
       <ol className="daftar-blok">
         {h.blok.map((b, i) => {
           const k = PETA_KATEGORI[b.kategori]
@@ -164,7 +172,7 @@ export default function HalamanJadwal() {
 
           <p className="ringkasan">
             {aktif.length} tugas aktif · {jadwal.hari.length} hari · kapasitas {formatMenit(kapasitas)} per hari (ubah di{' '}
-            <a href="#/pengaturan">Pengaturan</a>). Isi tabung = menit terpakai, warnanya kategori:
+            <a href="#/pengaturan">Pengaturan</a>). Panjang bar = menit terpakai, warnanya kategori:
           </p>
 
           <div className="legenda" aria-label="Keterangan warna kategori">
