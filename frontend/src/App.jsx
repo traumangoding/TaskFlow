@@ -3,10 +3,11 @@ import { api } from './api.js'
 import HalamanTugas from './pages/Tugas.jsx'
 import HalamanJadwal from './pages/Jadwal.jsx'
 import HalamanPengaturan from './pages/Pengaturan.jsx'
+import Ikon from './components/Ikon.jsx'
 
 const HALAMAN = [
-  { kunci: 'tugas', label: 'Tugas', Komponen: HalamanTugas },
   { kunci: 'jadwal', label: 'Jadwal', Komponen: HalamanJadwal },
+  { kunci: 'tugas', label: 'Tugas', Komponen: HalamanTugas },
   { kunci: 'pengaturan', label: 'Pengaturan', Komponen: HalamanPengaturan },
 ]
 
@@ -27,21 +28,26 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    api.kesehatan().then(() => setServerMati(false), () => setServerMati(true))
+    api.kesehatan().then(
+      () => setServerMati(false),
+      () => setServerMati(true),
+    )
   }, [aktif])
 
   const { Komponen } = HALAMAN.find((h) => h.kunci === aktif)
 
   return (
     <div className="aplikasi">
-      <header className="kepala">
+      <header className="kepala kaca">
         <a className="merek" href="#/tugas">
-          TaskFlow <span>AI</span>
+          TaskFlow
         </a>
-        <nav className="navigasi" aria-label="Halaman">
+        {/* Satu navigasi: di layar lebar menempel di atas, di HP menjadi bilah kaca di bawah. */}
+        <nav className="navigasi kaca" aria-label="Halaman">
           {HALAMAN.map((h) => (
             <a key={h.kunci} href={`#/${h.kunci}`} aria-current={aktif === h.kunci ? 'page' : undefined}>
-              {h.label}
+              <Ikon nama={h.kunci} />
+              <span>{h.label}</span>
             </a>
           ))}
         </nav>

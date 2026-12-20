@@ -73,6 +73,7 @@ export default function HalamanTugas() {
   }
 
   const jumlahBelum = tugas.filter((t) => !t.selesai).length
+  const durasiTerpanjang = Math.max(90, ...tampil.filter((t) => !t.selesai).map((t) => t.durasi_menit))
 
   return (
     <section>
@@ -80,7 +81,9 @@ export default function HalamanTugas() {
         <div>
           <h1>Tugas</h1>
           <p className="redup">
-            {tugas.length ? `${jumlahBelum} belum selesai dari ${tugas.length} tugas` : 'Tulis tugasmu, AI akan mengelompokkannya.'}
+            {tugas.length
+              ? `${jumlahBelum} belum selesai dari ${tugas.length} tugas`
+              : 'Tulis tugasmu, AI akan mengelompokkannya.'}
           </p>
         </div>
         <button className="tombol tombol-utama" onClick={() => setForm({ awal: null })}>
@@ -90,17 +93,20 @@ export default function HalamanTugas() {
 
       {tugas.length > 0 && (
         <div className="saring">
-          <label>
-            Kategori{' '}
-            <select value={filterKategori} onChange={(e) => setFilterKategori(e.target.value)}>
-              <option value="semua">Semua</option>
-              {KATEGORI.map((k) => (
-                <option key={k.kode} value={k.kode}>
-                  {k.kode} · {k.nama}
-                </option>
-              ))}
-            </select>
-          </label>
+          <div className="saring-kategori" role="group" aria-label="Saring kategori">
+            {[{ kode: 'semua', nama: 'Semua kategori' }, ...KATEGORI].map((k) => (
+              <button
+                key={k.kode}
+                type="button"
+                className={`pil-saring${k.kode === 'semua' ? '' : ` kat-${k.kode.toLowerCase()}`}`}
+                aria-pressed={filterKategori === k.kode}
+                title={k.nama}
+                onClick={() => setFilterKategori(k.kode)}
+              >
+                {k.kode === 'semua' ? 'Semua' : k.kode}
+              </button>
+            ))}
+          </div>
           <label>
             Status{' '}
             <select value={filterStatus} onChange={(e) => setFilterStatus(e.target.value)}>
@@ -128,55 +134,70 @@ export default function HalamanTugas() {
       ) : tampil.length === 0 ? (
         <Kosong judul="Tidak ada tugas yang cocok dengan saringan" />
       ) : (
-        <ul className="daftar-tugas">
-          {tampil.map((t) => {
-            const sisa = sisaHari(t.tenggat)
-            return (
-              <li key={t.id} className={`kartu-tugas kat-${t.kategori_final.toLowerCase()}${t.selesai ? ' selesai' : ''}`}>
-                <input
-                  type="checkbox"
-                  className="centang"
-                  checked={t.selesai}
-                  onChange={() => tandaiSelesai(t)}
-                  aria-label={`Tandai "${t.nama}" ${t.selesai ? 'belum selesai' : 'selesai'}`}
-                />
-                <div className="isi-tugas">
-                  <div className="baris-atas">
-                    <span className="nama-tugas">{t.nama}</span>
-                    <KategoriChip kode={t.kategori_final} dikoreksi={t.kategori_final !== t.kategori_prediksi} />
-                  </div>
-                  <div className="meta">
-                    <span className={!t.selesai && sisa < 0 ? 'lewat' : !t.selesai && sisa <= 1 ? 'dekat' : ''}>
-                      Tenggat {formatTenggat(t.tenggat)}
-                      {!t.selesai && ` · ${labelSisaHari(sisa)}`}
-                    </span>
-                    <span>{formatMenit(t.durasi_menit)}</span>
-                    <span>Kepentingan {SKALA[t.kepentingan]}</span>
-                    <span>Manfaat {SKALA[t.manfaat]}</span>
-                  </div>
-                  {t.prasyarat_ids.length > 0 && (
-                    <div className="meta">
-                      <span>Setelah: {t.prasyarat_ids.map((p) => namaTugas[p] ?? `#${p}`).join(', ')}</span>
+        <>
+          <p className="redup catatan-cairan">Warna di balik kaca = perkiraan durasi. Tugas yang selesai jadi bening.</p>
+          <ul className="daftar-tugas">
+            {tampil.map((t) => {
+              const sisa = sisaHari(t.tenggat)
+              const lebar = t.selesai ? 0 : Math.min(100, (t.durasi_menit / durasiTerpanjang) * 100)
+              return (
+                <li key={t.id} className={`tugas kat-${t.kategori_final.toLowerCase()}`}>
+                  {lebar > 0 && <span className="cairan cairan-datar" style={{ width: `${lebar}%` }} aria-hidden="true" />}
+                  <div className={`kartu-tugas kaca${t.selesai ? ' selesai' : ''}`}>
+                    <label className="ketuk-centang">
+                      <input
+                        type="checkbox"
+                        className="centang"
+                        checked={t.selesai}
+                        onChange={() => tandaiSelesai(t)}
+                        aria-label={`Tandai "${t.nama}" ${t.selesai ? 'belum selesai' : 'selesai'}`}
+                      />
+                    </label>
+                    <div className="isi-tugas">
+                      <div className="baris-atas">
+                        <span className="nama-tugas">{t.nama}</span>
+                        <KategoriChip kode={t.kategori_final} dikoreksi={t.kategori_final !== t.kategori_prediksi} />
+                      </div>
+                      <div className="meta">
+                        <span className={!t.selesai && sisa < 0 ? 'lewat' : !t.selesai && sisa <= 1 ? 'dekat' : ''}>
+                          Tenggat {formatTenggat(t.tenggat)}
+                          {!t.selesai && ` · ${labelSisaHari(sisa)}`}
+                        </span>
+                        <span>{formatMenit(t.durasi_menit)}</span>
+                        <span>Kepentingan {SKALA[t.kepentingan]}</span>
+                        <span>Manfaat {SKALA[t.manfaat]}</span>
+                      </div>
+                      {t.prasyarat_ids.length > 0 && (
+                        <div className="meta">
+                          <span>Setelah: {t.prasyarat_ids.map((p) => namaTugas[p] ?? `#${p}`).join(', ')}</span>
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
-                <div className="aksi-tugas">
-                  <button className="tombol tombol-kecil" onClick={() => setForm({ awal: t })} aria-label={`Ubah "${t.nama}"`}>
-                    Ubah
-                  </button>
-                  <button className="tombol tombol-kecil tombol-bahaya" onClick={() => hapus(t)} aria-label={`Hapus "${t.nama}"`}>
-                    Hapus
-                  </button>
-                </div>
-              </li>
-            )
-          })}
-        </ul>
+                    <div className="aksi-tugas">
+                      <button
+                        className="tombol tombol-kecil"
+                        onClick={() => setForm({ awal: t })}
+                        aria-label={`Ubah "${t.nama}"`}
+                      >
+                        Ubah
+                      </button>
+                      <button
+                        className="tombol tombol-kecil tombol-bahaya"
+                        onClick={() => hapus(t)}
+                        aria-label={`Hapus "${t.nama}"`}
+                      >
+                        Hapus
+                      </button>
+                    </div>
+                  </div>
+                </li>
+              )
+            })}
+          </ul>
+        </>
       )}
 
-      {form && (
-        <FormTugas awal={form.awal} semuaTugas={tugas} onBatal={() => setForm(null)} onSimpan={setelahSimpan} />
-      )}
+      {form && <FormTugas awal={form.awal} semuaTugas={tugas} onBatal={() => setForm(null)} onSimpan={setelahSimpan} />}
     </section>
   )
 }

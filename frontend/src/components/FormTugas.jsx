@@ -30,12 +30,14 @@ function Skala({ nama, label, nilai, onUbah }) {
   return (
     <fieldset className="skala">
       <legend>{label}</legend>
-      {SKALA[nama].map((teks, i) => (
-        <label key={teks} className={nilai === i + 1 ? 'terpilih' : ''}>
-          <input type="radio" name={nama} value={i + 1} checked={nilai === i + 1} onChange={() => onUbah(i + 1)} />
-          {i + 1} · {teks}
-        </label>
-      ))}
+      <div className="skala-pilihan">
+        {SKALA[nama].map((teks, i) => (
+          <label key={teks} className={nilai === i + 1 ? 'terpilih' : ''}>
+            <input type="radio" name={nama} value={i + 1} checked={nilai === i + 1} onChange={() => onUbah(i + 1)} />
+            {teks}
+          </label>
+        ))}
+      </div>
     </fieldset>
   )
 }
@@ -172,17 +174,17 @@ export default function FormTugas({ awal, semuaTugas, onBatal, onSimpan }) {
                   onClick={() => setPilihan(prediksi && k.kode === prediksi.kategori ? null : k.kode)}
                   title={k.lengkap}
                 >
-                  <b>{k.kode}</b>
-                  <span>{k.nama}</span>
                   {p !== undefined && (
-                    <span className="peluang" aria-label={`${Math.round(p * 100)} persen`}>
-                      <span style={{ width: `${Math.round(p * 100)}%` }} />
-                    </span>
+                    <span className="cairan-peluang" style={{ width: `${Math.round(p * 100)}%` }} aria-hidden="true" />
                   )}
+                  <b>{k.kode}</b>
+                  <span className="nama-kat">{k.nama}</span>
+                  {p !== undefined && <span className="persen">{Math.round(p * 100)}%</span>}
                 </button>
               )
             })}
           </div>
+          {prediksi?.probabilitas && <small className="redup">Panjang warna = peluang menurut model.</small>}
           {dikoreksi && (
             <small className="info-koreksi">
               Kamu mengganti tebakan AI.{' '}
@@ -200,14 +202,7 @@ export default function FormTugas({ awal, semuaTugas, onBatal, onSimpan }) {
           </label>
           <label className="kolom">
             <span>Durasi (menit)</span>
-            <input
-              type="number"
-              min={1}
-              max={10000}
-              step={5}
-              value={durasi}
-              onChange={(e) => setDurasi(e.target.value)}
-            />
+            <input type="number" min={1} max={10000} step={5} value={durasi} onChange={(e) => setDurasi(e.target.value)} />
             {Number(durasi) > 90 && <small className="redup">Lebih dari 90 menit: akan dicicil jadi beberapa sesi.</small>}
           </label>
         </div>
