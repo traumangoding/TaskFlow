@@ -150,7 +150,6 @@ button, label:has(input), select, a { cursor: pointer; -webkit-tap-highlight-col
   text-decoration: none; color: var(--navy); background: #fff;
 }
 .merek img { display: block; }
-.merek-ai { color: var(--periwinkle); }
 .tanggal-kini { justify-self: end; font-size: 0.875rem; font-weight: 600; color: #3d3830; text-transform: capitalize; }
 .navigasi { display: flex; gap: 2px; padding: 4px; border-radius: 999px; }
 .navigasi a {
@@ -172,7 +171,8 @@ button, label:has(input), select, a { cursor: pointer; -webkit-tap-highlight-col
 .isi > section { --teks-redup: var(--teks-panel-redup); }
 .isi > section .kartu, .isi > section .kartu-hari, .isi > section .kartu-tugas, .isi > section .strip-minggu,
 .isi > section .modal, .isi > section .kosong { --teks-redup: #5c554b; }
-.isi > section.sempit { max-width: 640px; margin: 0 auto; padding-top: 24px; }
+.isi > section.sempit { max-width: 640px; margin: 0 auto; padding-top: 18px; }
+.isi > section.sempit > h1 { margin-bottom: 18px; }
 .sempit { max-width: 560px; }
 .pita-galat { background: var(--bahaya); color: #fff; padding: 10px var(--jarak); text-align: center; font-weight: 600; }
 

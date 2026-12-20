@@ -113,11 +113,7 @@ for (const h of ['jadwal', 'tugas', 'pengaturan']) {
   await page.goto(`${URL}/#/${h}`)
   await page.locator('h1').waitFor()
   await page.waitForTimeout(600)
-  // .merek-ai = huruf "AI" pada logo; WCAG 1.4.3 mengecualikan teks yang menjadi bagian dari logo.
-  const hasil = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
-    .exclude('.merek-ai')
-    .analyze()
+  const hasil = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
   const daftar = hasil.violations.map((v) => `${v.id} (${v.nodes.length}): ${v.help}`)
   assert.deepEqual(daftar, [], `pelanggaran aksesibilitas di ${h}`)
 }
