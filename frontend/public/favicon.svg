@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="badan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9befa"/>
+      <stop offset="1" stop-color="#6f8cf0"/>
+    </linearGradient>
+    <linearGradient id="sapuan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f8cf0"/>
+      <stop offset="1" stop-color="#b9cafb"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="11" width="48" height="42" rx="12" fill="url(#badan)"/>
+  <rect x="11.5" y="21" width="35" height="25" rx="7" fill="#eef2ff"/>
+  <rect x="16" y="5" width="7" height="13" rx="3.5" fill="#6f8cf0" stroke="#eef2ff" stroke-width="2"/>
+  <rect x="35" y="5" width="7" height="13" rx="3.5" fill="#6f8cf0" stroke="#eef2ff" stroke-width="2"/>
+  <path d="M20 33.5l6.5 6.5L39 27" fill="none" stroke="#2d3a6b" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3 49c15 9 39 7 58-12 1 2 1 4 0 6-9 13-26 20-44 19-7-.4-12-6-14-13z" fill="url(#sapuan)"/>
+</svg>

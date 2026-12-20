@@ -59,6 +59,9 @@
   --panel-garis: rgb(214 226 252 / 70%);
   --pil-latar: rgb(255 255 255 / 45%);
   --teks-panel-redup: #1f2a4d;
+  /* Warna merek (brand guideline TaskFlow AI v1.0) */
+  --navy: #2d3a6b;
+  --periwinkle: #8ba8f7;
   --gerak-cepat: 140ms;
   --gerak: 220ms;
   --lentur: cubic-bezier(0.23, 1, 0.32, 1);
@@ -78,7 +81,8 @@ body {
   border: 6px solid var(--bingkai-garis);
   box-shadow: inset 0 0 0 1px rgb(255 255 255 / 35%), inset 0 0 80px rgb(40 58 118 / 22%), 0 30px 60px -30px rgb(var(--rona-bayangan) / 45%);
 }
-h1 { font-size: 2rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 4px; }
+/* Judul halaman mengikuti brand guideline: Heading 1 28/36 Bold, Navy Blue */
+h1 { font-size: 1.75rem; line-height: 2.25rem; font-weight: 700; letter-spacing: -0.01em; color: var(--navy); margin: 0 0 2px; }
 h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 8px; }
 a { color: var(--teks); text-underline-offset: 3px; }
 a:hover { color: #000; }
@@ -141,7 +145,12 @@ button, label:has(input), select, a { cursor: pointer; -webkit-tap-highlight-col
   -webkit-backdrop-filter: var(--kaca-blur); backdrop-filter: var(--kaca-blur);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 6px 16px -8px rgb(var(--rona-bayangan) / 30%);
 }
-.merek { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; text-decoration: none; color: var(--teks); background: #fffdf9; }
+.merek {
+  gap: 8px; padding: 0 18px 0 10px; font-weight: 700; font-size: 1.2rem; letter-spacing: -0.015em;
+  text-decoration: none; color: var(--navy); background: #fff;
+}
+.merek img { display: block; }
+.merek-ai { color: var(--periwinkle); }
 .tanggal-kini { justify-self: end; font-size: 0.875rem; font-weight: 600; color: #3d3830; text-transform: capitalize; }
 .navigasi { display: flex; gap: 2px; padding: 4px; border-radius: 999px; }
 .navigasi a {
@@ -438,7 +447,7 @@ input[aria-invalid='true'] { border-color: var(--bahaya); }
   .kepala .navigasi { justify-self: end; }
 }
 @media (max-width: 720px) {
-  h1 { font-size: 1.75rem; }
+  h1 { font-size: 1.5rem; line-height: 2rem; }
   .aplikasi { padding: 0; }
   .bingkai { border-radius: 0; border: 0; padding: 0 10px 120px; min-height: 100vh; }
   .kepala { position: static; display: flex; padding: 14px 4px 12px; }

@@ -41,8 +41,11 @@ export default function App() {
     <div className="aplikasi">
       <div className="bingkai">
         <header className="kepala">
-          <a className="merek pil-kepala" href="#/jadwal">
-            TaskFlow
+          <a className="merek pil-kepala" href="#/jadwal" aria-label="TaskFlow AI, ke halaman Jadwal">
+            <img src="/favicon.svg" alt="" width="30" height="30" />
+            <span className="merek-teks" aria-hidden="true">
+              TaskFlow <span className="merek-ai">AI</span>
+            </span>
           </a>
           {/* Satu navigasi: di layar lebar menempel di atas, di HP menjadi bilah kaca di bawah. */}
           <nav className="navigasi kaca" aria-label="Halaman">
