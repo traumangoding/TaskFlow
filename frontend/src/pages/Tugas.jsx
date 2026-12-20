@@ -4,7 +4,7 @@ import { KATEGORI } from '../kategori.js'
 import { formatMenit, formatTenggat, labelSisaHari, sisaHari } from '../format.js'
 import KategoriChip from '../components/KategoriChip.jsx'
 import FormTugas from '../components/FormTugas.jsx'
-import Tabung from '../components/Tabung.jsx'
+import Cairan from '../components/Cairan.jsx'
 import { Galat, Kosong, Memuat } from '../components/Pesan.jsx'
 
 const SKALA = ['', 'rendah', 'sedang', 'tinggi']
@@ -136,13 +136,14 @@ export default function HalamanTugas() {
         <Kosong judul="Tidak ada tugas yang cocok dengan saringan" />
       ) : (
         <>
-          <p className="redup catatan-cairan">Panjang bar = perkiraan durasi, dibanding tugas terpanjang yang tampil.</p>
+          <p className="redup catatan-cairan">Warna di balik kaca = perkiraan durasi. Tugas yang selesai jadi bening.</p>
           <ul className="daftar-tugas">
             {tampil.map((t) => {
               const sisa = sisaHari(t.tenggat)
               return (
                 <li key={t.id} className={`tugas kat-${t.kategori_final.toLowerCase()}`}>
-                  <div className={`kartu-tugas${t.selesai ? ' selesai' : ''}`}>
+                  <Cairan kategori={t.kategori_final} nilai={t.selesai ? 0 : t.durasi_menit} maks={durasiTerpanjang} />
+                  <div className={`kartu-tugas kaca${t.selesai ? ' selesai' : ''}`}>
                     <label className="ketuk-centang">
                       <input
                         type="checkbox"
@@ -162,15 +163,7 @@ export default function HalamanTugas() {
                           Tenggat {formatTenggat(t.tenggat)}
                           {!t.selesai && ` · ${labelSisaHari(sisa)}`}
                         </span>
-                        <span className="durasi-tugas">
-                          <Tabung
-                            kategori={t.kategori_final}
-                            nilai={t.selesai ? 0 : t.durasi_menit}
-                            maks={durasiTerpanjang}
-                            className="tabung-tugas"
-                          />
-                          {formatMenit(t.durasi_menit)}
-                        </span>
+                        <span>{formatMenit(t.durasi_menit)}</span>
                         <span>Kepentingan {SKALA[t.kepentingan]}</span>
                         <span>Manfaat {SKALA[t.manfaat]}</span>
                       </div>

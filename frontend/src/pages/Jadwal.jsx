@@ -4,7 +4,7 @@ import { KATEGORI, PETA_KATEGORI } from '../kategori.js'
 import { formatHari, formatMenit, formatTenggat, isoTanggal, tanggalLokal } from '../format.js'
 import KategoriChip from '../components/KategoriChip.jsx'
 import Ikon from '../components/Ikon.jsx'
-import Tabung from '../components/Tabung.jsx'
+import Cairan from '../components/Cairan.jsx'
 import { Galat, Kosong, Memuat } from '../components/Pesan.jsx'
 
 /** Tanggal hari terakhir tiap tugas muncul di jadwal. */
@@ -21,87 +21,93 @@ function tujuhHari(mulai) {
 }
 
 function StripMinggu({ mulai, petaHari, kapasitas, hariIni }) {
+  const hari = tujuhHari(mulai)
   return (
-    <ol className="strip-minggu" aria-label="Tujuh hari pertama jadwal">
-      {tujuhHari(mulai).map((tgl) => {
-        const h = petaHari[tgl]
-        const d = tanggalLokal(tgl)
-        const terpakai = h?.terpakai_menit ?? 0
-        return (
-          <li
-            key={tgl}
-            aria-current={tgl === hariIni ? 'date' : undefined}
-            aria-label={`${formatHari(tgl)}: ${terpakai ? `${terpakai} dari ${kapasitas} menit terisi` : 'kosong'}`}
-          >
-            <span className="strip-nama">{d.toLocaleDateString('id-ID', { weekday: 'short' })}</span>
-            <span className="strip-tanggal">{d.getDate()}</span>
-            <Tabung arah="tegak" isi={lapisanHari(h)} maks={kapasitas} />
-          </li>
-        )
-      })}
-    </ol>
+    <div className="strip-wadah">
+      <div className="strip-cairan" aria-hidden="true">
+        {hari.map((tgl) => (
+          <span key={tgl}>
+            <Cairan arah="tegak" isi={lapisanHari(petaHari[tgl])} maks={kapasitas} />
+          </span>
+        ))}
+      </div>
+      <ol className="strip-minggu kaca" aria-label="Tujuh hari pertama jadwal">
+        {hari.map((tgl) => {
+          const h = petaHari[tgl]
+          const d = tanggalLokal(tgl)
+          const terpakai = h?.terpakai_menit ?? 0
+          return (
+            <li
+              key={tgl}
+              aria-current={tgl === hariIni ? 'date' : undefined}
+              aria-label={`${formatHari(tgl)}: ${terpakai ? `${terpakai} dari ${kapasitas} menit terisi` : 'kosong'}`}
+            >
+              <span className="strip-nama">{d.toLocaleDateString('id-ID', { weekday: 'short' })}</span>
+              <span className="strip-tanggal">{d.getDate()}</span>
+            </li>
+          )
+        })}
+      </ol>
+    </div>
   )
 }
 
 /** Lapisan cairan satu hari: satu lapisan per blok, sesuai urutan jadwal. */
 function lapisanHari(h) {
-  return (h?.blok ?? []).map((b) => ({
-    kategori: b.kategori,
-    nilai: b.durasi_menit,
-    label: formatMenit(b.durasi_menit),
-    judul: `${PETA_KATEGORI[b.kategori]?.nama ?? b.kategori}: ${formatMenit(b.durasi_menit)} (${b.sesi.map((x) => x.nama).join(', ')})`,
-  }))
+  return (h?.blok ?? []).map((b) => ({ kategori: b.kategori, nilai: b.durasi_menit }))
 }
 
 function KartuHari({ h, kapasitas, hariIni, fokus = false }) {
   return (
-    <article className={`kartu-hari${fokus ? ' hari-fokus' : ''}`}>
-      <header className="kepala-hari">
-        <h2>
-          {formatHari(h.tanggal)}
-          {h.tanggal === hariIni && <span className="lencana">hari ini</span>}
-        </h2>
-        <span className="pemakaian">
-          {h.terpakai_menit} / {kapasitas} mnt
-        </span>
-      </header>
-      <Tabung isi={lapisanHari(h)} maks={kapasitas} tebal={fokus} className="tabung-hari" />
-      {fokus && h.terpakai_menit < kapasitas && (
-        <p className="sisa-kapasitas">Sisa {formatMenit(kapasitas - h.terpakai_menit)} belum terisi</p>
-      )}
-      <ol className="daftar-blok">
-        {h.blok.map((b, i) => {
-          const k = PETA_KATEGORI[b.kategori]
-          const satuSesi = b.sesi.length === 1
-          return (
-            <li key={i} className={`blok kat-${b.kategori.toLowerCase()}`}>
-              <span className="ikon-blok" aria-hidden="true">
-                <Ikon nama={b.kategori} ukuran={fokus ? 20 : 16} />
-              </span>
-              <div className="isi-blok">
-                <p className="kepala-blok">
-                  <b>{b.kategori}</b> {k?.nama} · {formatMenit(b.durasi_menit)}
-                </p>
-                <ul className="daftar-sesi">
-                  {b.sesi.map((s) => (
-                    <li key={`${s.tugas_id}-${s.sesi_ke}`} className={s.berisiko_terlambat ? 'berisiko' : ''}>
-                      <span className="nama-sesi">{s.nama}</span>
-                      {!satuSesi && <span className="durasi">{formatMenit(s.durasi_menit)}</span>}
-                      {s.dari > 1 && (
-                        <span className="lencana lencana-redup">
-                          sesi {s.sesi_ke} dari {s.dari}
-                        </span>
-                      )}
-                      {s.berisiko_terlambat && <span className="lencana lencana-bahaya">lewat tenggat</span>}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </li>
-          )
-        })}
-      </ol>
-    </article>
+    <div className={`hari${fokus ? ' hari-fokus' : ''}`}>
+      <Cairan arah="tegak" isi={lapisanHari(h)} maks={kapasitas} />
+      <article className="kartu-hari kaca">
+        <header className="kepala-hari">
+          <h2>
+            {formatHari(h.tanggal)}
+            {h.tanggal === hariIni && <span className="lencana">hari ini</span>}
+          </h2>
+          <span className="pemakaian">
+            {h.terpakai_menit} / {kapasitas} mnt
+          </span>
+        </header>
+        {fokus && h.terpakai_menit < kapasitas && (
+          <p className="sisa-kapasitas">Sisa {formatMenit(kapasitas - h.terpakai_menit)} belum terisi</p>
+        )}
+        <ol className="daftar-blok">
+          {h.blok.map((b, i) => {
+            const k = PETA_KATEGORI[b.kategori]
+            const satuSesi = b.sesi.length === 1
+            return (
+              <li key={i} className={`blok kat-${b.kategori.toLowerCase()}`}>
+                <span className="ikon-blok" aria-hidden="true">
+                  <Ikon nama={b.kategori} ukuran={fokus ? 20 : 16} />
+                </span>
+                <div className="isi-blok">
+                  <p className="kepala-blok">
+                    <b>{b.kategori}</b> {k?.nama} · {formatMenit(b.durasi_menit)}
+                  </p>
+                  <ul className="daftar-sesi">
+                    {b.sesi.map((s) => (
+                      <li key={`${s.tugas_id}-${s.sesi_ke}`} className={s.berisiko_terlambat ? 'berisiko' : ''}>
+                        <span className="nama-sesi">{s.nama}</span>
+                        {!satuSesi && <span className="durasi">{formatMenit(s.durasi_menit)}</span>}
+                        {s.dari > 1 && (
+                          <span className="lencana lencana-redup">
+                            sesi {s.sesi_ke} dari {s.dari}
+                          </span>
+                        )}
+                        {s.berisiko_terlambat && <span className="lencana lencana-bahaya">lewat tenggat</span>}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </li>
+            )
+          })}
+        </ol>
+      </article>
+    </div>
   )
 }
 
@@ -172,7 +178,7 @@ export default function HalamanJadwal() {
 
           <p className="ringkasan">
             {aktif.length} tugas aktif · {jadwal.hari.length} hari · kapasitas {formatMenit(kapasitas)} per hari (ubah di{' '}
-            <a href="#/pengaturan">Pengaturan</a>). Panjang bar = menit terpakai, warnanya kategori:
+            <a href="#/pengaturan">Pengaturan</a>). Warna di balik kaca = menit terpakai, per kategori:
           </p>
 
           <div className="legenda" aria-label="Keterangan warna kategori">
