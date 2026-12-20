@@ -1,21 +1,22 @@
-# Bila Docker Hub membatasi unduhan (galat 429), ganti awalan gambar dengan public.ecr.aws/docker/library/.
+# Gambar dasar diambil dari cermin resmi Docker di public.ecr.aws (menghindari batas unduhan Docker Hub, galat 429).
 # Satu image berisi backend FastAPI + frontend React hasil build.
 #   docker build -t taskflow-ai .
 #   docker run -p 8000:8000 -e DATABASE_URL="mysql+pymysql://user:sandi@host/taskflow?charset=utf8mb4" taskflow-ai
 # Tanpa DATABASE_URL dipakai SQLite di dalam kontainer (data hilang bila kontainer dihapus).
 
-FROM node:22-slim AS frontend
+FROM public.ecr.aws/docker/library/node:22-slim AS frontend
 WORKDIR /frontend
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
 COPY frontend/ ./
 RUN npm run build
 
-FROM python:3.13-slim
+FROM public.ecr.aws/docker/library/python:3.13-slim
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
-COPY requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt
+# Hanya paket server (tanpa pandas, matplotlib, pytest) agar image lebih kecil
+COPY requirements-server.txt ./
+RUN pip install --no-cache-dir -r requirements-server.txt
 COPY backend/ backend/
 COPY ml/ ml/
 COPY scheduler/ scheduler/

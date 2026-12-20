@@ -173,3 +173,10 @@ def test_frontend_disajikan_tanpa_menutupi_api(tmp_path):
     c = TestClient(app)
     assert "TaskFlow AI" in c.get("/").text
     assert c.get("/api/health").json() == {"status": "ok"}
+
+
+def test_rapikan_url_mysql_railway():
+    from backend.db import rapikan_url
+    assert rapikan_url("mysql://u:p@h:3306/railway") == "mysql+pymysql://u:p@h:3306/railway?charset=utf8mb4"
+    assert rapikan_url("mysql+pymysql://u:p@h/db?charset=utf8mb4") == "mysql+pymysql://u:p@h/db?charset=utf8mb4"
+    assert rapikan_url("sqlite:///x.db") == "sqlite:///x.db"

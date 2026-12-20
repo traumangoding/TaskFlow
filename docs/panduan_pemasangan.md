@@ -42,15 +42,30 @@ docker compose logs -f app                        # tunggu "Uvicorn running"
 
 Buka `http://<alamat-server>:8000`. Skema tabel dibuat otomatis dari `backend/schema.sql` saat MySQL pertama kali dijalankan.
 
-### B. Layanan PaaS
+### B. Railway (pilihan tim)
 
-1. Buat proyek baru dari repositori GitHub; layanan akan mendeteksi `Dockerfile`.
-2. Tambahkan basis data MySQL dari layanan yang sama.
-3. Isi variabel lingkungan aplikasi:
-   `DATABASE_URL=mysql+pymysql://<user>:<sandi>@<host>:<port>/<nama_db>?charset=utf8mb4`
-4. Port: image membaca variabel `PORT` dari layanan (bawaan 8000).
-5. Tabel, termasuk batasan `CHECK` (kapasitas 90–1.440, kepentingan dan manfaat 1–3), dibuat otomatis
-   saat aplikasi pertama kali mulai. `backend/schema.sql` tidak perlu dijalankan.
+Repositori sudah berisi `railway.json`: Railway otomatis membangun dari `Dockerfile` dan memeriksa
+`/api/health` sebelum versi baru dipakai.
+
+1. Masuk ke railway.com dengan akun GitHub.
+2. **New Project → Deploy from GitHub repo**, pilih repositori TaskFlow, lalu izinkan aksesnya.
+3. Buka layanan aplikasi → **Settings → Source**: pilih branch `main`, atau
+   `claude/inspiring-keller-zob8u4` bila belum digabung.
+4. Di proyek yang sama: **New → Database → MySQL**.
+5. Layanan aplikasi → **Variables → New Variable**:
+   nama `DATABASE_URL`, nilai `${{MySQL.MYSQL_URL}}` (rujukan ke basis data, sandi tidak perlu diketik).
+   Awalan `mysql://` diubah otomatis oleh backend ke `mysql+pymysql://`.
+   Bila nama layanan basis datanya bukan `MySQL`, sesuaikan bagian itu.
+6. **Settings → Networking → Generate Domain**. Alamatnya berbentuk `https://<nama>.up.railway.app`.
+7. Tunggu tab **Deployments** berstatus aktif. Tabel dibuat otomatis saat aplikasi pertama kali mulai,
+   termasuk batasan `CHECK`; `backend/schema.sql` tidak perlu dijalankan.
+
+Bila build gagal, salin pesan galat dari **Deployments → Build Logs**.
+
+### Layanan PaaS lain
+
+Langkahnya sama: bangun dari `Dockerfile`, tambahkan MySQL, isi `DATABASE_URL`.
+Image membaca variabel `PORT` dari layanan (bawaan 8000).
 
 ## Periksa setelah dipasang
 
@@ -70,10 +85,10 @@ Buka `http://<alamat-server>:8000`. Skema tabel dibuat otomatis dari `backend/sc
 - **Sudah diuji di sini:** aplikasi dijalankan hanya dari berkas yang disalin `Dockerfile` (backend, ml, scheduler,
   model aplikasi, frontend hasil build), lalu uji ujung ke ujung lulus terhadap satu server itu.
   `docker-compose.yml` lolos `docker compose config`.
-- **Belum diuji di sini:** `docker build` sampai selesai, karena gambar dasar tidak bisa diunduh dari lingkungan
-  pengembangan ini (Docker Hub membatasi unduhan anonim). Bila hal yang sama terjadi saat memasang (galat 429),
-  ganti `FROM node:22-slim` dan `FROM python:3.13-slim` dengan
-  `public.ecr.aws/docker/library/node:22-slim` dan `public.ecr.aws/docker/library/python:3.13-slim`.
+- **Sudah diuji di sini:** server dijalankan di venv bersih yang hanya berisi `requirements-server.txt`
+  (paket yang dipakai `Dockerfile`), lalu uji ujung ke ujung lulus.
+- **Belum diuji di sini:** `docker build` sampai selesai, karena Docker tidak tersedia di lingkungan pengembangan ini.
+  Gambar dasar diambil dari `public.ecr.aws/docker/library/` untuk menghindari batas unduhan Docker Hub (galat 429).
 - Jangan commit `.env`; berkas itu sudah ada di `.gitignore`.
-- Ukuran image cukup besar (scikit-learn, pandas, matplotlib). Bila layanan membatasi ukuran,
-  `matplotlib`, `scipy`, dan `pytest` tidak dibutuhkan server dan bisa dibuang dari image.
+- Image hanya memasang `requirements-server.txt` (tanpa pandas, matplotlib, pytest). `requirements.txt` tetap dipakai
+  untuk pelatihan model, simulasi, dan uji.

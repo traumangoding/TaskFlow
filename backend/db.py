@@ -1,6 +1,7 @@
 """Koneksi basis data dan model ORM (cerminan backend/schema.sql).
 
 DATABASE_URL contoh MySQL: mysql+pymysql://taskflow:sandi@localhost:3306/taskflow?charset=utf8mb4
+Awalan mysql:// (format Railway) diubah otomatis ke mysql+pymysql://.
 Tanpa DATABASE_URL dipakai SQLite lokal (taskflow_dev.db), hanya untuk pengembangan dan uji.
 """
 import os
@@ -13,7 +14,18 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship,
 KATEGORI = ("BEL", "TUL", "PRA", "KOM", "ADM")
 KAPASITAS_BAWAAN = 240
 
-DATABASE_URL = os.environ.get("DATABASE_URL", "sqlite:///taskflow_dev.db")
+
+
+def rapikan_url(url: str) -> str:
+    """Terima URL MySQL apa adanya dari layanan hosting (mis. MYSQL_URL Railway: mysql://...)."""
+    if url.startswith("mysql://"):
+        url = "mysql+pymysql://" + url[len("mysql://"):]
+    if url.startswith("mysql+pymysql://") and "charset=" not in url:
+        url += ("&" if "?" in url else "?") + "charset=utf8mb4"
+    return url
+
+
+DATABASE_URL = rapikan_url(os.environ.get("DATABASE_URL", "sqlite:///taskflow_dev.db"))
 
 
 def buat_engine(url: str):
