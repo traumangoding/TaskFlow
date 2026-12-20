@@ -149,8 +149,9 @@ export default function HalamanJadwal() {
           </p>
         </div>
         <div className="kendali-jadwal">
-          <label>
-            Mulai <input type="date" value={mulai} onChange={(e) => e.target.value && setMulai(e.target.value)} />
+          <label className="pil-tanggal">
+            <span>Mulai</span>
+            <input type="date" aria-label="Mulai" value={mulai} onChange={(e) => e.target.value && setMulai(e.target.value)} />
           </label>
           <button className="tombol tombol-utama" onClick={susun} disabled={memuat}>
             {memuat ? 'Menyusun…' : 'Susun ulang'}

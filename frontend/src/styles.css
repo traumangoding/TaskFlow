@@ -363,7 +363,25 @@ input[aria-invalid='true'] { border-color: var(--bahaya); }
 
 /* Jadwal */
 .kendali-jadwal { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.kendali-jadwal label { color: var(--teks-redup); font-size: 0.9rem; font-weight: 600; }
+.kendali-jadwal .tombol { border-radius: 999px; padding: 0 20px; }
+/* Pemilih tanggal: satu pil kaca (ikon, label, isian) senada dengan pil kepala */
+.pil-tanggal {
+  display: inline-flex; align-items: center; gap: 8px; min-height: var(--tinggi-ketuk); padding: 0 5px 0 16px;
+  border-radius: 999px; background: var(--pil-latar); border: 1.5px solid var(--panel-garis);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 6px 16px -8px rgb(var(--rona-bayangan) / 30%);
+  color: var(--navy); font-size: 0.9rem; font-weight: 600;
+  transition: background-color var(--gerak-cepat) ease-out, border-color var(--gerak-cepat) ease-out;
+}
+.pil-tanggal:hover { background: rgb(255 255 255 / 70%); }
+.pil-tanggal:focus-within { outline: 3px solid var(--utama); outline-offset: 2px; }
+.pil-tanggal > span { color: var(--teks-panel-redup); }
+.pil-tanggal input {
+  min-height: 34px; padding: 0 10px; border: 0; border-radius: 999px; background: #fff;
+  color: var(--navy); font-weight: 700; font-variant-numeric: tabular-nums;
+}
+.pil-tanggal input:focus-visible { outline: none; }
+.pil-tanggal input::-webkit-calendar-picker-indicator { cursor: pointer; opacity: 0.55; }
+.pil-tanggal input::-webkit-calendar-picker-indicator:hover { opacity: 1; }
 .ringkasan { color: var(--teks-redup); margin: 14px 0 12px; font-size: 0.9rem; }
 
 .strip-wadah { border-radius: 22px; }
@@ -483,6 +501,8 @@ input[aria-invalid='true'] { border-color: var(--bahaya); }
   .judul-halaman p { font-size: 0.875rem; }
   .kendali-jadwal { width: 100%; flex-wrap: nowrap; }
   .kendali-jadwal label { display: flex; align-items: center; gap: 6px; flex: 1; min-width: 0; }
+  .pil-tanggal { padding-left: 5px; }
+  .pil-tanggal > span { display: none; }
   .kendali-jadwal input { flex: 1; min-width: 0; }
   .kendali-jadwal .tombol { white-space: nowrap; }
   .ringkasan { font-size: 0.8125rem; margin: 10px 0 8px; }
