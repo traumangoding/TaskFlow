@@ -3,6 +3,7 @@ import { api, isiTugas } from '../api.js'
 import { KATEGORI, PETA_KATEGORI } from '../kategori.js'
 import { dariInputWaktu, keInputWaktu, tenggatBawaan } from '../format.js'
 import { Galat } from './Pesan.jsx'
+import Tabung from './Tabung.jsx'
 
 const SKALA = {
   kepentingan: ['Rendah', 'Sedang', 'Tinggi'],
@@ -174,17 +175,19 @@ export default function FormTugas({ awal, semuaTugas, onBatal, onSimpan }) {
                   onClick={() => setPilihan(prediksi && k.kode === prediksi.kategori ? null : k.kode)}
                   title={k.lengkap}
                 >
-                  {p !== undefined && (
-                    <span className="cairan-peluang" style={{ width: `${Math.round(p * 100)}%` }} aria-hidden="true" />
-                  )}
                   <b>{k.kode}</b>
                   <span className="nama-kat">{k.nama}</span>
-                  {p !== undefined && <span className="persen">{Math.round(p * 100)}%</span>}
+                  {p !== undefined && (
+                    <>
+                      <Tabung kategori={k.kode} nilai={p} maks={1} className="tabung-peluang" />
+                      <span className="persen">{Math.round(p * 100)}%</span>
+                    </>
+                  )}
                 </button>
               )
             })}
           </div>
-          {prediksi?.probabilitas && <small className="redup">Panjang warna = peluang menurut model.</small>}
+          {prediksi?.probabilitas && <small className="redup">Isi tabung = peluang menurut model.</small>}
           {dikoreksi && (
             <small className="info-koreksi">
               Kamu mengganti tebakan AI.{' '}

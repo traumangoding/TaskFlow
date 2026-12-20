@@ -5,6 +5,7 @@ import { createRequire } from 'node:module'
 import assert from 'node:assert/strict'
 const require = createRequire(import.meta.url)
 const { chromium, devices } = require('playwright')
+const { AxeBuilder } = require('@axe-core/playwright')
 
 const URL = process.env.FRONTEND_URL || 'http://localhost:5173'
 const FOLDER = process.argv[2]
@@ -106,6 +107,16 @@ await page.getByText('Tersimpan').waitFor()
 await foto(page, '05_pengaturan')
 await page.getByRole('navigation').getByRole('link', { name: 'Jadwal' }).click()
 await page.getByText(/kapasitas 2 jam per hari/).waitFor()
+
+// 8b. Aksesibilitas (axe-core, WCAG 2.2 AA) di tiap halaman dengan data
+for (const h of ['jadwal', 'tugas', 'pengaturan']) {
+  await page.goto(`${URL}/#/${h}`)
+  await page.locator('h1').waitFor()
+  await page.waitForTimeout(600)
+  const hasil = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
+  const daftar = hasil.violations.map((v) => `${v.id} (${v.nodes.length}): ${v.help}`)
+  assert.deepEqual(daftar, [], `pelanggaran aksesibilitas di ${h}`)
+}
 
 // 9. Isolasi sesi: peramban lain tidak melihat tugas ini
 const lain = await halamanBaru()

@@ -4,6 +4,7 @@ import { KATEGORI } from '../kategori.js'
 import { formatMenit, formatTenggat, labelSisaHari, sisaHari } from '../format.js'
 import KategoriChip from '../components/KategoriChip.jsx'
 import FormTugas from '../components/FormTugas.jsx'
+import Tabung from '../components/Tabung.jsx'
 import { Galat, Kosong, Memuat } from '../components/Pesan.jsx'
 
 const SKALA = ['', 'rendah', 'sedang', 'tinggi']
@@ -135,15 +136,13 @@ export default function HalamanTugas() {
         <Kosong judul="Tidak ada tugas yang cocok dengan saringan" />
       ) : (
         <>
-          <p className="redup catatan-cairan">Warna di balik kaca = perkiraan durasi. Tugas yang selesai jadi bening.</p>
+          <p className="redup catatan-cairan">Isi tabung = perkiraan durasi, dibanding tugas terpanjang yang tampil.</p>
           <ul className="daftar-tugas">
             {tampil.map((t) => {
               const sisa = sisaHari(t.tenggat)
-              const lebar = t.selesai ? 0 : Math.min(100, (t.durasi_menit / durasiTerpanjang) * 100)
               return (
                 <li key={t.id} className={`tugas kat-${t.kategori_final.toLowerCase()}`}>
-                  {lebar > 0 && <span className="cairan cairan-datar" style={{ width: `${lebar}%` }} aria-hidden="true" />}
-                  <div className={`kartu-tugas kaca${t.selesai ? ' selesai' : ''}`}>
+                  <div className={`kartu-tugas${t.selesai ? ' selesai' : ''}`}>
                     <label className="ketuk-centang">
                       <input
                         type="checkbox"
@@ -163,7 +162,15 @@ export default function HalamanTugas() {
                           Tenggat {formatTenggat(t.tenggat)}
                           {!t.selesai && ` · ${labelSisaHari(sisa)}`}
                         </span>
-                        <span>{formatMenit(t.durasi_menit)}</span>
+                        <span className="durasi-tugas">
+                          <Tabung
+                            kategori={t.kategori_final}
+                            nilai={t.selesai ? 0 : t.durasi_menit}
+                            maks={durasiTerpanjang}
+                            className="tabung-tugas"
+                          />
+                          {formatMenit(t.durasi_menit)}
+                        </span>
                         <span>Kepentingan {SKALA[t.kepentingan]}</span>
                         <span>Manfaat {SKALA[t.manfaat]}</span>
                       </div>
@@ -175,14 +182,14 @@ export default function HalamanTugas() {
                     </div>
                     <div className="aksi-tugas">
                       <button
-                        className="tombol tombol-kecil"
+                        className="tombol tombol-kecil tombol-hantu"
                         onClick={() => setForm({ awal: t })}
                         aria-label={`Ubah "${t.nama}"`}
                       >
                         Ubah
                       </button>
                       <button
-                        className="tombol tombol-kecil tombol-bahaya"
+                        className="tombol tombol-kecil tombol-hantu tombol-bahaya"
                         onClick={() => hapus(t)}
                         aria-label={`Hapus "${t.nama}"`}
                       >

@@ -3,6 +3,7 @@ import { api } from '../api.js'
 import { formatMenit } from '../format.js'
 import { ambilSesi, sesiBaru } from '../sesi.js'
 import { Galat, Memuat } from '../components/Pesan.jsx'
+import Tabung from '../components/Tabung.jsx'
 
 const MIN = 90
 const MAKS = 1440
@@ -72,11 +73,7 @@ export default function HalamanPengaturan({ onSesiBaru }) {
     <section className="sempit">
       <h1>Pengaturan</h1>
 
-      <div className="wadah-cairan">
-        {valid && (
-          <span className="cairan cairan-datar cairan-netral" style={{ width: `${(angka / MAKS) * 100}%` }} aria-hidden="true" />
-        )}
-        <form className="kartu kaca" onSubmit={simpan} noValidate>
+      <form className="kartu" onSubmit={simpan} noValidate>
           <h2>Kapasitas belajar harian</h2>
           <p className="redup">
             Total waktu fokus per hari yang boleh diisi penjadwal. Minimal {MIN} menit, maksimal {MAKS} menit (24 jam).
@@ -112,7 +109,7 @@ export default function HalamanPengaturan({ onSesiBaru }) {
                   />
                   {valid ? (
                     <small className="redup">
-                      = {formatMenit(angka)} per hari, {Math.round((angka / MAKS) * 1000) / 10}% dari 24 jam (warna di balik kaca)
+                      = {formatMenit(angka)} per hari, {Math.round((angka / MAKS) * 1000) / 10}% dari 24 jam
                     </small>
                   ) : (
                     <small className="teks-galat">
@@ -129,6 +126,16 @@ export default function HalamanPengaturan({ onSesiBaru }) {
                 >
                   +
                 </button>
+              </div>
+              <div className="sehari" aria-hidden="true">
+                <Tabung nilai={valid ? angka : 0} maks={MAKS} className="tabung-sehari" />
+                <span className="skala-jam">
+                  <span>0</span>
+                  <span>6</span>
+                  <span>12</span>
+                  <span>18</span>
+                  <span>24 jam</span>
+                </span>
               </div>
               <div className="pilihan-cepat" role="group" aria-label="Pilihan cepat">
                 {PILIHAN_CEPAT.map((v) => (
@@ -148,8 +155,7 @@ export default function HalamanPengaturan({ onSesiBaru }) {
               </button>
             </>
           )}
-        </form>
-      </div>
+      </form>
 
       <div className="kartu">
         <h2>Sesi</h2>
